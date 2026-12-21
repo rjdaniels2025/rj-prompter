@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Prompter">
+<meta name="theme-color" content="#000000">
+<title>RJ Prompter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#0b0b0a;--ink:#f3f1ec;--soft:#99958d;--line:#262522;--card:#151513;--red:#ff3b30}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:0}
+.btn{min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--ink);color:#000;border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#pick{max-width:880px;margin:0 auto;padding:max(env(safe-area-inset-top),32px) max(5vw,18px) 60px}
+#pick h1{font-size:clamp(38px,6vw,60px)}
+#pick>p{color:var(--soft);margin:10px 0 28px;max-width:56ch}
+.list{border-top:1px solid var(--line)}
+.it{display:grid;gap:4px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0}
+.it b{font-size:19px;letter-spacing:-.02em;line-height:1.25}
+.it span{color:var(--soft);font-size:14px}
+details{margin-top:28px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+textarea{width:100%;min-height:160px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:16px;margin:10px 0}
+
+#rec{position:fixed;inset:0;background:#000;overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#cv.mir{transform:scaleX(-1)}
+#vid{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
+.pr{position:absolute;overflow:hidden;background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.6));-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent)}
+.pr.top{left:0;right:0;top:0;height:40%;padding:calc(env(safe-area-inset-top) + 8px) 6vw 0}
+.pr.left{top:0;bottom:120px;left:0;width:42%;padding:20px 24px}
+.pr.right{top:0;bottom:120px;right:0;width:42%;padding:20px 24px}
+#txt{font-weight:700;letter-spacing:-.01em;line-height:1.35;font-size:var(--fs,34px);will-change:transform;padding-top:2.6em;padding-bottom:100vh;cursor:pointer}
+.cnt{position:absolute;inset:0;display:grid;place-items:center;font-size:140px;font-weight:800;pointer-events:none;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.timer{position:absolute;top:calc(env(safe-area-inset-top) + 12px);right:16px;background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;font-variant-numeric:tabular-nums}
+.bar{position:absolute;left:0;right:0;bottom:0;padding:12px 12px calc(env(safe-area-inset-bottom) + 12px);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%)}
+.bar .btn{min-height:44px;padding:0 14px;background:rgba(20,20,18,.85);font-size:14px}
+.bar .btn[aria-pressed=true]{background:var(--ink);color:#000}
+.bar small{color:var(--soft);font-size:13px;min-width:62px;text-align:center}
+.rb{width:72px;height:72px;border-radius:50%;border:4px solid #fff;background:transparent;display:grid;place-items:center;padding:0;margin:0 8px}
+.rb i{width:54px;height:54px;border-radius:50%;background:var(--red);transition:all .2s}
+.rb.on i{width:28px;height:28px;border-radius:7px}
+.msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--soft)}
+.msg div{max-width:420px}
+.msg b{display:block;color:var(--ink);font-size:22px;margin-bottom:8px}
+
+#done{position:fixed;inset:0;background:var(--bg);display:grid;grid-template-rows:minmax(0,1fr) auto;padding:calc(env(safe-area-inset-top) + 12px) 12px calc(env(safe-area-inset-bottom) + 14px)}
+#play{width:100%;height:100%;object-fit:contain;background:#000;border-radius:14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding-top:14px}
+.note{width:100%;text-align:center;color:var(--soft);font-size:13px}
+.toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 14px);transform:translateX(-50%);background:var(--ink);color:#000;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:9;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<main id="pick">
+  <h1>Prompter</h1>
+  <p>Pick a script. The words scroll by the camera while it records, then save the clip to Photos.</p>
+  <div class="list" id="list"></div>
+  <details>
+    <summary>Use your own script</summary>
+    <textarea id="own" placeholder="Paste the words you'll say"></textarea>
+    <button class="btn pri" id="useOwn" type="button">Open in prompter</button>
+  </details>
+</main>
+
+<section id="rec" hidden>
+  <canvas id="cv"></canvas>
+  <video id="vid" playsinline muted autoplay></video>
+  <div class="pr top" id="pr"><div id="txt"><span id="tin"></span></div></div>
+  <div class="cnt" id="cnt"></div>
+  <div class="timer" id="timer" hidden>0:00</div>
+  <div class="msg" id="msg" hidden><div><b id="msgT">Camera blocked</b><span id="msgB">Allow camera and microphone for this site in Safari, then tap Retry.</span><p><button class="btn pri" id="retry" type="button">Retry</button></p></div></div>
+  <div class="bar">
+    <button class="btn" id="back" type="button">Scripts</button>
+    <button class="btn" id="fmt" type="button">9:16</button>
+    <button class="btn" id="flipCam" type="button">Rear camera</button>
+    <button class="btn" id="pos" type="button">Text: top</button>
+    <button class="btn" id="slow" type="button" aria-label="Slower">−</button><small id="wpm">175 wpm</small><button class="btn" id="fast" type="button" aria-label="Faster">+</button>
+    <button class="rb" id="go" type="button" aria-label="Record"><i></i></button>
+    <button class="btn" id="sm" type="button" aria-label="Smaller text">A−</button><button class="btn" id="lg" type="button" aria-label="Larger text">A+</button>
+    <button class="btn" id="mir" type="button" aria-pressed="false">Mirror text</button>
+    <button class="btn" id="re" type="button">Restart text</button>
+  </div>
+</section>
+
+<section id="done" hidden>
+  <video id="play" playsinline controls></video>
+  <div class="acts">
+    <button class="btn pri" id="save" type="button">Save video</button>
+    <a class="btn" id="dl" download>Download</a>
+    <button class="btn" id="again" type="button">Retake</button>
+    <button class="btn" id="toList" type="button">Scripts</button>
+    <p class="note" id="info"></p>
+  </div>
+</section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const SCRIPTS=[{"t": "Bitcoin is down 60%. Here's why I'm not panicking.", "s": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000. October last year, it hit $126,000. This month? Below $41,000. And now everybody's Googling Bitcoin. On the way down. Think about that. Where were they at $126,000? 'Cause this isn't new. 2017 to 2018, it dropped 84%. 2021 to 2022? 78%. Both times, people said Bitcoin's dead. Both times, it came back to new highs. So is this time different? Maybe. Nobody knows for sure. But I'll tell you exactly how the wealthy think about it. They don't panic at 60% down. Most people buy at the top. Then sell at the bottom, 'cause they got scared. Prepared people do the opposite. Slowly. So you panicking, or preparing? They've called Bitcoin dead twice. Comment CYCLE and I'll show you how I play it."}, {"t": "You could lose your Bitcoin the way Trump Media almost did", "s": "You could lose your Bitcoin the way Trump Media almost did. They borrowed $450 million. Two loans, both backed by Bitcoin. Then Bitcoin dropped 26% in one week. One of the lenders called. They had to wire $25 million. Plus about 575 Bitcoin. That's a margin call. Your collateral drops, the lender wants more. Or they sell it. And it all comes down to one number. Loan-to-value. Your loan, divided by what your asset's worth. On that loan, they borrowed 74%. At 87%, the lender can just sell their Bitcoin. That's only about a 15% drop away. But their other loan started at 70%. Same Bitcoin. Same crash. No margin call reported. Now say you borrow 50% instead. Bitcoin can fall over 40% before the lender can touch it. So borrow less than they offer you. 'Cause the lender's max is their safety, not yours. Borrowing against Bitcoin? Save this first."}, {"t": "A billionaire gave kids $120 stock. You're missing $7,200.", "s": "A billionaire gave kids $120 stock. You're missing $7,200. Anthropic's co-founder is giving one share to every American kid born 2022 to 2026. About $2.4 billion total. But free money for your kid already exists. Most people never claim it. In the US, kids born 2025 to 2028 get $1,000 from the government. It goes into a Trump Account. In Canada, open an RESP. The government adds 20% on the first $2,500 you put in each year. That's $500 a year. Free. Up to $7,200 per kid. A billionaire gave one share. The government gives more. You just have to open the account. So if your kid has neither one, open it this week. Save this. Don't leave $7,200 on the table."}, {"t": "AI layoffs went from 1,200 to 21,000 in a month", "s": "AI cut 1,200 jobs in October. In November, 21,000. You could be next. That's 28% of every layoff announced in November. And it's not just layoffs. Companies are just not hiring the junior roles anymore. So the first jobs to go are the entry-level ones. Admin. Support. The stuff AI does in seconds. So don't compete with AI. Be the person on your team who runs it. Pick one tool. Use it on your actual job every day for 30 days. Then show your boss what you got done. The person who saves the company 10 hours a week isn't getting cut. And while you're at it, stack three months of expenses. 'Cause if 21,000 can go in one month, you want a cushion. 1,200 to 21,000 in one month. Save this before it's your team."}, {"t": "If your mortgage renews in 2027", "s": "If your mortgage renews in 2027, watch this before you sign. On December 9, the Bank of Canada raised rates to 2.75%. Same day, the Fed hiked to 4 to 4.25%. And they're projecting two more hikes next year. So if you're variable, or you're renewing soon, this hits you. But most people never use this. Most closed mortgages have prepayment privileges. Usually 10 to 20% of your original balance, every year. No penalty. Every dollar you put down there stops getting charged interest. At a higher rate, that's a guaranteed return on every dollar. And if you're renewing in the next few months, ask your lender for a rate hold. Many give you up to 120 days. Lock today's rate before the next hike. Check your mortgage papers tonight. Look for the word prepayment. Renewing in 2027? Ask for that rate hold before you sign."}, {"t": "Stop reusing your Bitcoin address", "s": "Stop reusing your Bitcoin address. AI just made it a real risk. Early December, Bitcoin dropped below $41,000. And one of the big fears was AI cracking Bitcoin's encryption. Even Cloudflare's CEO said Bitcoin has to prepare for AI and quantum risks. Now, nobody can break it today. But every time you send from an address, your public key goes public. That's what a future quantum computer would go after. Coins in an address that's never sent are way harder to hit. So use a fresh receiving address every time. Most wallets do it for you. Been sending from the same address for years? Move what's left to a new one. Takes five minutes and one fee. Everybody's panicking about AI and Bitcoin. Reusing a Bitcoin address is the part you can actually fix."}, {"t": "AI could take 15% of jobs before your kid turns 18", "s": "AI could take 15% of jobs before your kid turns 18. Boston Consulting Group says up to 15% of US jobs could be gone in five years. Last month, companies blamed AI for almost 21,000 layoffs. Your kid's 3. By 18, the job market looks completely different. So the question is, what do you actually teach them? School teaches them to memorize. AI already wins that. Here's what AI is still bad at. Working with their hands. The trades. Selling. Getting a real person to say yes. And leading people. Nobody wants to follow a chatbot. And let your kid use AI early. Not to cheat. To build something. A business, a video, a game. With their name on it. A kid who runs AI at 12 isn't scared of it at 18. AI could take 15% of jobs. Make sure your kid's the one running it."}];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)};
+const st={wpm:175,fs:34,pos:'top',fmt:'v',cam:'user',mir:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem('rjPrompter')||'{}'))}catch(e){}
+const keep=()=>{try{localStorage.setItem('rjPrompter',JSON.stringify(st))}catch(e){}};
+let script='',words=0,stream=null,rec=null,chunks=[],blob=null,drawId=0,scrollId=0,y=0,last=0,scrolling=false,recording=false,t0=0,tick=0,lock=null,mime='',cd=0;
+
+$('list').innerHTML=SCRIPTS.map((x,i)=>`<button class="it" type="button" data-i="${i}"><b>${esc(x.t)}</b><span>${x.s.split(/\s+/).length} words · about ${Math.round(x.s.split(/\s+/).length/175*60)}s</span></button>`).join('');
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)open(SCRIPTS[+b.dataset.i].s)});
+$('useOwn').addEventListener('click',()=>{const v=$('own').value.trim();if(v)open(v);else toast('Paste a script first')});
+
+function ui(){
+  $('wpm').textContent=st.wpm+' wpm';
+  $('txt').style.setProperty('--fs',st.fs+'px');
+  $('pr').className='pr '+st.pos;
+  $('txt').style.transform=`translateY(${-y}px)`+(st.mir?' scaleX(-1)':'');
+  $('pos').textContent='Text: '+st.pos;
+  $('fmt').textContent=st.fmt==='v'?'9:16':'16:9';
+  $('flipCam').textContent=st.cam==='user'?'Rear camera':'Front camera';
+  $('mir').setAttribute('aria-pressed',st.mir);
+  $('cv').classList.toggle('mir',st.cam==='user');
+  $('go').classList.toggle('on',recording);
+  $('go').setAttribute('aria-label',recording?'Stop':'Record');
+}
+
+async function open(s){
+  script=s;words=s.split(/\s+/).filter(Boolean).length;
+  $('tin').textContent=s;y=0;
+  $('pick').hidden=true;$('done').hidden=true;$('rec').hidden=false;
+  ui();await startCam();
+}
+async function startCam(){
+  stopCam();$('msg').hidden=true;
+  if(!navigator.mediaDevices?.getUserMedia){showMsg('Camera not available','Open this page in Safari (not inside another app), then try again.');return}
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:st.cam,width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:true,noiseSuppression:true}});
+  }catch(e){showMsg('Camera blocked','Allow camera and microphone for this site in Safari settings, then tap Retry.');return}
+  const v=$('vid');v.srcObject=stream;try{await v.play()}catch(e){}
+  sizeCanvas();draw();
+}
+function stopCam(){cancelAnimationFrame(drawId);stream?.getTracks().forEach(t=>t.stop());stream=null}
+function showMsg(t,b){$('msgT').textContent=t;$('msgB').textContent=b;$('msg').hidden=false}
+function sizeCanvas(){const c=$('cv');if(st.fmt==='v'){c.width=1080;c.height=1920}else{c.width=1920;c.height=1080}}
+function draw(){
+  const v=$('vid'),c=$('cv'),x=c.getContext('2d');
+  if(v.videoWidth){
+    const s=Math.max(c.width/v.videoWidth,c.height/v.videoHeight),w=v.videoWidth*s,h=v.videoHeight*s;
+    x.drawImage(v,(c.width-w)/2,(c.height-h)/2,w,h);
+  }
+  drawId=requestAnimationFrame(draw);
+}
+
+function scrollStep(t){
+  if(!scrolling)return;
+  const dt=last?(t-last)/1000:0;last=t;
+  const h=$('tin').offsetHeight;
+  y+=h/(words/st.wpm*60)*dt;
+  if(y>=h){y=h;scrolling=false}
+  ui();
+  if(scrolling)scrollId=requestAnimationFrame(scrollStep);
+}
+const startScroll=()=>{scrolling=true;last=0;cancelAnimationFrame(scrollId);scrollId=requestAnimationFrame(scrollStep)};
+const stopScroll=()=>{scrolling=false;cancelAnimationFrame(scrollId)};
+
+function pickMime(){
+  if(!window.MediaRecorder)return null;
+  for(const m of['video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'])if(MediaRecorder.isTypeSupported(m))return m;
+  return '';
+}
+function beginRec(){
+  mime=pickMime();
+  if(mime===null){toast('Recording is not supported in this browser');return}
+  const c=$('cv');
+  let out;
+  if(c.captureStream){out=c.captureStream(30);stream.getAudioTracks().forEach(t=>out.addTrack(t))}else out=stream;
+  chunks=[];
+  try{rec=new MediaRecorder(out,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:8000000,audioBitsPerSecond:128000})}catch(e){rec=new MediaRecorder(out)}
+  rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+  rec.onstop=finish;
+  rec.start(1000);recording=true;t0=Date.now();
+  $('timer').hidden=false;$('timer').textContent='0:00';
+  clearInterval(tick);tick=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('timer').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},500);
+  startScroll();ui();
+}
+function toggleRec(){
+  if(recording){stopRec();return}
+  if(cd){clearInterval(cd);cd=0;$('cnt').textContent='';return}
+  if(!stream){startCam();return}
+  try{navigator.wakeLock?.request('screen').then(l=>lock=l).catch(()=>{})}catch(e){}
+  y=0;ui();let n=3;$('cnt').textContent=n;
+  cd=setInterval(()=>{n--;if(n>0)$('cnt').textContent=n;else{clearInterval(cd);cd=0;$('cnt').textContent='';beginRec()}},900);
+}
+function stopRec(){recording=false;stopScroll();clearInterval(tick);$('timer').hidden=true;try{rec&&rec.state!=='inactive'&&rec.stop()}catch(e){}try{lock?.release()}catch(e){}lock=null;ui()}
+function finish(){
+  const type=(rec.mimeType||mime||'video/mp4').split(';')[0];
+  blob=new Blob(chunks,{type});
+  const ext=type.includes('mp4')?'mp4':'webm';
+  const url=URL.createObjectURL(blob);
+  $('play').src=url;$('dl').href=url;$('dl').download='reel-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.'+ext;
+  $('info').textContent=`${(blob.size/1048576).toFixed(1)} MB · ${ext.toUpperCase()} · ${st.fmt==='v'?'1080×1920 vertical':'1920×1080 landscape'}`;
+  stopCam();$('rec').hidden=true;$('done').hidden=false;
+}
+
+$('go').addEventListener('click',toggleRec);
+$('txt').addEventListener('click',()=>{if(!recording)return;scrolling?stopScroll():startScroll()});
+$('re').addEventListener('click',()=>{y=0;ui();if(recording)startScroll()});
+$('slow').addEventListener('click',()=>{st.wpm=Math.max(90,st.wpm-10);keep();ui()});
+$('fast').addEventListener('click',()=>{st.wpm=Math.min(260,st.wpm+10);keep();ui()});
+$('sm').addEventListener('click',()=>{st.fs=Math.max(20,st.fs-3);keep();ui()});
+$('lg').addEventListener('click',()=>{st.fs=Math.min(80,st.fs+3);keep();ui()});
+$('mir').addEventListener('click',()=>{st.mir=!st.mir;keep();ui()});
+$('pos').addEventListener('click',()=>{st.pos={top:'left',left:'right',right:'top'}[st.pos];keep();ui()});
+$('fmt').addEventListener('click',()=>{if(recording)return;st.fmt=st.fmt==='v'?'h':'v';keep();sizeCanvas();ui()});
+$('flipCam').addEventListener('click',()=>{if(recording)return;st.cam=st.cam==='user'?'environment':'user';keep();ui();startCam()});
+$('retry').addEventListener('click',startCam);
+$('back').addEventListener('click',()=>{if(recording)stopRec();stopCam();$('rec').hidden=true;$('pick').hidden=false});
+$('again').addEventListener('click',()=>open(script));
+$('toList').addEventListener('click',()=>{$('done').hidden=true;$('pick').hidden=false});
+$('save').addEventListener('click',async()=>{
+  if(!blob)return;
+  const f=new File([blob],$('dl').download,{type:blob.type});
+  if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch(e){if(e.name!=='AbortError')toast('Could not open Share. Use Download.')}}
+  else{$('dl').click();toast('Downloading')}
+});
+addEventListener('keydown',e=>{if($('rec').hidden)return;if(e.key===' '){e.preventDefault();toggleRec()}if(e.key==='ArrowUp')$('fast').click();if(e.key==='ArrowDown')$('slow').click()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&recording)stopRec()});
+ui();
+}
+</script>
+</body>
+</html>
