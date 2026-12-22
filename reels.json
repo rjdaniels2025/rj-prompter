@@ -520,5 +520,152 @@
   "status": "Scripted",
   "title": "AI could take 15% of jobs before your kid turns 18",
   "id": "ai-before-18"
+ },
+ {
+  "banner": "TFSA LIMIT JUST WENT UP",
+  "event": "The CRA confirmed the 2027 TFSA limit is $7,500, up from $7,000 in 2024 to 2026, bringing total room to $116,500 for anyone eligible since 2009 who has never contributed.",
+  "hack": "Your real room isn't the $7,500. It's every unused year since you turned 18 (from 2009), plus anything you withdrew last year added back. Check the exact number in CRA My Account before you contribute, and remember it's one limit across all your TFSAs.",
+  "hook": "$116,500. That's how much TFSA room you could have in 2027.",
+  "hookScore": "84",
+  "notes": [
+   "Hook style: the statistic, number first.",
+   "$116,500 only applies to someone 18+ in 2009 who has never contributed. Say \"could have\".",
+   "Over-contributing is charged a penalty each month, so the CRA My Account check is the key step."
+  ],
+  "order": 8,
+  "pillar": "tax",
+  "script": "",
+  "sources": [
+   {
+    "label": "MoneySense: TFSA limit rises to $7,500 in 2027",
+    "url": "https://www.moneysense.ca/save/tfsa-contribution-limit-2027/"
+   },
+   {
+    "label": "Harvest Portfolios: cumulative limit $116,500",
+    "url": "https://harvestportfolios.com/tfsa-limit-set-at-7500-for-2027/"
+   },
+   {
+    "label": "Investment Executive: how TFSA room is calculated",
+    "url": "https://www.investmentexecutive.com/news/tfsa-dollar-limit-rises-to-7500-in-2027-cra/"
+   }
+  ],
+  "status": "Idea",
+  "title": "$116,500 of TFSA room you might not be using",
+  "id": "tfsa-2027"
+ },
+ {
+  "banner": "AGES 60–63: $11,750 EXTRA",
+  "event": "On November 12, the IRS raised the 2027 401(k) limit to $25,500 (up $1,000). The catch-up for 50+ rises to $8,500, and a higher catch-up of $11,750 applies to workers aged 60 to 63. The IRA limit stays $7,500.",
+  "hack": "Ages 60 to 63 get a four-year window with a bigger catch-up ($11,750 on top of $25,500, so $37,250 into a 401(k) in 2027). At 64 it drops back to the regular $8,500 catch-up, so those years are the ones to max. Check your payroll contribution is set for it in January.",
+  "hook": "If you're 60 to 63, the IRS just let you save $11,750 extra.",
+  "hookScore": "83",
+  "notes": [
+   "Hook style: the callout to one specific group.",
+   "US angle. Ask your parents or older followers to share it.",
+   "The higher catch-up applies to 401(k), 403(b) and similar plans, not IRAs."
+  ],
+  "order": 9,
+  "pillar": "tax",
+  "script": "",
+  "sources": [
+   {
+    "label": "IRS: 401(k) limit increases to $25,500 for 2027",
+    "url": "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+   },
+   {
+    "label": "401(k) Specialist: 2027 limits table",
+    "url": "https://401kspecialistmag.com/irs-makes-it-official-2027-401k-contribution-limit-rises-to-25500/"
+   }
+  ],
+  "status": "Idea",
+  "title": "If you're 60 to 63, the IRS just let you save $11,750 extra",
+  "id": "super-catch-up"
+ },
+ {
+  "banner": "$21.3B ON BUY NOW, PAY LATER",
+  "event": "Adobe forecasts a record $21.3 billion in buy now, pay later holiday spending for November and December, and a NerdWallet survey found 38% of BNPL holiday shoppers expect not to make every payment on time.",
+  "hack": "Before January, list every buy now, pay later plan you opened, with each payment date and amount, on one calendar. Most people don't realize they stacked four or five plans that all land in the same weeks. Rule going forward: only split a purchase you could pay for in full today.",
+  "hook": "Broke in February? Your buy now, pay later payments are why.",
+  "hookScore": "84",
+  "notes": [
+   "Hook style: the question, framed around a future consequence.",
+   "Post this in the last week of December or first week of January, when the first payments land."
+  ],
+  "order": 10,
+  "pillar": "mkt",
+  "script": "",
+  "sources": [
+   {
+    "label": "Adobe forecast: record $21.3B BNPL this holiday",
+    "url": "https://gcn.com/buy-now-pay-later-holiday-record/24016/"
+   },
+   {
+    "label": "NerdWallet survey: 38% expect to fall short",
+    "url": "https://247wallst.com/investing/2026/11/04/americans-are-turning-to-buy-now-pay-later-for-the-holidays-and-trouble-paying-is-already-brewing/?.tsrc=rss"
+   }
+  ],
+  "status": "Idea",
+  "title": "Broke in February? Your buy now, pay later payments are why.",
+  "id": "bnpl-february"
+ },
+ {
+  "banner": "GOLD: −32% FROM ITS HIGH",
+  "event": "Gold set a record close of $5,477.79 an ounce on January 29, 2026. On December 11 it closed at $3,731, about 32% below that record.",
+  "hack": "\"Safe\" doesn't mean it can't drop. It means it tends to behave differently from stocks. Size it like any other position, so a 30% drop in one asset can't wreck your whole plan, and never buy anything just because it's at an all-time high and on the news.",
+  "hook": "Gold lost 32% since January. You were told it was safe.",
+  "hookScore": "84",
+  "notes": [
+   "Hook style: the contrast.",
+   "\"Since January\" means from the January record high. Check the current price the morning you shoot.",
+   "Pairs with the Bitcoin cycles reel: same lesson, different asset."
+  ],
+  "order": 11,
+  "pillar": "mkt",
+  "script": "",
+  "sources": [
+   {
+    "label": "MeltValue: gold price on December 11, 2026",
+    "url": "https://meltvalue.com/gold-price-on/2026-12-11"
+   },
+   {
+    "label": "CBS News: gold's record high",
+    "url": "https://www.cbsnews.com/news/highest-gold-price-in-history-how-its-changed-from-2025-to-2026"
+   }
+  ],
+  "status": "Idea",
+  "title": "Gold lost 32% since January. You were told it was safe.",
+  "id": "gold-32"
+ },
+ {
+  "banner": "BIGGEST IPO EVER: THE DAY-ONE TRAP",
+  "event": "Anthropic's IPO priced at $83 a share and began trading on the Nasdaq on November 19, 2026. It opened far above that, then closed at $97.17, so buyers who paid the opening price were down by the close while those who got the $83 price were up.",
+  "hack": "Regular investors almost never get the IPO price; they buy at the open, after the hype has already pushed it up. The calmer move is to wait for the first weeks of trading, the end of the quiet period when analyst coverage starts, and real earnings before deciding.",
+  "hook": "Lost money on day one of the biggest IPO ever? You bought it wrong.",
+  "hookScore": "79",
+  "notes": [
+   "Hook style: someone else's result, turned on the viewer.",
+   "Keep it about how IPO day works, not a call on whether this stock is a buy.",
+   "Exact opening price isn't in the sources; say it opened \"far above\" $83."
+  ],
+  "order": 12,
+  "pillar": "ai",
+  "script": "",
+  "sources": [
+   {
+    "label": "Anthropic: IPO close announcement",
+    "url": "https://anthropic.com/news/ipo-close"
+   },
+   {
+    "label": "Bloomberg Tax: shares close at $97.17 on day one",
+    "url": "https://news.bgov.com/tax-insights-and-commentary/anthropic-poised-to-surge-after-107-3-billion-ipo-tops-spacex"
+   },
+   {
+    "label": "Crypto Briefing: close below open; quiet period",
+    "url": "https://cryptobriefing.com/anthropic-dec-14-ipo-coverage-russell-inclusion/"
+   }
+  ],
+  "status": "Idea",
+  "title": "Lost money on day one of the biggest IPO ever? You bought it wrong.",
+  "id": "ipo-open"
  }
 ]
