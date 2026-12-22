@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#0c0c0b);--ink:light-dark(#141413,#efede8);--soft:light-dark(#6f6c66,#94918a);--line:light-dark(#e7e4de,#24231f);--card:light-dark(#ffffff,#141412);--btc:#a8864f;--mkt:#4c6585;--ai:#8a4646;--kids:#5c7556;--tax:#7a7770;--red:#ff3b30}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#0c0c0b);--ink:light-dark(#141413,#efede8);--soft:light-dark(#6f6c66,#94918a);--line:light-dark(#e7e4de,#24231f);--card:light-dark(#ffffff,#141412);--btc:#a8864f;--mkt:#4c6585;--ai:#8a4646;--kids:#5c7556;--tax:#7a7770;--biz:#3d7a74;--red:#ff3b30}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -203,7 +203,7 @@ body.taping{overflow:hidden}
 
 <script>
 {
-const P={btc:['Bitcoin and crypto','var(--btc)'],mkt:['Markets and rates','var(--mkt)'],ai:['AI and jobs','var(--ai)'],kids:['Kids and money','var(--kids)'],tax:['Tax and wealth','var(--tax)']};
+const P={biz:['Business','var(--biz)'],mkt:['Investing and markets','var(--mkt)'],btc:['Crypto','var(--btc)'],tax:['Personal money and tax','var(--tax)'],ai:['AI and tech','var(--ai)'],kids:['Kids and money','var(--kids)']};
 const S=['Idea','Scripted','Filmed','Posted'];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
