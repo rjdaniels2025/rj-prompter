@@ -39,7 +39,7 @@
   "hack": "Bitcoin dropped 84% in 2017–18 and 78% in 2021–22, and hit new highs both times. Most people buy the top and sell the bottom. Do the opposite, slowly.",
   "hook": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000.",
   "hookScore": "79",
-  "length": "~46s",
+  "length": "~64s",
   "notes": [
    "Hook style: the objection. Quote what people are saying, then show you've heard it before.",
    "The two past bottoms were roughly $3,100 (December 2018) and $15,500 (November 2022). \"Around $3,000 and $16,000\" is rounded; check before you shoot.",
@@ -48,7 +48,7 @@
   ],
   "order": 1,
   "pillar": "btc",
-  "script": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000. October last year, it hit $126,000. This month? Below $41,000. And now everybody's Googling Bitcoin. On the way down. Think about that. Where were they at $126,000? 'Cause this isn't new. 2017 to 2018, it dropped 84%. 2021 to 2022? 78%. Both times, people said Bitcoin's dead. Both times, it came back to new highs. So is this time different? Maybe. Nobody knows for sure. But I'll tell you exactly how the wealthy think about it. They don't panic at 60% down. Most people buy at the top. Then sell at the bottom, 'cause they got scared. Prepared people do the opposite. Slowly. So you panicking, or preparing? They've called Bitcoin dead twice. Comment CYCLE and I'll show you how I play it.",
+  "script": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000. And I'm hearing it again right now, because Bitcoin went from $126,000 in October of last year to under $41,000 this month. Funny thing is, that's exactly when everybody starts Googling it. Not on the way up. On the way down. But if you zoom out, we've been here before. From 2017 to 2018 it dropped 84%, and from 2021 to 2022 it dropped 78%. Both times people called it dead, and both times it went on to new highs. Does that mean it happens again? Honestly, nobody knows for sure. But I'll tell you exactly how the wealthy think about a drop like this. Most people buy at the top when it's all over the news, then sell at the bottom 'cause they got scared. The people who build wealth do the opposite. They buy slowly, a little at a time, while everyone else is panicking. So the real question isn't whether Bitcoin's dead. It's whether you're panicking or preparing. They've called it dead twice. Comment CYCLE and I'll show you how I play it.",
   "sources": [
    {
     "label": "Crypto Briefing: Bitcoin market cap fell $843B over the past year",
@@ -152,7 +152,7 @@
   "hack": "Keep loan-to-value low. At 74% with an 87% sell trigger, a 14.9% drop hits it. At 50%, it takes a 42.5% drop. Borrow less than the lender offers.",
   "hook": "You could lose your Bitcoin the way Trump Media almost did.",
   "hookScore": "81",
-  "length": "~52s",
+  "length": "~62s",
   "notes": [
    "Hook style: someone else's near-miss, turned on the viewer.",
    "The $25M payment comes from one unnamed source in Reuters' reporting. Keep \"per Reuters\" on screen.",
@@ -160,7 +160,7 @@
   ],
   "order": 2,
   "pillar": "btc",
-  "script": "You could lose your Bitcoin the way Trump Media almost did. They borrowed $450 million. Two loans, both backed by Bitcoin. Then Bitcoin dropped 26% in one week. One of the lenders called. They had to wire $25 million. Plus about 575 Bitcoin. That's a margin call. Your collateral drops, the lender wants more. Or they sell it. And it all comes down to one number. Loan-to-value. Your loan, divided by what your asset's worth. On that loan, they borrowed 74%. At 87%, the lender can just sell their Bitcoin. That's only about a 15% drop away. But their other loan started at 70%. Same Bitcoin. Same crash. No margin call reported. Now say you borrow 50% instead. Bitcoin can fall over 40% before the lender can touch it. So borrow less than they offer you. 'Cause the lender's max is their safety, not yours. Borrowing against Bitcoin? Save this first.",
+  "script": "You could lose your Bitcoin the way Trump Media almost did. Last month they borrowed $450 million across two loans, and both were backed by their Bitcoin. Then Bitcoin dropped 26% in a single week, and one of the lenders called. Within days, they had to wire $25 million plus about 575 Bitcoin just to keep that loan alive. That's a margin call. When your collateral loses value, the lender wants more. Pay up, or they sell it. Whether that happens to you comes down to one number, your loan-to-value. That's your loan divided by what your asset's worth. On that loan, Trump Media borrowed 74%, and the lender could sell at 87%. That's only about a 15% drop away. Their other loan started lower, at 70%, and through the same crash, no margin call was reported. Now picture borrowing 50% instead. Bitcoin could fall more than 40% before the lender could touch it. That's why you borrow less than they offer you, 'cause the lender's max is their safety, not yours. So if you're borrowing against Bitcoin, save this first.",
   "sources": [
    {
     "label": "Cointelegraph: Trump Media transfers $25M to cover margin call",
@@ -223,7 +223,7 @@
   "hack": "Open the account. US kids born 2025–2028 get $1,000 in a Trump Account. In Canada, the RESP grant adds 20% on the first $2,500 a year: $500 a year, up to $7,200 per child.",
   "hook": "A billionaire gave kids $120 stock. You're missing $7,200.",
   "hookScore": "84",
-  "length": "~44s",
+  "length": "~56s",
   "notes": [
    "Value version: no FutureNest pitch.",
    "Double-check the RESP grant figures on canada.ca before posting.",
@@ -231,7 +231,7 @@
   ],
   "order": 3,
   "pillar": "kids",
-  "script": "A billionaire gave kids $120 stock. You're missing $7,200. Anthropic's co-founder is giving one share to every American kid born 2022 to 2026. About $2.4 billion total. But free money for your kid already exists. Most people never claim it. In the US, kids born 2025 to 2028 get $1,000 from the government. It goes into a Trump Account. In Canada, open an RESP. The government adds 20% on the first $2,500 you put in each year. That's $500 a year. Free. Up to $7,200 per kid. A billionaire gave one share. The government gives more. You just have to open the account. So if your kid has neither one, open it this week. Save this. Don't leave $7,200 on the table.",
+  "script": "A billionaire gave kids $120 stock. You're missing $7,200. Earlier this month, Anthropic's co-founder said he's giving one share to every American kid born between 2022 and 2026. That's about $2.4 billion in total. Which is amazing, but it made me think about all the free money most parents already leave on the table. If you're in the US and your kid was born between 2025 and 2028, the government puts $1,000 into a Trump Account for them. And if you're in Canada, it's the RESP. Every year, the government adds 20% on the first $2,500 you put in. That's $500 a year for free, and it adds up to as much as $7,200 per kid. So a billionaire gave one share, but the government's offering more than that. The only catch is you have to open the account. If your kid doesn't have one yet, make this the week you open it. Save this, and don't leave $7,200 on the table.",
   "sources": [
    {
     "label": "The Next Web: Tom Brown pledges a share each to 20M children",
@@ -298,7 +298,7 @@
   "hack": "Be the person on your team who runs AI: one tool, used on your real work daily for 30 days, then show the results. And keep three months of expenses saved.",
   "hook": "AI cut 1,200 jobs in October. In November, 21,000. You could be next.",
   "hookScore": "82",
-  "length": "~47s",
+  "length": "~51s",
   "notes": [
    "Hook style: before and after, two numbers side by side.",
    "\"AI cut\" is shorthand: these are cuts employers attributed to AI (1,265 in October, 20,992 in November), per Challenger's December 3 report.",
@@ -306,7 +306,7 @@
   ],
   "order": 4,
   "pillar": "ai",
-  "script": "AI cut 1,200 jobs in October. In November, 21,000. You could be next. That's 28% of every layoff announced in November. And it's not just layoffs. Companies are just not hiring the junior roles anymore. So the first jobs to go are the entry-level ones. Admin. Support. The stuff AI does in seconds. So don't compete with AI. Be the person on your team who runs it. Pick one tool. Use it on your actual job every day for 30 days. Then show your boss what you got done. The person who saves the company 10 hours a week isn't getting cut. And while you're at it, stack three months of expenses. 'Cause if 21,000 can go in one month, you want a cushion. 1,200 to 21,000 in one month. Save this before it's your team.",
+  "script": "AI cut 1,200 jobs in October. In November, 21,000. You could be next. That's 28% of every layoff announced last month, and it's not just people getting let go. Companies are also quietly hiring fewer junior people, which means the entry-level jobs go first. Admin, support, all the stuff AI can already do in seconds. So instead of trying to compete with AI, become the person on your team who knows how to run it. Pick one tool and use it on your actual work every day for 30 days. Then show your boss what you got done. 'Cause the person saving the company 10 hours a week isn't the one getting cut. And while you're building that, stack three months of expenses on the side, so if your role does get hit, you've got a cushion. 1,200 to 21,000 in one month. Save this before it's your team.",
   "sources": [
    {
     "label": "FourWeekMBA: AI blamed for 20,992 November job cuts",
@@ -369,7 +369,7 @@
   "hack": "Use your mortgage's prepayment privileges (often 10–20% of the original balance a year, no penalty), and if you renew in the next few months, ask for a rate hold of up to 120 days.",
   "hook": "If your mortgage renews in 2027, watch this before you sign.",
   "hookScore": "78",
-  "length": "~51s",
+  "length": "~61s",
   "notes": [
    "Hook style: the callout. It speaks to one specific group, people renewing in 2027.",
    "Prepayment limits and rate-hold lengths vary by lender. Keep \"usually\" and \"many\".",
@@ -377,7 +377,7 @@
   ],
   "order": 5,
   "pillar": "mkt",
-  "script": "If your mortgage renews in 2027, watch this before you sign. On December 9, the Bank of Canada raised rates to 2.75%. Same day, the Fed hiked to 4 to 4.25%. And they're projecting two more hikes next year. So if you're variable, or you're renewing soon, this hits you. But most people never use this. Most closed mortgages have prepayment privileges. Usually 10 to 20% of your original balance, every year. No penalty. Every dollar you put down there stops getting charged interest. At a higher rate, that's a guaranteed return on every dollar. And if you're renewing in the next few months, ask your lender for a rate hold. Many give you up to 120 days. Lock today's rate before the next hike. Check your mortgage papers tonight. Look for the word prepayment. Renewing in 2027? Ask for that rate hold before you sign.",
+  "script": "If your mortgage renews in 2027, watch this before you sign. On December 9, the Bank of Canada raised rates to 2.75%, and the Fed raised the same day, to 4 to 4.25%. The Fed's own projections point to two more hikes next year, so if you're variable or renewing soon, you're going to feel it. Fast. But most mortgages already give you a way to fight back, and most people never use it. They're called prepayment privileges. Most closed mortgages let you put down 10 to 20% of the original balance every year, with no penalty. And every dollar you put down stops getting charged interest, so when rates are higher, that's basically a guaranteed return. Then if your renewal is in the next few months, ask your lender for a rate hold. Many will lock today's rate for up to 120 days, so you're covered before the next hike. So tonight, pull out your mortgage papers. Look for one word. Prepayment. And if you're renewing in 2027, ask for that rate hold before you sign.",
   "sources": [
    {
     "label": "Bank of Canada: raises the policy rate to 2¾%",
@@ -440,7 +440,7 @@
   "hack": "Never reuse a Bitcoin address. Sending from an address puts its public key on-chain, which is what a future quantum attack would target. Use a fresh address each time and move old reused-address balances to a new one.",
   "hook": "Stop reusing your Bitcoin address. AI just made it a real risk.",
   "hookScore": "86",
-  "length": "~46s",
+  "length": "~56s",
   "notes": [
    "Hook style: the direct command. Tell them to stop doing one thing.",
    "Accurate framing: today's Bitcoin isn't breakable; the risk is a future quantum computer, and exposed public keys are the weak spot.",
@@ -448,7 +448,7 @@
   ],
   "order": 6,
   "pillar": "btc",
-  "script": "Stop reusing your Bitcoin address. AI just made it a real risk. Early December, Bitcoin dropped below $41,000. And one of the big fears was AI cracking Bitcoin's encryption. Even Cloudflare's CEO said Bitcoin has to prepare for AI and quantum risks. Now, nobody can break it today. But every time you send from an address, your public key goes public. That's what a future quantum computer would go after. Coins in an address that's never sent are way harder to hit. So use a fresh receiving address every time. Most wallets do it for you. Been sending from the same address for years? Move what's left to a new one. Takes five minutes and one fee. Everybody's panicking about AI and Bitcoin. Reusing a Bitcoin address is the part you can actually fix.",
+  "script": "Stop reusing your Bitcoin address. AI just made it a real risk. Earlier this month, Bitcoin dropped below $41,000, and one of the big fears behind it was AI cracking Bitcoin's encryption. Even Cloudflare's CEO said Bitcoin has to start preparing for AI and quantum risks. To be clear, nobody can break it today. Not even close. But if it ever happens, the first coins at risk are the ones whose public key is already out there. And your public key goes public every time you send from an address. Coins sitting in an address that's never sent anything are a lot harder to go after. That's why you want a fresh receiving address every time, and most wallets already do that for you. If you've been sending from the same address for years, move what's left to a new one. Five minutes, one fee. Done. Everybody's panicking about AI and Bitcoin, but reusing a Bitcoin address is the part you can actually fix.",
   "sources": [
    {
     "label": "Crypto news: Bitcoin sell-off driven by AI cryptography fears",
@@ -503,14 +503,14 @@
   "hack": "Teach the skills AI is weak at (trades, selling, leading people), and let your kid use AI early to build something with their name on it.",
   "hook": "AI could take 15% of jobs before your kid turns 18.",
   "hookScore": "84",
-  "length": "~52s",
+  "length": "~62s",
   "notes": [
    "BCG's figure is up to 15% of US jobs over five years. The hook says \"before your kid turns 18\", which is a longer window, so it holds.",
    "The list of skills AI is bad at is your opinion. Say it like one."
   ],
   "order": 7,
   "pillar": "ai",
-  "script": "AI could take 15% of jobs before your kid turns 18. Boston Consulting Group says up to 15% of US jobs could be gone in five years. Last month, companies blamed AI for almost 21,000 layoffs. Your kid's 3. By 18, the job market looks completely different. So the question is, what do you actually teach them? School teaches them to memorize. AI already wins that. Here's what AI is still bad at. Working with their hands. The trades. Selling. Getting a real person to say yes. And leading people. Nobody wants to follow a chatbot. And let your kid use AI early. Not to cheat. To build something. A business, a video, a game. With their name on it. A kid who runs AI at 12 isn't scared of it at 18. AI could take 15% of jobs. Make sure your kid's the one running it.",
+  "script": "AI could take 15% of jobs before your kid turns 18. Boston Consulting Group says up to 15% of US jobs could be gone in the next five years, and just last month companies blamed AI for almost 21,000 layoffs. So if your kid's 3 right now, the job market they walk into at 18 is going to look completely different. Which raises the real question. What do you actually teach them? 'Cause school mostly teaches kids to memorize, and AI already wins at that. What AI still can't do well is the hands-on stuff, like the trades. It's bad at selling, at getting a real person to say yes. And it's bad at leading people, 'cause nobody wants to follow a chatbot. So teach them those, and let them use AI early. Not to cheat, but to build something with their name on it, like a little business, a video or a game. A kid who's running AI at 12 isn't scared of it at 18. AI could take 15% of jobs. Make sure your kid's the one running it.",
   "sources": [
    {
     "label": "CBS News: BCG projection on jobs",
