@@ -674,6 +674,7 @@
   "hack": "If a cyberattack takes down banks or card payments for a few days, tap and online banking stop working. Keep a few days of essentials in small bills at home, turn on app-based two-factor sign-in (not just text codes) for your bank and email, and keep a written list of your accounts and the bank's phone numbers somewhere offline.",
   "hook": "Stop keeping zero cash at home. Ottawa just warned you why.",
   "hookScore": "84",
+  "length": "~65s",
   "notes": [
    "Hook style: the direct command.",
    "Brand new (Dec 19). Works for Canada and the US.",
@@ -681,14 +682,14 @@
   ],
   "order": 13,
   "pillar": "mkt",
-  "script": "",
+  "script": "Stop keeping zero cash at home. Ottawa just warned you why. On December 19, the federal government told Canadians to get ready for AI-driven cyberattacks, and one of the first things on the list was keeping emergency cash on hand. Almost nobody carries cash anymore. Everything's tap, apps and online banking. So if an attack takes down the banks or the payment networks for even two or three days, most people can't buy groceries, gas or anything else. Canada's own emergency guidance says be ready to take care of yourself for at least 72 hours. So keep three days of groceries and gas money in small bills, somewhere safe at home. Not your savings. Just enough to get through. Then lock down the accounts that matter. Turn on two-factor sign-in with an authenticator app for your bank and your email, not just text codes. And write down which banks you use and their phone numbers, and keep that list somewhere offline. It's the kind of thing nobody thinks about until the day they need it. So stop keeping zero cash at home. Save this and set it up this week.",
   "sources": [
    {
     "label": "Yahoo News Canada bulletin, Dec 19: emergency kit for cyberattacks",
     "url": "https://ca.news.yahoo.com/latest-news-bulletin-december-19th-170026822.html"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Stop keeping zero cash at home. Ottawa just warned you why.",
   "id": "cash-at-home"
  },
@@ -698,6 +699,7 @@
   "hack": "Leverage means a small move against you closes your position automatically, and you lose your whole stake. At 10x, a 10% move wipes you out; at 20x it takes 5%. Bitcoin moved about 2% in that one hour. If you trade, use little or no leverage and never size a position you can't afford to lose.",
   "hook": "You could lose everything in one hour if you trade Bitcoin with leverage.",
   "hookScore": "75",
+  "length": "~59s",
   "notes": [
    "Hook style: the consequence, a what-if aimed at the viewer.",
    "The people wiped out were betting Bitcoin would fall (shorts). Say that; it's the twist.",
@@ -705,7 +707,7 @@
   ],
   "order": 14,
   "pillar": "btc",
-  "script": "",
+  "script": "You could lose everything in one hour if you trade Bitcoin with leverage. Friday night, Bitcoin broke above $46,400 and hit $47,279 within the hour. That's less than a 2% move, but it wiped out around $400 million in positions. And the people who got wiped out weren't buyers. They were betting Bitcoin would fall. They were using borrowed money. Lots of it. And the more you borrow, the smaller the move it takes to close you out. Borrow at 10 times, and roughly a 10% move against you wipes out your whole stake. At 20 times, it's 5%. At 50 times, it's just 2%. I trade crypto myself, and that's the math most people never actually do. Bitcoin moves 2% in an hour all the time, so if you're borrowing big, it's not a question of if. It's when. One bad hour. So borrow little or nothing, and never put in money you can't afford to lose. 'Cause one hour is all it took to wipe out $400 million in Bitcoin bets.",
   "sources": [
    {
     "label": "The Sunday Crypto Desk, Dec 20: $400M of shorts liquidated",
@@ -716,7 +718,7 @@
     "url": "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-20-2026"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "You could lose everything in one hour trading Bitcoin with leverage",
   "id": "leverage-hour"
  },
@@ -726,6 +728,7 @@
   "hack": "If your money sits in a regular savings account paying close to nothing while prices rise 3.7% a year, it shrinks every year. Check the rate your bank actually pays, then compare high-interest savings accounts, GICs or Treasury bills for money you won't need right away. Keep the emergency fund liquid, but make it earn.",
   "hook": "Earning under 3.7% on your savings? You're losing money to inflation.",
   "hookScore": "83",
+  "length": "~56s",
   "notes": [
    "Hook style: the question.",
    "3.7% is the US figure. For a Canadian version, use Canada's latest CPI.",
@@ -733,7 +736,7 @@
   ],
   "order": 15,
   "pillar": "mkt",
-  "script": "",
+  "script": "Earning under 3.7% on your savings? You're losing money to inflation. The latest numbers out of the US show prices up 3.7% over the past year. So if your savings account pays you half a percent, your money's actually shrinking every year. It just doesn't look like it, 'cause the number in your account never goes down. Meanwhile, the people lending money to the government are getting paid. As of today, the 10-year Treasury pays about 5%. That's the gap most people never look at. So open your banking app tonight and find the actual interest rate on your savings. If it's way below inflation, compare a high-interest savings account, a GIC if you're in Canada, or Treasury bills if you're in the US, for money you won't need right away. Keep your emergency fund easy to reach, but there's no reason it should sit there earning nothing. 'Cause anything earning under 3.7% right now is losing money to inflation.",
   "sources": [
    {
     "label": "Kalshi: November CPI 3.7% (Dec 10 release)",
@@ -744,7 +747,7 @@
     "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Earning under 3.7% on your savings? You're losing money to inflation.",
   "id": "savings-inflation"
  },
@@ -754,6 +757,7 @@
   "hack": "When growth stalls, companies freeze hiring before they cut. Build three to six months of expenses now, pay down variable-rate debt while you still have income, and make yourself the person your company can't lose. Stalls are when cushions matter, not when you panic.",
   "hook": "Your job's at risk. Canada's economy has barely grown since June.",
   "hookScore": "79",
+  "length": "~65s",
   "notes": [
    "Hook style: the blunt warning.",
    "Use \"barely grown\", not \"recession\". It isn't officially one.",
@@ -761,7 +765,7 @@
   ],
   "order": 16,
   "pillar": "mkt",
-  "script": "",
+  "script": "Your job's at risk. Canada's economy has barely grown since June. Late last week we got the newest estimate. October grew just 0.1%, after the economy shrank 0.3% in September. Retail sales fell 1.3%, and wholesale fell 1.5%. In plain English, people and businesses are spending less. Add in the Bank of Canada raising rates again this month, and you've got an economy that's slowing while borrowing gets more expensive. Now, this isn't a recession, at least not officially. But this is exactly when companies stop hiring, and the cuts usually come after that. So use the time while things are still okay. Build three to six months of expenses in savings, and if you've got variable-rate debt, pay it down while you still have the income. And at work, be the person who's hard to replace. Take on the thing that makes the company money or saves it time. Nobody gets to pick when the economy slows down. You do get to pick how ready you are. Your job's at risk if you wait. Save this before Canada's economy makes the call for you.",
   "sources": [
    {
     "label": "FinScans, Dec 19: October GDP expected +0.1%",
@@ -772,7 +776,7 @@
     "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/monthly-economic-monitor-canada.pdf"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Your job's at risk. Canada's economy has barely grown since June.",
   "id": "canada-stall"
  },
@@ -782,6 +786,7 @@
   "hack": "Most of those roles aren't research jobs. The biggest groups are applied AI engineering and AI product, then data science and data engineering. The move is to become the person in your current field who builds with AI, and get it on your resume with a real project.",
   "hook": "You could lose your job to AI, or get paid $183,000 to run it.",
   "hookScore": "76",
+  "length": "~61s",
   "notes": [
    "Hook style: the contrast.",
    "The flip side to your AI layoffs reels. Post it after one of those.",
@@ -789,14 +794,14 @@
   ],
   "order": 17,
   "pillar": "ai",
-  "script": "",
+  "script": "You could lose your job to AI, or get paid $183,000 to run it. A hiring report out last week found 5% of all job postings on company career sites are now AI roles. That's about 124,000 jobs, at a median salary of $183,358. So while companies are cutting jobs because of AI, they're also paying a fortune for people who know how to use it. Think about that. And no, these jobs aren't just for PhDs. The biggest group is applied AI, people building AI into real products and real work. Right behind it is data, the people who organize the information AI runs on. Which means the easiest way in usually isn't switching careers. It's becoming the person in your own field who builds with AI. If you're in marketing, build an AI workflow that saves your team hours. If you're in finance, automate the reports nobody wants to do. Then put it on your resume. Real project. Real results. 'Cause the same technology that could take your job could also pay you $183,000 to run it.",
   "sources": [
    {
     "label": "Automation Roles: 5% of postings are AI roles, Dec 2026",
     "url": "https://automationroles.ai/blog/ai-roles-5-percent-company-job-postings-december-2026"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "You could lose your job to AI, or get paid $183,000 to run it",
   "id": "ai-183k"
  }
