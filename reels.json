@@ -1,0 +1,524 @@
+[
+ {
+  "banner": "BITCOIN: $126K → $41K",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "BITCOIN: $126K → $41K, red falling chart"
+   },
+   {
+    "t": "0:06",
+    "text": "Google Trends spike graphic"
+   },
+   {
+    "t": "0:12",
+    "text": "2018: −84%, chart cut-in"
+   },
+   {
+    "t": "0:15",
+    "text": "2022: −78%"
+   },
+   {
+    "t": "0:19",
+    "text": "BOTH TIMES: NEW HIGHS"
+   },
+   {
+    "t": "0:30",
+    "text": "BUY TOP. SELL BOTTOM."
+   },
+   {
+    "t": "0:36",
+    "text": "PANICKING OR PREPARING?"
+   },
+   {
+    "t": "0:40",
+    "text": "COMMENT \"CYCLE\""
+   }
+  ],
+  "event": "Bitcoin fell below $41,000 in early December 2026, down from its $126,080 record in October 2025.",
+  "hack": "Bitcoin dropped 84% in 2017–18 and 78% in 2021–22, and hit new highs both times. Most people buy the top and sell the bottom. Do the opposite, slowly.",
+  "hook": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000.",
+  "hookScore": "79",
+  "length": "~46s",
+  "notes": [
+   "Hook style: the objection. Quote what people are saying, then show you've heard it before.",
+   "The two past bottoms were roughly $3,100 (December 2018) and $15,500 (November 2022). \"Around $3,000 and $16,000\" is rounded; check before you shoot.",
+   "Check the current price the morning you shoot. It moves daily.",
+   "Ending repeats \"dead\" and \"twice\" so the replay loops into the hook."
+  ],
+  "order": 1,
+  "pillar": "btc",
+  "script": "\"Bitcoin's dead.\" I've heard that twice before, at around $3,000 and $16,000. October last year, it hit $126,000. This month? Below $41,000. And now everybody's Googling Bitcoin. On the way down. Think about that. Where were they at $126,000? 'Cause this isn't new. 2017 to 2018, it dropped 84%. 2021 to 2022? 78%. Both times, people said Bitcoin's dead. Both times, it came back to new highs. So is this time different? Maybe. Nobody knows for sure. But I'll tell you exactly how the wealthy think about it. They don't panic at 60% down. Most people buy at the top. Then sell at the bottom, 'cause they got scared. Prepared people do the opposite. Slowly. So you panicking, or preparing? They've called Bitcoin dead twice. Comment CYCLE and I'll show you how I play it.",
+  "sources": [
+   {
+    "label": "Crypto Briefing: Bitcoin market cap fell $843B over the past year",
+    "url": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/"
+   },
+   {
+    "label": "Bitcoin.com: price history and past drawdowns",
+    "url": "https://www.bitcoin.com/de/price/btc/"
+   },
+   {
+    "label": "Bitcoin price, December 2026",
+    "url": "https://originalpricing.com/bitcoin-price/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Bitcoin is down 60%. Here's why I'm not panicking.",
+  "id": "btc-cycles"
+ },
+ {
+  "banner": "TRUMP MEDIA: $25M MARGIN CALL",
+  "caption": "Trump Media took a Bitcoin loan and got a margin call days later. One number would've saved them.\n\nIt's called loan-to-value. Borrow 74% of your Bitcoin's value and a 15% drop can put you in liquidation range. Borrow 50% and it takes a 40%+ drop.\n\nThe lender's max is their safety, not yours. Borrow less than they offer.\n\nSave this before you ever borrow against crypto, your house or your portfolio.\n\nNot financial advice.\n\n#bitcoin #crypto #personalfinance #moneytips #investing",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Banner + news headline screenshot"
+   },
+   {
+    "t": "0:03",
+    "text": "$450M LOAN = BTC"
+   },
+   {
+    "t": "0:07",
+    "text": "−26% IN 1 WEEK, red candles"
+   },
+   {
+    "t": "0:09",
+    "text": "LENDER CALLING…"
+   },
+   {
+    "t": "0:11",
+    "text": "$25M + 575 BTC (per Reuters)"
+   },
+   {
+    "t": "0:14",
+    "text": "MARGIN CALL"
+   },
+   {
+    "t": "0:16",
+    "text": "PAY MORE, OR THEY SELL"
+   },
+   {
+    "t": "0:19",
+    "text": "LOAN-TO-VALUE (LTV)"
+   },
+   {
+    "t": "0:23",
+    "text": "LOAN ÷ ASSET = LTV"
+   },
+   {
+    "t": "0:25",
+    "text": "74% LTV, bar fills to 74"
+   },
+   {
+    "t": "0:27",
+    "text": "87% = THEY SELL, red line on bar"
+   },
+   {
+    "t": "0:30",
+    "text": "ONLY 15% ROOM"
+   },
+   {
+    "t": "0:33",
+    "text": "LOAN #2: 70% LTV, second bar"
+   },
+   {
+    "t": "0:35",
+    "text": "NO MARGIN CALL ✓"
+   },
+   {
+    "t": "0:38",
+    "text": "50% LTV, half-filled bar"
+   },
+   {
+    "t": "0:40",
+    "text": "42% ROOM, big green gap"
+   },
+   {
+    "t": "0:44",
+    "text": "BORROW LESS THAN THEY OFFER"
+   },
+   {
+    "t": "0:47",
+    "text": "THEIR MAX ≠ YOUR SAFETY"
+   },
+   {
+    "t": "0:50",
+    "text": "SAVE THIS + handle end card"
+   }
+  ],
+  "event": "Trump Media borrowed $450M against Bitcoin in late November 2026 and met a reported margin call on December 4 with $25M plus about 575 BTC.",
+  "hack": "Keep loan-to-value low. At 74% with an 87% sell trigger, a 14.9% drop hits it. At 50%, it takes a 42.5% drop. Borrow less than the lender offers.",
+  "hook": "You could lose your Bitcoin the way Trump Media almost did.",
+  "hookScore": "81",
+  "length": "~52s",
+  "notes": [
+   "Hook style: someone else's near-miss, turned on the viewer.",
+   "The $25M payment comes from one unnamed source in Reuters' reporting. Keep \"per Reuters\" on screen.",
+   "The bars from 0:25 to 0:40 carry the whole idea. If you build one custom graphic, make it that."
+  ],
+  "order": 2,
+  "pillar": "btc",
+  "script": "You could lose your Bitcoin the way Trump Media almost did. They borrowed $450 million. Two loans, both backed by Bitcoin. Then Bitcoin dropped 26% in one week. One of the lenders called. They had to wire $25 million. Plus about 575 Bitcoin. That's a margin call. Your collateral drops, the lender wants more. Or they sell it. And it all comes down to one number. Loan-to-value. Your loan, divided by what your asset's worth. On that loan, they borrowed 74%. At 87%, the lender can just sell their Bitcoin. That's only about a 15% drop away. But their other loan started at 70%. Same Bitcoin. Same crash. No margin call reported. Now say you borrow 50% instead. Bitcoin can fall over 40% before the lender can touch it. So borrow less than they offer you. 'Cause the lender's max is their safety, not yours. Borrowing against Bitcoin? Save this first.",
+  "sources": [
+   {
+    "label": "Cointelegraph: Trump Media transfers $25M to cover margin call",
+    "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report"
+   },
+   {
+    "label": "Crypto Briefing: loan terms (74% and 70% LTV, 87% trigger)",
+    "url": "https://cryptobriefing.com/trump-media-margin-call-bitcoin-loan/"
+   },
+   {
+    "label": "Blockhead: Bitcoin's 26% weekly drop",
+    "url": "https://www.blockhead.co/2026/12/09/trump-medias-bitcoin-bet-goes-bad-margin-call-exposes-a-balance-sheet-trap/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "The $25M Bitcoin margin call",
+  "id": "margin-call"
+ },
+ {
+  "banner": "BILLIONAIRE GIVES 20M KIDS FREE STOCK",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "BILLIONAIRE GIVES 20M KIDS FREE STOCK + headline"
+   },
+   {
+    "t": "0:03",
+    "text": "1 SHARE · BORN 2022–2026"
+   },
+   {
+    "t": "0:08",
+    "text": "$2.4B TOTAL"
+   },
+   {
+    "t": "0:12",
+    "text": "FREE MONEY MOST PARENTS MISS"
+   },
+   {
+    "t": "0:18",
+    "text": "US: $1,000 (born 2025–2028)"
+   },
+   {
+    "t": "0:24",
+    "text": "CANADA: RESP +20%"
+   },
+   {
+    "t": "0:30",
+    "text": "$500/YR → UP TO $7,200"
+   },
+   {
+    "t": "0:38",
+    "text": "OPEN THE ACCOUNT"
+   },
+   {
+    "t": "0:41",
+    "text": "SAVE THIS"
+   }
+  ],
+  "event": "On December 11, 2026, Anthropic co-founder Tom Brown pledged one share each (about $120) to nearly 20 million US kids born 2022–2026, through Trump Accounts.",
+  "hack": "Open the account. US kids born 2025–2028 get $1,000 in a Trump Account. In Canada, the RESP grant adds 20% on the first $2,500 a year: $500 a year, up to $7,200 per child.",
+  "hook": "A billionaire gave kids $120 stock. You're missing $7,200.",
+  "hookScore": "84",
+  "length": "~44s",
+  "notes": [
+   "Value version: no FutureNest pitch.",
+   "Double-check the RESP grant figures on canada.ca before posting.",
+   "Beats 4–6 have no numbers; keep the b-roll moving there."
+  ],
+  "order": 3,
+  "pillar": "kids",
+  "script": "A billionaire gave kids $120 stock. You're missing $7,200. Anthropic's co-founder is giving one share to every American kid born 2022 to 2026. About $2.4 billion total. But free money for your kid already exists. Most people never claim it. In the US, kids born 2025 to 2028 get $1,000 from the government. It goes into a Trump Account. In Canada, open an RESP. The government adds 20% on the first $2,500 you put in each year. That's $500 a year. Free. Up to $7,200 per kid. A billionaire gave one share. The government gives more. You just have to open the account. So if your kid has neither one, open it this week. Save this. Don't leave $7,200 on the table.",
+  "sources": [
+   {
+    "label": "The Next Web: Tom Brown pledges a share each to 20M children",
+    "url": "https://thenextweb.com/news/anthropic-co-founder-tom-brown-pledges-a-share-each-to-20-million-children"
+   },
+   {
+    "label": "SF Standard: kids born 2022–2026 get a share",
+    "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/"
+   },
+   {
+    "label": "Government of Canada: Canada Education Savings Grant (check figures)",
+    "url": ""
+   }
+  ],
+  "status": "Scripted",
+  "title": "A billionaire gave kids $120 stock. You're missing $7,200.",
+  "id": "free-money-kids"
+ },
+ {
+  "banner": "AI CUT 21,000 JOBS IN 1 MONTH",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI CUT 21,000 JOBS IN 1 MONTH + headline"
+   },
+   {
+    "t": "0:04",
+    "text": "OCT: 1,265 → NOV: 20,992 (bar jumps)"
+   },
+   {
+    "t": "0:09",
+    "text": "28% OF ALL LAYOFFS"
+   },
+   {
+    "t": "0:13",
+    "text": "JUNIOR ROLES: NOT HIRING"
+   },
+   {
+    "t": "0:19",
+    "text": "ADMIN · SUPPORT · ENTRY-LEVEL"
+   },
+   {
+    "t": "0:24",
+    "text": "DON'T COMPETE. RUN IT."
+   },
+   {
+    "t": "0:30",
+    "text": "1 TOOL · 30 DAYS"
+   },
+   {
+    "t": "0:37",
+    "text": "SAVE 10 HRS/WEEK = SAFE"
+   },
+   {
+    "t": "0:42",
+    "text": "3 MONTHS OF EXPENSES"
+   },
+   {
+    "t": "0:48",
+    "text": "SAVE THIS"
+   }
+  ],
+  "event": "Challenger's December 3, 2026 report: employers cited AI for 20,992 of 75,321 US job cuts in November (28%), up from 1,265 in October.",
+  "hack": "Be the person on your team who runs AI: one tool, used on your real work daily for 30 days, then show the results. And keep three months of expenses saved.",
+  "hook": "AI cut 1,200 jobs in October. In November, 21,000. You could be next.",
+  "hookScore": "82",
+  "length": "~47s",
+  "notes": [
+   "Hook style: before and after, two numbers side by side.",
+   "\"AI cut\" is shorthand: these are cuts employers attributed to AI (1,265 in October, 20,992 in November), per Challenger's December 3 report.",
+   "\"10 hours a week\" is an example, not a statistic."
+  ],
+  "order": 4,
+  "pillar": "ai",
+  "script": "AI cut 1,200 jobs in October. In November, 21,000. You could be next. That's 28% of every layoff announced in November. And it's not just layoffs. Companies are just not hiring the junior roles anymore. So the first jobs to go are the entry-level ones. Admin. Support. The stuff AI does in seconds. So don't compete with AI. Be the person on your team who runs it. Pick one tool. Use it on your actual job every day for 30 days. Then show your boss what you got done. The person who saves the company 10 hours a week isn't getting cut. And while you're at it, stack three months of expenses. 'Cause if 21,000 can go in one month, you want a cushion. 1,200 to 21,000 in one month. Save this before it's your team.",
+  "sources": [
+   {
+    "label": "FourWeekMBA: AI blamed for 20,992 November job cuts",
+    "url": "https://fourweekmba.com/ai-blamed-for-20992-us-job-cuts-in-november-28-of-total/"
+   },
+   {
+    "label": "CBS News: AI layoffs and entry-level hiring",
+    "url": "https://www.cbsnews.com/news/ai-layoffs-hiring-entry-level-workers/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "AI layoffs went up 16x in one month",
+  "id": "ai-21k"
+ },
+ {
+  "banner": "BOTH CENTRAL BANKS JUST HIKED",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "BOTH CENTRAL BANKS JUST HIKED"
+   },
+   {
+    "t": "0:04",
+    "text": "BoC → 2.75%"
+   },
+   {
+    "t": "0:08",
+    "text": "FED → 4–4.25%"
+   },
+   {
+    "t": "0:11",
+    "text": "+2 MORE HIKES PROJECTED"
+   },
+   {
+    "t": "0:15",
+    "text": "VARIABLE? RENEWING? THIS HITS YOU"
+   },
+   {
+    "t": "0:22",
+    "text": "PREPAYMENT PRIVILEGES"
+   },
+   {
+    "t": "0:25",
+    "text": "10–20% A YEAR · NO PENALTY"
+   },
+   {
+    "t": "0:31",
+    "text": "PREPAY = GUARANTEED RETURN"
+   },
+   {
+    "t": "0:38",
+    "text": "RATE HOLD: UP TO 120 DAYS"
+   },
+   {
+    "t": "0:45",
+    "text": "FIND THE WORD \"PREPAYMENT\""
+   }
+  ],
+  "event": "December 9, 2026: Bank of Canada raised to 2.75%; the Fed raised to 4–4.25% and projects two more hikes in 2027.",
+  "hack": "Use your mortgage's prepayment privileges (often 10–20% of the original balance a year, no penalty), and if you renew in the next few months, ask for a rate hold of up to 120 days.",
+  "hook": "If your mortgage renews in 2027, watch this before you sign.",
+  "hookScore": "78",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the callout. It speaks to one specific group, people renewing in 2027.",
+   "Prepayment limits and rate-hold lengths vary by lender. Keep \"usually\" and \"many\".",
+   "Mostly a Canadian angle; most US mortgages allow prepaying without a set yearly cap."
+  ],
+  "order": 5,
+  "pillar": "mkt",
+  "script": "If your mortgage renews in 2027, watch this before you sign. On December 9, the Bank of Canada raised rates to 2.75%. Same day, the Fed hiked to 4 to 4.25%. And they're projecting two more hikes next year. So if you're variable, or you're renewing soon, this hits you. But most people never use this. Most closed mortgages have prepayment privileges. Usually 10 to 20% of your original balance, every year. No penalty. Every dollar you put down there stops getting charged interest. At a higher rate, that's a guaranteed return on every dollar. And if you're renewing in the next few months, ask your lender for a rate hold. Many give you up to 120 days. Lock today's rate before the next hike. Check your mortgage papers tonight. Look for the word prepayment. Renewing in 2027? Ask for that rate hold before you sign.",
+  "sources": [
+   {
+    "label": "Bank of Canada: raises the policy rate to 2¾%",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/?theme_mode=light"
+   },
+   {
+    "label": "Central Banking: Fed delivers 25bp hike",
+    "url": "https://www.centralbanking.com/node/7978186"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Your mortgage lets you prepay up to 20% a year",
+  "id": "rate-hikes"
+ },
+ {
+  "banner": "AI FEARS CRASH BITCOIN",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI FEARS CRASH BITCOIN"
+   },
+   {
+    "t": "0:03",
+    "text": "BTC BELOW $41,000"
+   },
+   {
+    "t": "0:06",
+    "text": "FEAR: AI CRACKS ENCRYPTION"
+   },
+   {
+    "t": "0:10",
+    "text": "Cloudflare CEO headline"
+   },
+   {
+    "t": "0:15",
+    "text": "NOT BREAKABLE TODAY"
+   },
+   {
+    "t": "0:20",
+    "text": "SEND = PUBLIC KEY EXPOSED (diagram)"
+   },
+   {
+    "t": "0:27",
+    "text": "NEVER-SENT ADDRESS = HARDER TARGET"
+   },
+   {
+    "t": "0:31",
+    "text": "NEVER REUSE AN ADDRESS"
+   },
+   {
+    "t": "0:38",
+    "text": "OLD ADDRESS → NEW ADDRESS"
+   },
+   {
+    "t": "0:44",
+    "text": "5 MINUTES · 1 FEE"
+   }
+  ],
+  "event": "Early December 2026: fears of an AI-led breakthrough in cryptography drove Bitcoin below $41,000; Cloudflare's CEO warned Bitcoin must prepare for AI and quantum risks.",
+  "hack": "Never reuse a Bitcoin address. Sending from an address puts its public key on-chain, which is what a future quantum attack would target. Use a fresh address each time and move old reused-address balances to a new one.",
+  "hook": "Stop reusing your Bitcoin address. AI just made it a real risk.",
+  "hookScore": "86",
+  "length": "~46s",
+  "notes": [
+   "Hook style: the direct command. Tell them to stop doing one thing.",
+   "Accurate framing: today's Bitcoin isn't breakable; the risk is a future quantum computer, and exposed public keys are the weak spot.",
+   "Older address types expose the public key even before spending. Worth a follow-up reel."
+  ],
+  "order": 6,
+  "pillar": "btc",
+  "script": "Stop reusing your Bitcoin address. AI just made it a real risk. Early December, Bitcoin dropped below $41,000. And one of the big fears was AI cracking Bitcoin's encryption. Even Cloudflare's CEO said Bitcoin has to prepare for AI and quantum risks. Now, nobody can break it today. But every time you send from an address, your public key goes public. That's what a future quantum computer would go after. Coins in an address that's never sent are way harder to hit. So use a fresh receiving address every time. Most wallets do it for you. Been sending from the same address for years? Move what's left to a new one. Takes five minutes and one fee. Everybody's panicking about AI and Bitcoin. Reusing a Bitcoin address is the part you can actually fix.",
+  "sources": [
+   {
+    "label": "Crypto news: Bitcoin sell-off driven by AI cryptography fears",
+    "url": "https://cryptonews.net/news/bitcoin/33863491/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Never reuse a Bitcoin address",
+  "id": "ai-breaks-btc"
+ },
+ {
+  "banner": "AI WILL REPLACE YOU BEFORE YOUR KID GRADUATES",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI WILL REPLACE YOU BEFORE YOUR KID GRADUATES"
+   },
+   {
+    "t": "0:04",
+    "text": "UP TO 15% OF JOBS · 5 YEARS (BCG)"
+   },
+   {
+    "t": "0:09",
+    "text": "21,000 AI LAYOFFS LAST MONTH"
+   },
+   {
+    "t": "0:13",
+    "text": "AGE 3 → 18 timeline"
+   },
+   {
+    "t": "0:20",
+    "text": "MEMORIZING: AI WINS"
+   },
+   {
+    "t": "0:25",
+    "text": "HANDS · SELLING · LEADING"
+   },
+   {
+    "t": "0:35",
+    "text": "USE AI TO BUILD, NOT CHEAT"
+   },
+   {
+    "t": "0:42",
+    "text": "RUNS AI AT 12 → UNAFRAID AT 18"
+   },
+   {
+    "t": "0:48",
+    "text": "SAVE THIS"
+   }
+  ],
+  "event": "Ties to the November AI layoff numbers; BCG projects up to 15% of US jobs could be eliminated over five years.",
+  "hack": "Teach the skills AI is weak at (trades, selling, leading people), and let your kid use AI early to build something with their name on it.",
+  "hook": "AI could take 15% of jobs before your kid turns 18.",
+  "hookScore": "84",
+  "length": "~52s",
+  "notes": [
+   "BCG's figure is up to 15% of US jobs over five years. The hook says \"before your kid turns 18\", which is a longer window, so it holds.",
+   "The list of skills AI is bad at is your opinion. Say it like one."
+  ],
+  "order": 7,
+  "pillar": "ai",
+  "script": "AI could take 15% of jobs before your kid turns 18. Boston Consulting Group says up to 15% of US jobs could be gone in five years. Last month, companies blamed AI for almost 21,000 layoffs. Your kid's 3. By 18, the job market looks completely different. So the question is, what do you actually teach them? School teaches them to memorize. AI already wins that. Here's what AI is still bad at. Working with their hands. The trades. Selling. Getting a real person to say yes. And leading people. Nobody wants to follow a chatbot. And let your kid use AI early. Not to cheat. To build something. A business, a video, a game. With their name on it. A kid who runs AI at 12 isn't scared of it at 18. AI could take 15% of jobs. Make sure your kid's the one running it.",
+  "sources": [
+   {
+    "label": "CBS News: BCG projection on jobs",
+    "url": "https://www.cbsnews.com/news/ai-layoffs-hiring-entry-level-workers/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "AI could take 15% of jobs before your kid turns 18",
+  "id": "ai-before-18"
+ }
+]
