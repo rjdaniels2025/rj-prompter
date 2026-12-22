@@ -919,5 +919,297 @@
   "status": "Scripted",
   "title": "Doubling your AI risk without knowing it? Your index fund might be.",
   "id": "ai-power-overlap"
+ },
+ {
+  "banner": "79% OF SMALL BUSINESSES: COSTS UP",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "79% OF SMALL BUSINESSES: COSTS UP"
+   },
+   {
+    "t": "0:05",
+    "text": "COSTS ↑ · SALES FLAT"
+   },
+   {
+    "t": "0:12",
+    "text": "HEALTHY SALES. THIN MARGINS."
+   },
+   {
+    "t": "0:22",
+    "text": "RE-COST YOUR TOP 10"
+   },
+   {
+    "t": "0:32",
+    "text": "COST vs PRICE (side-by-side bars)"
+   },
+   {
+    "t": "0:40",
+    "text": "RAISE · BUNDLE · DROP"
+   },
+   {
+    "t": "0:50",
+    "text": "EXPLAIN THE PRICE CHANGE"
+   }
+  ],
+  "event": "December 18: a survey reported by Fortune found a record 79% of US small businesses saw higher costs over the past three months, with flat or falling revenue squeezing holiday margins.",
+  "hack": "Re-cost your top ten products or services at today's prices, fix the ones whose margin shrank most, and use small increases, bundles or cuts, explained to customers.",
+  "hook": "Costs just rose for 79% of small businesses. Your profit could be next.",
+  "hookScore": "82",
+  "length": "~67s",
+  "notes": [
+   "Hook style: the statistic.",
+   "Business pillar. Works for any product or service business."
+  ],
+  "order": 21,
+  "pillar": "biz",
+  "script": "Costs just rose for 79% of small businesses. Your profit could be next. That's a record, from a survey out late last week. Costs went up over the last three months, while sales stayed flat or slipped. So a lot of owners are heading into January with what looks like a decent December. Healthy sales, thin margins. And that's the trap. When revenue looks fine, you don't notice you're making less on every single sale. So before the new year, take your top ten products or services and work out what each one actually costs you now. Not last year. Now. Then line that up against what you charge. Wherever the gap shrank the most, that's the one to fix first. You don't always need a big price jump. Raise it a little, bundle it with something that costs you almost nothing, or drop the products that barely make money. And tell your customers why. People take a price change way better when it's explained than when it just shows up. 'Cause costs just rose for 79% of small businesses, and the ones who check their numbers are the ones still here next year.",
+  "sources": [
+   {
+    "label": "Fortune via UA News, Dec 18: 79% of small businesses report higher costs",
+    "url": "https://ua.news/en/dovkolo-svitu/malii-biznes-ssha-zavershuie-2026-rik-iz-nizkoiu-marzheiu-cherez-mita-fortune"
+   },
+   {
+    "label": "Daily News, Dec 18: healthy-looking sales and thin margins",
+    "url": "https://dailynews.us/small-businesses-end-2026-with-healthy-looking-sales-and-thin-margins-as-tariff-bills-pile-up-dn/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Costs just rose for 79% of small businesses. Your profit could be next.",
+  "id": "biz-margins"
+ },
+ {
+  "banner": "18.6% OF HOLIDAY SALES COMING BACK",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "18.6% OF HOLIDAY SALES COMING BACK"
+   },
+   {
+    "t": "0:05",
+    "text": "16.8% → 18.6%"
+   },
+   {
+    "t": "0:08",
+    "text": "RETURNS START DEC 26"
+   },
+   {
+    "t": "0:15",
+    "text": "REFUND + SHIPPING + TIME"
+   },
+   {
+    "t": "0:24",
+    "text": "CLEAR POLICY · REAL DEADLINE"
+   },
+   {
+    "t": "0:30",
+    "text": "EXCHANGE FIRST"
+   },
+   {
+    "t": "0:38",
+    "text": "TRACK WHY IT CAME BACK"
+   },
+   {
+    "t": "0:47",
+    "text": "CHECK BEFORE YOU REFUND"
+   }
+  ],
+  "event": "December 17: the National Retail Federation and ReturnPro said retailers expect 18.6% of 2026 holiday sales to be returned, up from 16.8%, and 78% expect return fraud to rise. Holiday returns open December 26.",
+  "hack": "Post a clear return policy with a real deadline, offer exchange or store credit before refunds, track return reasons per product, and inspect items before refunding.",
+  "hook": "Losing your December profit to returns? 18.6% of holiday sales are coming back.",
+  "hookScore": "79",
+  "length": "~63s",
+  "notes": [
+   "Hook style: the question.",
+   "Post it between Dec 22 and Dec 26, before returns open."
+  ],
+  "order": 22,
+  "pillar": "biz",
+  "script": "Losing your December profit to returns? 18.6% of holiday sales are coming back. That's what retailers expect this year, up from 16.8% last year. And the wave starts December 26. For a big store, that's a headache. For a small business, it can wipe out the profit you made all month. 'Cause a return isn't just a refund. It's shipping, the time to process it, and sometimes a product you can't sell again. So get ahead of it this week. Make your return policy clear and easy to find, with a real deadline. Vague policies get abused. Offer an exchange or store credit first, before a cash refund. That keeps the money in your business, and plenty of customers are happy to swap. And track why things come back. If one product keeps getting returned for the same reason, fix the photos, the sizing or the product itself. Retailers also expect return fraud to jump this year, so check items before you refund them. Losing your December profit to returns isn't automatic. 18.6% are coming back. Plan for it now.",
+  "sources": [
+   {
+    "label": "Yahoo Finance, Dec 17: rising returns test retail operations",
+    "url": "https://sg.finance.yahoo.com/news/rising-returns-test-retail-operations-190732859.html"
+   },
+   {
+    "label": "Hardware Retailing, Dec 17: retailers brace for returns",
+    "url": "https://hardwareretailing.com/retailers-brace-for-rise-in-holiday-returns"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Losing your December profit to returns? 18.6% of holiday sales are coming back.",
+  "id": "biz-returns"
+ },
+ {
+  "banner": "SMALL BUSINESS HEALTH PLANS: −16%?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SMALL BUSINESS HEALTH PLANS: −16%?"
+   },
+   {
+    "t": "0:05",
+    "text": "PROPOSED RULE: POOL TOGETHER"
+   },
+   {
+    "t": "0:12",
+    "text": "BIG COMPANY = SPREAD RISK"
+   },
+   {
+    "t": "0:20",
+    "text": "SMALL BUSINESSES BAND TOGETHER"
+   },
+   {
+    "t": "0:26",
+    "text": "PROPOSED, NOT FINAL"
+   },
+   {
+    "t": "0:34",
+    "text": "PREMIUMS · HEADCOUNT · RENEWAL DATE"
+   },
+   {
+    "t": "0:44",
+    "text": "ASK YOUR ASSOCIATION"
+   }
+  ],
+  "event": "December 21: the US Labor Department proposed a rule allowing small businesses to pool together to buy health insurance; the White House said it could cut small business premiums by 16%.",
+  "hack": "Don't switch yet: gather current premiums, headcount and renewal date now, and ask your industry association whether it plans a pooled plan.",
+  "hook": "US small business owners, you could cut 16% off your team's health insurance.",
+  "hookScore": "75",
+  "length": "~65s",
+  "notes": [
+   "Hook style: the callout.",
+   "The 16% is the White House's estimate. Keep \"could\" and \"proposed\".",
+   "US only."
+  ],
+  "order": 23,
+  "pillar": "biz",
+  "script": "US small business owners, you could cut 16% off your team's health insurance. On Monday, the Labor Department proposed a rule that would let small businesses pool together to buy health insurance. The White House says it could cut premiums by 16%. Why would pooling help? Big companies get better rates because they spread risk across thousands of people. A five-person business can't do that on its own. Pooling lets small businesses band together and buy more like a big company. Now, this is only a proposed rule. It isn't final, and real savings will depend on the details and where you are. So don't switch anything yet. Get ready instead. Pull your current premiums, how many people you cover and when your plan renews, so you can compare the moment new options show up. And if you're part of an industry association or a local business group, ask them now whether they plan to offer a pooled plan. 'Cause when the rules change, the owners who compare first are the ones who save. US small business owners, keep an eye on this one. 16% is real money.",
+  "sources": [
+   {
+    "label": "The Hill, Dec 21: proposed rule could cut small business premiums 16%",
+    "url": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp"
+   }
+  ],
+  "status": "Scripted",
+  "title": "US small business owners, you could cut 16% off your team's health insurance",
+  "id": "biz-health-pool"
+ },
+ {
+  "banner": "50% → 70% → 90% OFF",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "50% → 70% → 90% OFF"
+   },
+   {
+    "t": "0:05",
+    "text": "TARGET LAST YEAR: DEC 26 · JAN 4 · JAN 7"
+   },
+   {
+    "t": "0:12",
+    "text": "WALMART: 50 → 75 → 90"
+   },
+   {
+    "t": "0:16",
+    "text": "DAY ONE = PAY UP TO 5x"
+   },
+   {
+    "t": "0:22",
+    "text": "DECOR · PACKAGING · CLIENT GIFTS"
+   },
+   {
+    "t": "0:29",
+    "text": "BUY IN JAN → RESELL IN NOV"
+   },
+   {
+    "t": "0:38",
+    "text": "STORAGE + FEES + SHIPPING"
+   },
+   {
+    "t": "0:47",
+    "text": "WAIT."
+   }
+  ],
+  "event": "After-Christmas sales start December 26. Last season, Target cut holiday items to 50% on Dec 26, 70% on Jan 4 and up to 90% from Jan 7; Walmart went 50%, 75%, then 90% by Jan 5.",
+  "hack": "Wait for the second and third markdowns in early January. Use them for next year's business supplies, or resell non-expiring items next season after doing the math on storage and fees.",
+  "hook": "Stop buying holiday stuff in December. The real discounts come in January.",
+  "hookScore": "82",
+  "length": "~60s",
+  "notes": [
+   "Hook style: the direct command.",
+   "The markdown dates are last season's pattern; 2026 isn't confirmed. Keep \"last year\".",
+   "\"Up to five times\" compares 50% off ($0.50 per $1) with 90% off ($0.10 per $1)."
+  ],
+  "order": 24,
+  "pillar": "biz",
+  "script": "Stop buying holiday stuff in December. The real discounts come in January. After-Christmas sales start December 26. Last year, Target took holiday items to 50% off that day, 70% on January 4, and up to 90% from January 7. Walmart did something similar. 50%, then 75%, then 90% by January 5. Most people shop day one and pay up to five times what they'd pay a week or two later. If you run a business, that's next year's store decor, packaging, client gifts and event supplies for a fraction of the price. And some people turn it into side income. They buy clearance that doesn't expire, store it, and resell it next November when demand comes back. If you try that, do the math first. Count storage, platform fees and shipping, and only buy things people search for every single year. Either way, the rule's simple. Wait. Check the clearance again after New Year's, when the deepest markdowns usually hit. 'Cause the holiday stuff you'd buy in December can be 90% cheaper in January.",
+  "sources": [
+   {
+    "label": "KritDeals: after-Christmas clearance steps by store",
+    "url": "https://kritdeals.com/after-christmas-sales-2026"
+   },
+   {
+    "label": "Cool Mom Picks: after-Christmas sales 2026",
+    "url": "https://coolmompicks.com/after-christmas-sales"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Stop buying holiday stuff in December. The real discounts come in January.",
+  "id": "biz-clearance"
+ },
+ {
+  "banner": "THE REAL BOTTLENECK: PEOPLE",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "THE REAL BOTTLENECK: PEOPLE"
+   },
+   {
+    "t": "0:05",
+    "text": "CONFIDENCE: 61.4 · SHORT-TERM 45.9 → 52.5"
+   },
+   {
+    "t": "0:14",
+    "text": "#1 LIMIT: SKILLED WORKERS"
+   },
+   {
+    "t": "0:22",
+    "text": "DON'T FIND THEM. BUILD THEM."
+   },
+   {
+    "t": "0:28",
+    "text": "HIRE ATTITUDE · TRAIN SKILL"
+   },
+   {
+    "t": "0:33",
+    "text": "WRITE DOWN YOUR PROCESSES"
+   },
+   {
+    "t": "0:42",
+    "text": "KEEP YOUR GOOD PEOPLE"
+   }
+  ],
+  "event": "December 17: CFIB's Business Barometer showed Canadian small business long-term confidence at 61.4, just above its historical average, and short-term confidence up from 45.9 to 52.5. Skilled labour shortages were the top limit on growth.",
+  "hack": "Hire for attitude, train the skill, document your key processes step by step, and keep good people, since replacing them usually costs more.",
+  "hook": "Confidence is up, but you still can't find skilled people. That's costing you growth.",
+  "hookScore": "79",
+  "length": "~65s",
+  "notes": [
+   "Hook style: the contrast.",
+   "Canadian data, but the hiring lessons work anywhere."
+  ],
+  "order": 25,
+  "pillar": "biz",
+  "script": "Confidence is up, but you still can't find skilled people. That's costing you growth. Canada's small business barometer came out on Thursday. Long-term confidence hit 61.4, just above its historical average, and short-term confidence jumped from 45.9 to 52.5. Part of that is hope for a Canada-U.S. trade deal, and an economy that held up better than expected. But when owners were asked what's actually limiting their growth, the top answer was finding skilled workers. So if you want to grow in 2027, don't wait for the perfect hire to show up. Build them. Hire for attitude and reliability, then train the skill. Write down how you do the important jobs in your business, step by step, so a new person can learn them in days instead of months. And hold on to the good people you already have. Replacing someone usually costs more than paying them a bit more to stay. The businesses that grow next year won't be the ones with the most cash. They'll be the ones with the people. Confidence is up. Skilled people are the real bottleneck. Start building yours now.",
+  "sources": [
+   {
+    "label": "Northern Ontario Business, Dec 17: CFIB December Business Barometer",
+    "url": "https://www.northernontariobusiness.com/press-release/small-businesses-close-a-tough-2026-with-more-hope-for-2027-13142119"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Confidence is up, but you still can't find skilled people",
+  "id": "biz-hiring"
  }
 ]
