@@ -667,5 +667,137 @@
   "status": "Idea",
   "title": "Lost money on day one of the biggest IPO ever? You bought it wrong.",
   "id": "ipo-open"
+ },
+ {
+  "banner": "OTTAWA: KEEP EMERGENCY CASH AT HOME",
+  "event": "December 19, 2026: the federal government urged Canadians to prepare for AI-driven cyberattacks by keeping emergency cash and supplies on hand and better securing their financial and digital accounts.",
+  "hack": "If a cyberattack takes down banks or card payments for a few days, tap and online banking stop working. Keep a few days of essentials in small bills at home, turn on app-based two-factor sign-in (not just text codes) for your bank and email, and keep a written list of your accounts and the bank's phone numbers somewhere offline.",
+  "hook": "Stop keeping zero cash at home. Ottawa just warned you why.",
+  "hookScore": "84",
+  "notes": [
+   "Hook style: the direct command.",
+   "Brand new (Dec 19). Works for Canada and the US.",
+   "Don't name a specific cash amount as a rule; \"a few days of essentials\" is safer."
+  ],
+  "order": 13,
+  "pillar": "mkt",
+  "script": "",
+  "sources": [
+   {
+    "label": "Yahoo News Canada bulletin, Dec 19: emergency kit for cyberattacks",
+    "url": "https://ca.news.yahoo.com/latest-news-bulletin-december-19th-170026822.html"
+   }
+  ],
+  "status": "Idea",
+  "title": "Stop keeping zero cash at home. Ottawa just warned you why.",
+  "id": "cash-at-home"
+ },
+ {
+  "banner": "$400M WIPED OUT IN ONE HOUR",
+  "event": "Friday night (Dec 18), Bitcoin broke above $46,400 and hit $47,279 within the hour as about $400 million of short positions were liquidated.",
+  "hack": "Leverage means a small move against you closes your position automatically, and you lose your whole stake. At 10x, a 10% move wipes you out; at 20x it takes 5%. Bitcoin moved about 2% in that one hour. If you trade, use little or no leverage and never size a position you can't afford to lose.",
+  "hook": "You could lose everything in one hour if you trade Bitcoin with leverage.",
+  "hookScore": "75",
+  "notes": [
+   "Hook style: the consequence, a what-if aimed at the viewer.",
+   "The people wiped out were betting Bitcoin would fall (shorts). Say that; it's the twist.",
+   "As an active crypto trader yourself, this one can be first-person."
+  ],
+  "order": 14,
+  "pillar": "btc",
+  "script": "",
+  "sources": [
+   {
+    "label": "The Sunday Crypto Desk, Dec 20: $400M of shorts liquidated",
+    "url": "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"
+   },
+   {
+    "label": "Bitcoin News Digest, Dec 20: week in review",
+    "url": "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-20-2026"
+   }
+  ],
+  "status": "Idea",
+  "title": "You could lose everything in one hour trading Bitcoin with leverage",
+  "id": "leverage-hour"
+ },
+ {
+  "banner": "10-YEAR YIELD HITS 5%",
+  "event": "US inflation was 3.7% over the 12 months to November (released Dec 10), and on December 21 the US 10-year Treasury yield closed at 5.01%.",
+  "hack": "If your money sits in a regular savings account paying close to nothing while prices rise 3.7% a year, it shrinks every year. Check the rate your bank actually pays, then compare high-interest savings accounts, GICs or Treasury bills for money you won't need right away. Keep the emergency fund liquid, but make it earn.",
+  "hook": "Earning under 3.7% on your savings? You're losing money to inflation.",
+  "hookScore": "83",
+  "notes": [
+   "Hook style: the question.",
+   "3.7% is the US figure. For a Canadian version, use Canada's latest CPI.",
+   "Don't promise a specific rate from any bank. Say \"compare\"."
+  ],
+  "order": 15,
+  "pillar": "mkt",
+  "script": "",
+  "sources": [
+   {
+    "label": "Kalshi: November CPI 3.7% (Dec 10 release)",
+    "url": "https://kalshi.com/markets/kxgoldevent/gold-at-9-30am-et-us-pce-inflation-gdp/kxgoldevent-23dec260930"
+   },
+   {
+    "label": "Swingfolio: US close Dec 21, 10-year at 5.01%",
+    "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
+   }
+  ],
+  "status": "Idea",
+  "title": "Earning under 3.7% on your savings? You're losing money to inflation.",
+  "id": "savings-inflation"
+ },
+ {
+  "banner": "CANADA'S ECONOMY IS STALLING",
+  "event": "Canada's GDP was essentially flat from June to October. A December 19 estimate has October up just 0.1% after a 0.3% drop in September, with retail sales volumes down 1.3% and wholesale down 1.5% in October.",
+  "hack": "When growth stalls, companies freeze hiring before they cut. Build three to six months of expenses now, pay down variable-rate debt while you still have income, and make yourself the person your company can't lose. Stalls are when cushions matter, not when you panic.",
+  "hook": "Your job's at risk. Canada's economy has barely grown since June.",
+  "hookScore": "79",
+  "notes": [
+   "Hook style: the blunt warning.",
+   "Use \"barely grown\", not \"recession\". It isn't officially one.",
+   "Ties into the rate-hikes reel: rising rates plus a stalling economy."
+  ],
+  "order": 16,
+  "pillar": "mkt",
+  "script": "",
+  "sources": [
+   {
+    "label": "FinScans, Dec 19: October GDP expected +0.1%",
+    "url": "https://finscans.com/news/2026/12/19/canadian-gdp-expected-to-rise-01-in-october-amid-soft-q4"
+   },
+   {
+    "label": "National Bank: GDP unchanged June to October",
+    "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/monthly-economic-monitor-canada.pdf"
+   }
+  ],
+  "status": "Idea",
+  "title": "Your job's at risk. Canada's economy has barely grown since June.",
+  "id": "canada-stall"
+ },
+ {
+  "banner": "AI JOBS: $183K MEDIAN",
+  "event": "The Alion AI Hiring Index (Dec 18) found 5% of all job postings on company career sites are now AI roles, about 124,000 jobs, at a median salary of $183,358.",
+  "hack": "Most of those roles aren't research jobs. The biggest groups are applied AI engineering and AI product, then data science and data engineering. The move is to become the person in your current field who builds with AI, and get it on your resume with a real project.",
+  "hook": "You could lose your job to AI, or get paid $183,000 to run it.",
+  "hookScore": "76",
+  "notes": [
+   "Hook style: the contrast.",
+   "The flip side to your AI layoffs reels. Post it after one of those.",
+   "$183K is a median across mostly tech roles; don't imply anyone can get it quickly."
+  ],
+  "order": 17,
+  "pillar": "ai",
+  "script": "",
+  "sources": [
+   {
+    "label": "Automation Roles: 5% of postings are AI roles, Dec 2026",
+    "url": "https://automationroles.ai/blog/ai-roles-5-percent-company-job-postings-december-2026"
+   }
+  ],
+  "status": "Idea",
+  "title": "You could lose your job to AI, or get paid $183,000 to run it",
+  "id": "ai-183k"
  }
 ]
