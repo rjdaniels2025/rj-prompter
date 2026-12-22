@@ -1214,38 +1214,98 @@
  },
  {
   "banner": "GOLD: −35% SINCE JANUARY",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "GOLD: −35% SINCE JANUARY"
+   },
+   {
+    "t": "0:04",
+    "text": "$5,600 → $3,640"
+   },
+   {
+    "t": "0:12",
+    "text": "WORST YEAR SINCE 2013"
+   },
+   {
+    "t": "0:25",
+    "text": "SAFE = PRICE + SIZE"
+   },
+   {
+    "t": "0:35",
+    "text": "SET YOUR % LIMIT"
+   },
+   {
+    "t": "0:45",
+    "text": "REBALANCE 1–2x A YEAR"
+   }
+  ],
   "event": "Dec 21: gold near $3,640, about 35% below its January peak near $5,600 and on track for its worst year since 2013, pressured by expected Fed rate hikes in 2027. Silver is roughly 65% below its January record.",
   "hack": "Nothing is safe at any price. Buying after a huge run-up is where people get hurt, so keep any one asset to a set slice of your money and rebalance on a schedule instead of on headlines.",
   "hook": "Gold lost 35% since January. Your safe bet might not be safe.",
   "hookScore": "94",
+  "length": "~63s",
   "notes": [
    "Hook style: the myth-bust.",
    "Angle: the lesson is about how much and when, not about gold itself. No call on where gold goes next."
   ],
   "order": 26,
   "pillar": "mkt",
+  "script": "Gold lost 35% since January. Your safe bet might not be safe. At the start of this year, gold hit a record near $5,600 an ounce. Everyone was talking about it. People who'd never owned gold were buying it. Now it's around $3,640, and it's on track for its worst year since 2013. Silver's down even more from its January high. A big reason is the Fed is expected to keep raising rates next year, and that tends to weigh on gold. But the bigger lesson has nothing to do with gold. Anything can fall hard when you buy it after a huge run, when everyone's excited. Safe depends on the price you pay and how much you put in. So decide ahead of time how much of your money any one thing can take up. Five percent, ten percent, whatever fits you. Then once or twice a year, rebalance back to those numbers. Trim what went up, add to what's down. That way you're never all in at the top. Gold lost 35% since January. Make sure your safe bet is actually sized safely.",
   "sources": [
    {
     "label": "USAGOLD, Dec 21: gold 35% below January peak, worst year since 2013",
     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Gold lost 35% since January. Your safe bet might not be safe.",
   "id": "gold-not-safe"
  },
  {
   "banner": "$300K LOAN → $435K INTEREST",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "$300K LOAN → $435K INTEREST"
+   },
+   {
+    "t": "0:05",
+    "text": "30-YEAR AVG ≈ 7.2%"
+   },
+   {
+    "t": "0:14",
+    "text": "MONTHLY PAYMENT ≠ REAL COST"
+   },
+   {
+    "t": "0:24",
+    "text": "15-YEAR: LOWER RATE, HALF THE TIME"
+   },
+   {
+    "t": "0:32",
+    "text": "BIGGER DOWN PAYMENT"
+   },
+   {
+    "t": "0:36",
+    "text": "EXTRA PRINCIPAL PAYMENTS"
+   },
+   {
+    "t": "0:45",
+    "text": "GET SEVERAL QUOTES"
+   }
+  ],
   "event": "Dec 22: the average 30-year fixed US mortgage is about 7.23%. At that rate a $300,000 loan costs roughly $435,000 in interest over 30 years. Rates are about 1.1 points higher than a year ago.",
   "hack": "Look at the total interest, not just the monthly payment. A shorter term, a bigger down payment, small extra payments and quotes from several lenders all shrink that number.",
   "hook": "Borrow $300,000 for a house and you'll pay about $435,000 in interest.",
   "hookScore": "83",
+  "length": "~60s",
   "notes": [
    "Hook style: the shock number.",
    "US rates. Different angle from the Canadian 20% prepay video: this one is about reading the true cost of any loan."
   ],
   "order": 27,
   "pillar": "mkt",
+  "script": "Borrow $300,000 for a house and you'll pay about $435,000 in interest. That's at today's average 30-year rate in the US, around 7.2%. The interest costs more than the loan itself. And rates are about a full point higher than this time last year. Most people only look at the monthly payment, because that's the number the bank puts in front of you. Big mistake. The total is where the real cost hides, so let's shrink it. A 15-year loan usually comes with a lower rate, and you're done in half the time. Higher payment. Way less interest. A bigger down payment means you borrow less from day one. Even small extra payments toward the principal can cut years off the loan, and every one of those years is interest you never pay. Get quotes from several lenders too. Rates vary. And this works for car loans, credit cards, anything you borrow, so always ask what you'll pay in total. Borrow $300,000 for a house, and that $435,000 in interest is the number to beat.",
   "sources": [
    {
     "label": "Fortune, Dec 22: 30-year rate 7.232%, $300K loan ≈ $435K interest",
@@ -1256,22 +1316,54 @@
     "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Borrow $300,000 for a house and you'll pay about $435,000 in interest",
   "id": "mortgage-true-cost"
  },
  {
   "banner": "ONLINE +9.8% · STORES +3.2%",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "ONLINE +9.8% · STORES +3.2%"
+   },
+   {
+    "t": "0:12",
+    "text": "WALK-IN ONLY = SLOW LANE"
+   },
+   {
+    "t": "0:20",
+    "text": "ONE LINK: ORDER · BOOK · PAY"
+   },
+   {
+    "t": "0:27",
+    "text": "PAYMENT LINKS > INVOICES"
+   },
+   {
+    "t": "0:32",
+    "text": "BUY ONLINE, PICK UP TODAY"
+   },
+   {
+    "t": "0:45",
+    "text": "BOOKINGS AT MIDNIGHT"
+   },
+   {
+    "t": "0:53",
+    "text": "OPEN ANOTHER DOOR"
+   }
+  ],
   "event": "Dec 22: Visa says US holiday spending rose 5% from Nov 1 to Dec 20. Online spending was up 9.8%, while in-store was up 3.2%. Mastercard SpendingPulse had online up 13.7% vs 2.9% in stores.",
   "hack": "Make it possible to buy from you without walking in: a simple online order or booking link, pay-by-link, local pickup, and your best sellers listed where people already shop.",
   "hook": "Online sales grew 3x faster than stores. Your business could be losing sales.",
   "hookScore": "82",
+  "length": "~63s",
   "notes": [
    "Hook style: the comparison.",
    "Works for service businesses too (booking and deposits online)."
   ],
   "order": 28,
   "pillar": "biz",
+  "script": "Online sales grew 3x faster than stores. Your business could be losing sales. New numbers from Visa came out today. Holiday spending is up 5% since November 1st. But look at where it's happening. Online spending is up 9.8%. In-store is up just 3.2%. Mastercard's numbers show the same thing. So if the only way to buy from you is to walk in or call, you're sitting in the slow lane. And you don't need a fancy website to fix it. Start with one link where people can order, book or pay a deposit. Send customers a payment link instead of an invoice they forget about. Offer local pickup, so people can buy online and grab it from you the same day. And put your best sellers where people already shop, like Instagram, Google or a marketplace. Service business? Same idea. Let people book and pay online at midnight, 'cause that's when a lot of them are deciding. You don't have to close the store. Just open another door. Online sales grew 3x faster than stores. Make sure your business sells in both.",
   "sources": [
    {
     "label": "AP via KSAT, Dec 22: Visa holiday sales up 5%, online up 9.8%",
@@ -1282,22 +1374,54 @@
     "url": "https://kstp.com/kstp-news/business-news/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Online sales grew 3x faster than stores. Your business could be losing sales.",
   "id": "biz-online-gap"
  },
  {
   "banner": "OWE THE CRA? 7%, DAILY",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "OWE THE CRA? 7%, DAILY"
+   },
+   {
+    "t": "0:07",
+    "text": "INTEREST ON YOUR INTEREST"
+   },
+   {
+    "t": "0:13",
+    "text": "THEY PAY YOU: 5%"
+   },
+   {
+    "t": "0:17",
+    "text": "NOT DEDUCTIBLE"
+   },
+   {
+    "t": "0:25",
+    "text": "SEPARATE TAX ACCOUNT"
+   },
+   {
+    "t": "0:38",
+    "text": "INSTALMENTS ON TIME"
+   },
+   {
+    "t": "0:46",
+    "text": "PAY THE 7% FIRST"
+   }
+  ],
   "event": "This week: the CRA kept its interest on overdue tax at 7% for January to March 2027, compounded daily. It pays only 5% on refunds to individuals, and CRA interest and penalties aren't deductible for a business.",
   "hack": "Move a fixed share of every payment into a separate tax account the day it lands, pay instalments if you're required to, and clear a CRA balance before slower, cheaper debts.",
   "hook": "Self-employed? Owing the CRA costs you 7%, compounded daily.",
   "hookScore": "81",
+  "length": "~60s",
   "notes": [
    "Hook style: the callout.",
    "Canada only. Keep the rate tied to Q1 2027, since the CRA resets it every quarter."
   ],
   "order": 29,
   "pillar": "tax",
+  "script": "Self-employed? Owing the CRA costs you 7%, compounded daily. The CRA just confirmed that rate for January to March. Seven percent a year, compounded every day, so you end up paying interest on your interest. And it gets worse. If the CRA owes you a refund, it only pays you 5%. And if you run a business, you can't deduct that interest or the penalties. It's pure cost. So the goal is simple. Never owe them by surprise. Every time a client pays you, move a set percentage into a separate account just for tax. Don't touch it. Ask your accountant for the right number, but pick one and stick to it. If you're required to pay instalments, pay them on time, 'cause late instalments get charged interest too. And if you already owe, put that balance near the top of your list. Clearing a 7% debt that compounds daily usually makes more sense than paying down a cheaper one first. Self-employed? Set that money aside now, 'cause owing the CRA costs you 7%, compounded daily.",
   "sources": [
    {
     "label": "Canada News Media, Dec 21: CRA holds 7% on tax owed for early 2027",
@@ -1308,22 +1432,50 @@
     "url": "https://thetaxco.ca/tools/cra-penalty-interest-calculator/"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Self-employed? Owing the CRA costs you 7%, compounded daily.",
   "id": "cra-7-percent"
  },
  {
   "banner": "NVIDIA −5% · CHIP ETF −5%",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "NVIDIA −5% · NOT EVEN LAW"
+   },
+   {
+    "t": "0:04",
+    "text": "CHIP EXPORT BILL → PRESIDENT"
+   },
+   {
+    "t": "0:10",
+    "text": "CHIP FUND −5% · S&P −0.5%"
+   },
+   {
+    "t": "0:18",
+    "text": "10x HARDER THAN THE MARKET"
+   },
+   {
+    "t": "0:27",
+    "text": "SIZE IT TO SURVIVE −20%"
+   },
+   {
+    "t": "0:38",
+    "text": "WRITE YOUR PLAN FIRST"
+   }
+  ],
   "event": "Dec 22: after Congress passed a bill tightening AI chip exports to China (331–0 in the House), Nvidia fell about 5% before the open and the VanEck chip ETF dropped about 5%, while the S&P 500 fund was down less than 0.5%. The bill still needs the President's signature.",
   "hack": "One headline can hit a single stock or sector ten times harder than the whole market. Size each position so a 5–20% overnight drop doesn't force a decision, and decide your plan before the news, not during it.",
   "hook": "Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
   "hookScore": "82",
+  "length": "~55s",
   "notes": [
    "Hook style: the breaking moment.",
    "Shoot today or tomorrow while it's live. Don't predict whether the bill gets signed."
   ],
   "order": 30,
   "pillar": "mkt",
+  "script": "Nvidia lost 5% on a bill that isn't law. Your stocks could too. On Monday, Congress passed a bill to tighten AI chip sales to China. It still needs the President's signature. But before the market even opened this morning, Nvidia was down about 5%, and a whole fund of chip stocks fell about the same. The S&P 500 fund? Down less than half a percent. That gap is the lesson. One headline can hit a single stock ten times harder than the market, and there's no warning. So set yourself up before the news. Keep any one stock small enough that a 20% drop overnight wouldn't change your life. If it keeps you up at night, it's too big. Then write your plan down. What makes you sell? What makes you buy more? When a headline hits, you follow the plan instead of your nerves. 'Cause Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
   "sources": [
    {
     "label": "Stock Titan, Dec 22: export bill details, Nvidia −5%, SMH −5%, SPY −0.5%",
@@ -1334,7 +1486,7 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
   "id": "nvidia-headline-drop"
  }
