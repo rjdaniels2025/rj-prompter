@@ -527,6 +527,7 @@
   "hack": "Your real room isn't the $7,500. It's every unused year since you turned 18 (from 2009), plus anything you withdrew last year added back. Check the exact number in CRA My Account before you contribute, and remember it's one limit across all your TFSAs.",
   "hook": "$116,500. That's how much TFSA room you could have in 2027.",
   "hookScore": "84",
+  "length": "~64s",
   "notes": [
    "Hook style: the statistic, number first.",
    "$116,500 only applies to someone 18+ in 2009 who has never contributed. Say \"could have\".",
@@ -534,7 +535,7 @@
   ],
   "order": 8,
   "pillar": "tax",
-  "script": "",
+  "script": "$116,500. That's how much TFSA room you could have in 2027. The CRA confirmed the 2027 TFSA limit is $7,500, up from $7,000. And if you were 18 or older back in 2009 and you've never put a dollar in, all that unused room carries forward. That's how you get to $116,500. But most people get their own number wrong. Your real room isn't just this year's $7,500. It's every year you didn't use, plus anything you took out last year, which gets added back in January. And it's one limit across all your TFSAs, not one per bank. Go over it, and the CRA charges you 1% a month on the extra until you fix it. So before you deposit anything in January, log in to CRA My Account and look up your exact room. It doesn't always show this year's deposits yet, so subtract those yourself. And remember, everything that grows in there comes out tax-free. More room means more money the government never touches. Check your number this week. For a lot of people, it's way more than $7,500. Some, up to $116,500.",
   "sources": [
    {
     "label": "MoneySense: TFSA limit rises to $7,500 in 2027",
@@ -549,7 +550,7 @@
     "url": "https://www.investmentexecutive.com/news/tfsa-dollar-limit-rises-to-7500-in-2027-cra/"
    }
   ],
-  "status": "Idea",
+  "status": "Scripted",
   "title": "$116,500 of TFSA room you might not be using",
   "id": "tfsa-2027"
  },
@@ -580,93 +581,6 @@
   "status": "Idea",
   "title": "If you're 60 to 63, the IRS just let you save $11,750 extra",
   "id": "super-catch-up"
- },
- {
-  "banner": "$21.3B ON BUY NOW, PAY LATER",
-  "event": "Adobe forecasts a record $21.3 billion in buy now, pay later holiday spending for November and December, and a NerdWallet survey found 38% of BNPL holiday shoppers expect not to make every payment on time.",
-  "hack": "Before January, list every buy now, pay later plan you opened, with each payment date and amount, on one calendar. Most people don't realize they stacked four or five plans that all land in the same weeks. Rule going forward: only split a purchase you could pay for in full today.",
-  "hook": "Broke in February? Your buy now, pay later payments are why.",
-  "hookScore": "84",
-  "notes": [
-   "Hook style: the question, framed around a future consequence.",
-   "Post this in the last week of December or first week of January, when the first payments land."
-  ],
-  "order": 10,
-  "pillar": "mkt",
-  "script": "",
-  "sources": [
-   {
-    "label": "Adobe forecast: record $21.3B BNPL this holiday",
-    "url": "https://gcn.com/buy-now-pay-later-holiday-record/24016/"
-   },
-   {
-    "label": "NerdWallet survey: 38% expect to fall short",
-    "url": "https://247wallst.com/investing/2026/11/04/americans-are-turning-to-buy-now-pay-later-for-the-holidays-and-trouble-paying-is-already-brewing/?.tsrc=rss"
-   }
-  ],
-  "status": "Idea",
-  "title": "Broke in February? Your buy now, pay later payments are why.",
-  "id": "bnpl-february"
- },
- {
-  "banner": "GOLD: −32% FROM ITS HIGH",
-  "event": "Gold set a record close of $5,477.79 an ounce on January 29, 2026. On December 11 it closed at $3,731, about 32% below that record.",
-  "hack": "\"Safe\" doesn't mean it can't drop. It means it tends to behave differently from stocks. Size it like any other position, so a 30% drop in one asset can't wreck your whole plan, and never buy anything just because it's at an all-time high and on the news.",
-  "hook": "Gold lost 32% since January. You were told it was safe.",
-  "hookScore": "84",
-  "notes": [
-   "Hook style: the contrast.",
-   "\"Since January\" means from the January record high. Check the current price the morning you shoot.",
-   "Pairs with the Bitcoin cycles reel: same lesson, different asset."
-  ],
-  "order": 11,
-  "pillar": "mkt",
-  "script": "",
-  "sources": [
-   {
-    "label": "MeltValue: gold price on December 11, 2026",
-    "url": "https://meltvalue.com/gold-price-on/2026-12-11"
-   },
-   {
-    "label": "CBS News: gold's record high",
-    "url": "https://www.cbsnews.com/news/highest-gold-price-in-history-how-its-changed-from-2025-to-2026"
-   }
-  ],
-  "status": "Idea",
-  "title": "Gold lost 32% since January. You were told it was safe.",
-  "id": "gold-32"
- },
- {
-  "banner": "BIGGEST IPO EVER: THE DAY-ONE TRAP",
-  "event": "Anthropic's IPO priced at $83 a share and began trading on the Nasdaq on November 19, 2026. It opened far above that, then closed at $97.17, so buyers who paid the opening price were down by the close while those who got the $83 price were up.",
-  "hack": "Regular investors almost never get the IPO price; they buy at the open, after the hype has already pushed it up. The calmer move is to wait for the first weeks of trading, the end of the quiet period when analyst coverage starts, and real earnings before deciding.",
-  "hook": "Lost money on day one of the biggest IPO ever? You bought it wrong.",
-  "hookScore": "79",
-  "notes": [
-   "Hook style: someone else's result, turned on the viewer.",
-   "Keep it about how IPO day works, not a call on whether this stock is a buy.",
-   "Exact opening price isn't in the sources; say it opened \"far above\" $83."
-  ],
-  "order": 12,
-  "pillar": "ai",
-  "script": "",
-  "sources": [
-   {
-    "label": "Anthropic: IPO close announcement",
-    "url": "https://anthropic.com/news/ipo-close"
-   },
-   {
-    "label": "Bloomberg Tax: shares close at $97.17 on day one",
-    "url": "https://news.bgov.com/tax-insights-and-commentary/anthropic-poised-to-surge-after-107-3-billion-ipo-tops-spacex"
-   },
-   {
-    "label": "Crypto Briefing: close below open; quiet period",
-    "url": "https://cryptobriefing.com/anthropic-dec-14-ipo-coverage-russell-inclusion/"
-   }
-  ],
-  "status": "Idea",
-  "title": "Lost money on day one of the biggest IPO ever? You bought it wrong.",
-  "id": "ipo-open"
  },
  {
   "banner": "OTTAWA: KEEP EMERGENCY CASH AT HOME",
@@ -804,5 +718,206 @@
   "status": "Scripted",
   "title": "You could lose your job to AI, or get paid $183,000 to run it",
   "id": "ai-183k"
+ },
+ {
+  "banner": "$3.7 TRILLION IN NEW STOCK",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "$3.7 TRILLION IN NEW STOCK"
+   },
+   {
+    "t": "0:05",
+    "text": "FASTEST SINCE 1993"
+   },
+   {
+    "t": "0:11",
+    "text": "40%+ FROM A FEW TECH GIANTS"
+   },
+   {
+    "t": "0:17",
+    "text": "Pizza graphic: same pizza, more slices"
+   },
+   {
+    "t": "0:25",
+    "text": "DILUTION"
+   },
+   {
+    "t": "0:30",
+    "text": "LAST 2 TIMES: FLAT FOR A YEAR"
+   },
+   {
+    "t": "0:36",
+    "text": "CHECK THE SHARE COUNT"
+   },
+   {
+    "t": "0:45",
+    "text": "UP = SMALLER SLICE · DOWN = BIGGER SLICE"
+   },
+   {
+    "t": "1:02",
+    "text": "SAVE THIS"
+   }
+  ],
+  "event": "Data reported December 21: US companies are issuing stock at the fastest pace since 1993. Net issuance (new shares minus buybacks) is 4.8% of US market value this year, about $3.7 trillion, much of it funding the AI build-out, with a handful of tech giants making up more than 40%.",
+  "hack": "Check a stock's share count over the last few years before buying. Rising share count means dilution; falling means buybacks are growing your slice.",
+  "hook": "Companies just printed $3.7 trillion in new stock. Your slice got smaller.",
+  "hookScore": "82",
+  "length": "~67s",
+  "notes": [
+   "Hook style: the reveal, a big number with a personal consequence.",
+   "\"Went nowhere for a year\" is history, not a prediction. Keep it framed as what happened before.",
+   "Not a call on any one stock."
+  ],
+  "order": 18,
+  "pillar": "mkt",
+  "script": "Companies just printed $3.7 trillion in new stock. Your slice got smaller. Data reported this week shows US companies issuing new shares at the fastest pace since 1993. After buybacks, it's about 4.8% of the whole market's value this year. Most of it's paying for the AI build-out, and a handful of tech giants make up more than 40% of it. Think of a company like a pizza. When it issues new shares, it cuts the same pizza into more slices. Your slice gets smaller, even if you never sold a thing. That's called dilution, and most people never check for it. The last two times issuance got this high, the S&P 500 went nowhere for a year. So before you buy a stock, look at its share count over the last few years. Almost any finance site shows it. If that number keeps going up, the company's paying for growth with your slice. If it's going down, they're buying shares back, and your slice grows. You want to own companies growing your slice, not shrinking it. 'Cause $3.7 trillion in new stock means a lot of people's slices just got smaller.",
+  "sources": [
+   {
+    "label": "TheStreet Pro, Dec 21: stock issuance fastest since 1993",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
+   },
+   {
+    "label": "Finimize: record US share sales funding AI",
+    "url": "https://finimize.com/content/us-stock-sales-have-flooded-the-market-with-shares"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Companies just printed $3.7 trillion in new stock. Your slice got smaller.",
+  "id": "stock-printing"
+ },
+ {
+  "banner": "−12% → +6.6% IN FOUR DAYS",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "−12% → +6.6% IN FOUR DAYS"
+   },
+   {
+    "t": "0:05",
+    "text": "OCT RECORD → DEC 15 LOW: −12%"
+   },
+   {
+    "t": "0:11",
+    "text": "+6.6% IN 4 DAYS (chart)"
+   },
+   {
+    "t": "0:14",
+    "text": "FRI: 2ND-BEST DAY OF 2026"
+   },
+   {
+    "t": "0:22",
+    "text": "BEST DAYS SIT NEXT TO WORST DAYS"
+   },
+   {
+    "t": "0:34",
+    "text": "SAME AMOUNT · SAME DAY · EVERY MONTH"
+   },
+   {
+    "t": "0:47",
+    "text": "NEED IT SOON? KEEP IT OUT"
+   },
+   {
+    "t": "0:56",
+    "text": "SELLING MAKES IT REAL"
+   }
+  ],
+  "event": "The S&P 500 fell nearly 12% from its October 6 record to 6,893.46 on December 15, then rose 6.6% in four sessions to 7,349.16 on December 21. Friday, December 18 was its second-best day of 2026.",
+  "hack": "Automate a fixed amount on the same day every month, up or down, and keep money you'll need soon out of the market so a drop never forces a sale.",
+  "hook": "Lost 12%, then missed the 6.6% rebound. That's what panic selling costs you.",
+  "hookScore": "82",
+  "length": "~65s",
+  "notes": [
+   "Hook style: before and after, two numbers.",
+   "General education, not personal advice. Avoid telling anyone to buy now.",
+   "Check the S&P level the morning you shoot; the streak could end any day."
+  ],
+  "order": 19,
+  "pillar": "mkt",
+  "script": "Lost 12%, then missed the 6.6% rebound. That's what panic selling costs you. From its record in October to last Tuesday, the S&P 500 fell almost 12%. A Fed hike and an AI sell-off had everybody scared. Then in four trading days, it bounced back 6.6%. Friday was its second-best day of the whole year. So anyone who sold in a panic last Tuesday took the loss, then watched the rebound from the sidelines. And this keeps happening. The biggest up days tend to land right next to the worst ones, right when it feels the scariest. Nobody can call those days ahead of time. Not me. Not anyone. That's why most people do better with a plan they don't have to think about. Pick an amount, and invest it on the same day every month, automatically, whether the market's up or down. And keep any money you'll need soon out of the market, so a drop never forces you to sell. 'Cause a drop only turns into a real loss when you sell. Lost 12%, then missed the rebound. Don't let that be you.",
+  "sources": [
+   {
+    "label": "Pomegra: S&P 500 at 7,349, +6.6% from Dec 15",
+    "url": "https://pomegra.io/news/sp-500-at-7349-stock-market-today-extends-rally"
+   },
+   {
+    "label": "TLDR Daily News: Friday was the second-best day of 2026",
+    "url": "https://tldrdailynews.com/news/business/markets/sandp-500-bounces-6percent-from-december-low-as-investors-hope-for-santa-claus-rally-bkxh9ttcas"
+   },
+   {
+    "label": "Quartz: from the Oct 6 record to the rebound",
+    "url": "https://qz.com/how-the-sp-500-fell-nearly-12-from-its-oct-6-record-then-rallied"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Lost 12%, then missed the 6.6% rebound. That's what panic selling costs you.",
+  "id": "panic-selling"
+ },
+ {
+  "banner": "AMAZON BUYS 20 YEARS OF NUCLEAR POWER",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AMAZON BUYS 20 YEARS OF NUCLEAR POWER"
+   },
+   {
+    "t": "0:04",
+    "text": "VISTRA +6%"
+   },
+   {
+    "t": "0:09",
+    "text": "AI = POWER-HUNGRY (data center b-roll)"
+   },
+   {
+    "t": "0:20",
+    "text": "S&P FUND + TECH FUND + UTILITIES FUND"
+   },
+   {
+    "t": "0:27",
+    "text": "SAME NAMES IN ALL THREE"
+   },
+   {
+    "t": "0:36",
+    "text": "AI DROPS → EVERYTHING DROPS"
+   },
+   {
+    "t": "0:44",
+    "text": "LINE UP YOUR TOP HOLDINGS"
+   },
+   {
+    "t": "0:52",
+    "text": "REPEATS = HIDDEN RISK"
+   }
+  ],
+  "event": "December 21: Amazon signed a 20-year agreement to buy power from the two reactors at Vistra's Beaver Valley nuclear plant in Pennsylvania (about 1,872 MW), and Vistra shares rose about 6%.",
+  "hack": "Line up the top holdings of every fund you own and count repeats. If the same AI and AI-power names show up across them, you're less diversified than you think.",
+  "hook": "Doubling your AI risk without knowing it? Your index fund might be.",
+  "hookScore": "86",
+  "length": "~62s",
+  "notes": [
+   "Hook style: the question.",
+   "The script says \"today\". If you shoot after Dec 21, change it to \"this week\".",
+   "Not a call on Vistra or Amazon stock."
+  ],
+  "order": 20,
+  "pillar": "ai",
+  "script": "Doubling your AI risk without knowing it? Your index fund might be. Today, Amazon signed a 20-year deal to buy nuclear power from Vistra's Beaver Valley plant in Pennsylvania, and Vistra's stock jumped about 6%. Why would a power company jump on AI news? Because AI data centers need huge amounts of steady power, and the tech giants are locking it in decades ahead. So now even power companies trade like AI stocks. Which matters if you own a few different funds. Say you've got an S&P 500 fund, a tech fund and a utilities fund. Feels spread out, right? But the same AI names, and now the power companies feeding them, can show up in all three. So when AI sells off, like it did earlier this month, everything you own can drop at the same time. Most fund websites list their top holdings. Line yours up side by side and count how many names repeat. If the same stocks keep showing up, you're not as diversified as you think. You might be doubling your AI risk without knowing it.",
+  "sources": [
+   {
+    "label": "BNN Bloomberg: Vistra and Amazon-backed X-energy deal",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project/"
+   },
+   {
+    "label": "Chip Dispatch: 20-year deal for 1,872 MW, Vistra +6.1%",
+    "url": "https://chipdispatch.com/articles/amazon-locks-in-20-years-of-nuclear-power-and-vistra-shares-jump-6-1"
+   },
+   {
+    "label": "24/7 Wall St: Vistra's weight in the utilities ETF",
+    "url": "https://247wallst.com/investing/etf/2026/12/21/vistra-jumped-nearly-7-on-a-20-year-amazon-nuclear-deal-the-stock-makes-up-about-3-of-the-utilities-etf-xlu/"
+   }
+  ],
+  "status": "Scripted",
+  "title": "Doubling your AI risk without knowing it? Your index fund might be.",
+  "id": "ai-power-overlap"
  }
 ]
