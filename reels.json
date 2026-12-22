@@ -1211,5 +1211,131 @@
   "status": "Scripted",
   "title": "Confidence is up, but you still can't find skilled people",
   "id": "biz-hiring"
+ },
+ {
+  "banner": "GOLD: −35% SINCE JANUARY",
+  "event": "Dec 21: gold near $3,640, about 35% below its January peak near $5,600 and on track for its worst year since 2013, pressured by expected Fed rate hikes in 2027. Silver is roughly 65% below its January record.",
+  "hack": "Nothing is safe at any price. Buying after a huge run-up is where people get hurt, so keep any one asset to a set slice of your money and rebalance on a schedule instead of on headlines.",
+  "hook": "Gold lost 35% since January. Your safe bet might not be safe.",
+  "hookScore": "94",
+  "notes": [
+   "Hook style: the myth-bust.",
+   "Angle: the lesson is about how much and when, not about gold itself. No call on where gold goes next."
+  ],
+  "order": 26,
+  "pillar": "mkt",
+  "sources": [
+   {
+    "label": "USAGOLD, Dec 21: gold 35% below January peak, worst year since 2013",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
+   }
+  ],
+  "status": "Idea",
+  "title": "Gold lost 35% since January. Your safe bet might not be safe.",
+  "id": "gold-not-safe"
+ },
+ {
+  "banner": "$300K LOAN → $435K INTEREST",
+  "event": "Dec 22: the average 30-year fixed US mortgage is about 7.23%. At that rate a $300,000 loan costs roughly $435,000 in interest over 30 years. Rates are about 1.1 points higher than a year ago.",
+  "hack": "Look at the total interest, not just the monthly payment. A shorter term, a bigger down payment, small extra payments and quotes from several lenders all shrink that number.",
+  "hook": "Borrow $300,000 for a house and you'll pay about $435,000 in interest.",
+  "hookScore": "83",
+  "notes": [
+   "Hook style: the shock number.",
+   "US rates. Different angle from the Canadian 20% prepay video: this one is about reading the true cost of any loan."
+  ],
+  "order": 27,
+  "pillar": "mkt",
+  "sources": [
+   {
+    "label": "Fortune, Dec 22: 30-year rate 7.232%, $300K loan ≈ $435K interest",
+    "url": "https://fortune.com/article/current-mortgage-rates-12-22-2026/"
+   },
+   {
+    "label": "NerdWallet, Dec 21: rates about 112 basis points above a year ago",
+    "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026"
+   }
+  ],
+  "status": "Idea",
+  "title": "Borrow $300,000 for a house and you'll pay about $435,000 in interest",
+  "id": "mortgage-true-cost"
+ },
+ {
+  "banner": "ONLINE +9.8% · STORES +3.2%",
+  "event": "Dec 22: Visa says US holiday spending rose 5% from Nov 1 to Dec 20. Online spending was up 9.8%, while in-store was up 3.2%. Mastercard SpendingPulse had online up 13.7% vs 2.9% in stores.",
+  "hack": "Make it possible to buy from you without walking in: a simple online order or booking link, pay-by-link, local pickup, and your best sellers listed where people already shop.",
+  "hook": "Online sales grew 3x faster than stores. Your business could be losing sales.",
+  "hookScore": "82",
+  "notes": [
+   "Hook style: the comparison.",
+   "Works for service businesses too (booking and deposits online)."
+  ],
+  "order": 28,
+  "pillar": "biz",
+  "sources": [
+   {
+    "label": "AP via KSAT, Dec 22: Visa holiday sales up 5%, online up 9.8%",
+    "url": "https://www.ksat.com/business/2026/12/22/visa-holiday-sales-up-5-early-this-holiday-season-as-falling-gas-prices-give-americans-wiggle-room/"
+   },
+   {
+    "label": "AP via KSTP, Dec 22: Mastercard online +13.7%, in-store +2.9%",
+    "url": "https://kstp.com/kstp-news/business-news/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/"
+   }
+  ],
+  "status": "Idea",
+  "title": "Online sales grew 3x faster than stores. Your business could be losing sales.",
+  "id": "biz-online-gap"
+ },
+ {
+  "banner": "OWE THE CRA? 7%, DAILY",
+  "event": "This week: the CRA kept its interest on overdue tax at 7% for January to March 2027, compounded daily. It pays only 5% on refunds to individuals, and CRA interest and penalties aren't deductible for a business.",
+  "hack": "Move a fixed share of every payment into a separate tax account the day it lands, pay instalments if you're required to, and clear a CRA balance before slower, cheaper debts.",
+  "hook": "Self-employed? Owing the CRA costs you 7%, compounded daily.",
+  "hookScore": "81",
+  "notes": [
+   "Hook style: the callout.",
+   "Canada only. Keep the rate tied to Q1 2027, since the CRA resets it every quarter."
+  ],
+  "order": 29,
+  "pillar": "tax",
+  "sources": [
+   {
+    "label": "Canada News Media, Dec 21: CRA holds 7% on tax owed for early 2027",
+    "url": "https://canadanewsmedia.ca/cra-holds-interest-rates-for-early-2027-at-7-on-tax-owed"
+   },
+   {
+    "label": "TheTaxCo: interest compounds daily, not deductible for corporations",
+    "url": "https://thetaxco.ca/tools/cra-penalty-interest-calculator/"
+   }
+  ],
+  "status": "Idea",
+  "title": "Self-employed? Owing the CRA costs you 7%, compounded daily.",
+  "id": "cra-7-percent"
+ },
+ {
+  "banner": "NVIDIA −5% · CHIP ETF −5%",
+  "event": "Dec 22: after Congress passed a bill tightening AI chip exports to China (331–0 in the House), Nvidia fell about 5% before the open and the VanEck chip ETF dropped about 5%, while the S&P 500 fund was down less than 0.5%. The bill still needs the President's signature.",
+  "hack": "One headline can hit a single stock or sector ten times harder than the whole market. Size each position so a 5–20% overnight drop doesn't force a decision, and decide your plan before the news, not during it.",
+  "hook": "Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
+  "hookScore": "82",
+  "notes": [
+   "Hook style: the breaking moment.",
+   "Shoot today or tomorrow while it's live. Don't predict whether the bill gets signed."
+  ],
+  "order": 30,
+  "pillar": "mkt",
+  "sources": [
+   {
+    "label": "Stock Titan, Dec 22: export bill details, Nvidia −5%, SMH −5%, SPY −0.5%",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+   },
+   {
+    "label": "Bloomberg, Dec 22: chip selloff halts year-end rally",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates"
+   }
+  ],
+  "status": "Idea",
+  "title": "Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
+  "id": "nvidia-headline-drop"
  }
 ]
