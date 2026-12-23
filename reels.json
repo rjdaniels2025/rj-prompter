@@ -3746,5 +3746,392 @@
   "sources": [],
   "hookScore": "67",
   "id": "emp-nehemiah-52"
+ },
+ {
+  "title": "Stop letting the other side name the price first. You're losing money every time.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 93,
+  "length": "~47s",
+  "banner": "SAY YOUR NUMBER FIRST",
+  "event": "3 E's: Education.",
+  "hook": "Stop letting the other side name the price first. You're losing money every time.",
+  "script": "Stop letting the other side name the price first. You're losing money every time. In a negotiation, the first number on the table becomes the anchor. Everything after gets pulled toward it. So if you know what you're worth, say your number first. But don't say one number. Give a range. And make the bottom of your range the number you actually want. Say you want five thousand for a project. Don't say five. Say, projects like this usually run between five and seven. Now five feels like a deal to them, and you still got your number. The only time to let them go first is when you have no idea what the job is worth. Then ask questions until you do. So stop letting the other side name the price first, and anchor it yourself.",
+  "hack": "Name a range first, with the bottom of the range set at the number you actually want.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SAY YOUR NUMBER FIRST"
+   },
+   {
+    "t": "0:09",
+    "text": "FIRST NUMBER = ANCHOR"
+   },
+   {
+    "t": "0:18",
+    "text": "GIVE A RANGE"
+   },
+   {
+    "t": "0:28",
+    "text": "BOTTOM = WHAT YOU WANT"
+   },
+   {
+    "t": "0:37",
+    "text": "'USUALLY $5K–$7K'"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the command.",
+   "Negotiation."
+  ],
+  "sources": [],
+  "hookScore": "79",
+  "id": "edu-anchor-range"
+ },
+ {
+  "title": "Stop defending your price. Repeat their last 3 words and you'll hear the real problem.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 94,
+  "length": "~47s",
+  "banner": "REPEAT THEIR LAST 3 WORDS",
+  "event": "3 E's: Education.",
+  "hook": "Stop defending your price. Repeat their last 3 words and you'll hear the real problem.",
+  "script": "Stop defending your price. Repeat their last 3 words and you'll hear the real problem. It's called mirroring, and it's a technique former FBI hostage negotiator Chris Voss made famous. A client says, the price is a little high for us right now. You don't defend your price. You just say, a little high right now? And then you stay quiet. Almost every time, they keep talking. And they tell you the real problem. Maybe it's timing. Maybe they need approval from a partner. Maybe it's something you can actually fix. Most people rush to fill the silence with discounts. Mirroring gets you the truth first, so you solve the real objection instead of the one they said out loud. So stop defending your price. Repeat their last 3 words, and wait for the real problem.",
+  "hack": "When you hit an objection, repeat the person's last few words as a question and stay quiet.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "REPEAT THEIR LAST 3 WORDS"
+   },
+   {
+    "t": "0:09",
+    "text": "'A LITTLE HIGH RIGHT NOW?'"
+   },
+   {
+    "t": "0:18",
+    "text": "THEN STAY QUIET"
+   },
+   {
+    "t": "0:28",
+    "text": "THEY REVEAL THE REAL ISSUE"
+   },
+   {
+    "t": "0:37",
+    "text": "TRUTH BEFORE DISCOUNTS"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the question.",
+   "Sales and negotiation. Credit Chris Voss by name."
+  ],
+  "sources": [],
+  "hookScore": "77",
+  "id": "edu-mirror"
+ },
+ {
+  "title": "You're losing sales by pitching first. Ask this one question instead.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 95,
+  "length": "~47s",
+  "banner": "'WHAT MADE YOU REACH OUT TODAY?'",
+  "event": "3 E's: Education.",
+  "hook": "You're losing sales by pitching first. Ask this one question instead.",
+  "script": "You're losing sales by pitching first. Ask this one question instead. What made you reach out today? Most people start a sales call by pitching. Features. Benefits. Price. But people don't buy because of your features. They buy because of their reason. So ask what made them reach out today, and then really listen. Something happened. A new baby. A business that's growing. A scare. A deadline. Now you know what actually matters to them. And at the end of the call, you don't pitch your product. You hand their reason back to them, in their own words. You said you wanted to stop worrying about this. This is how we fix that. People trust their own words more than they'll ever trust yours. So on your next call, start with: what made you reach out today?",
+  "hack": "Open sales calls by asking why they reached out now, then close using their own words.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "'WHAT MADE YOU REACH OUT TODAY?'"
+   },
+   {
+    "t": "0:09",
+    "text": "DON'T PITCH FIRST"
+   },
+   {
+    "t": "0:18",
+    "text": "THEY BUY FOR THEIR REASON"
+   },
+   {
+    "t": "0:28",
+    "text": "LISTEN FOR THE TRIGGER"
+   },
+   {
+    "t": "0:37",
+    "text": "CLOSE WITH THEIR WORDS"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the reframe.",
+   "Sales."
+  ],
+  "sources": [],
+  "hookScore": "80",
+  "id": "edu-why-today"
+ },
+ {
+  "title": "Stop asking if they want to book a call. You're giving them an easy way to say no.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 96,
+  "length": "~44s",
+  "banner": "DON'T ASK 'WANT TO BOOK?'",
+  "event": "3 E's: Education.",
+  "hook": "Stop asking if they want to book a call. You're giving them an easy way to say no.",
+  "script": "Stop asking if they want to book a call. You're giving them an easy way to say no. 'Do you want to book a meeting?' is a yes or no question. And no is the easiest answer in the world. So change the question. Instead, ask: does Tuesday at 2 or Thursday at 10 work better for you? Now they're not deciding whether to meet. They're picking which time works best. It feels helpful, not pushy, 'cause you're making it easy for them. We book meetings with leads every day, and the way you ask matters as much as how fast you call. If neither time works, they'll usually offer one that does. So stop asking if they want to book. Give them two times to choose from.",
+  "hack": "Replace yes/no booking questions with a choice between two specific times.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "DON'T ASK 'WANT TO BOOK?'"
+   },
+   {
+    "t": "0:08",
+    "text": "YES/NO = EASY NO"
+   },
+   {
+    "t": "0:17",
+    "text": "'TUESDAY AT 2 OR THURSDAY AT 10?'"
+   },
+   {
+    "t": "0:26",
+    "text": "PICKING, NOT DECIDING"
+   },
+   {
+    "t": "0:35",
+    "text": "TWO TIMES. ALWAYS."
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the correction.",
+   "Sales and appointment setting; draws on your daily booking."
+  ],
+  "sources": [],
+  "hookScore": "56",
+  "id": "edu-two-times"
+ },
+ {
+  "title": "Selling one package? You could be losing your best customers.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 97,
+  "length": "~42s",
+  "banner": "ONE PRICE = YES OR NO",
+  "event": "3 E's: Education.",
+  "hook": "Selling one package? You could be losing your best customers.",
+  "script": "Selling one package? You could be losing your best customers. When people see one price, they ask themselves one question. Yes or no? When they see three, the question changes. Which one? So build three options. A basic version. The one you actually want most people to buy. And a premium version that costs a lot more. That premium option isn't just there to sell. It makes the middle one look reasonable. Most people pick the middle. Some people buy the premium, and that's pure upside. This works for services, coaching, products, almost anything. Just make sure each tier is clearly different, so the choice is easy. So stop selling one package. Give them three, and put your favourite in the middle.",
+  "hack": "Offer three tiers, with the option you want to sell in the middle and a premium tier above it.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "ONE PRICE = YES OR NO"
+   },
+   {
+    "t": "0:08",
+    "text": "THREE PRICES = WHICH ONE?"
+   },
+   {
+    "t": "0:16",
+    "text": "BASIC · BEST · PREMIUM"
+   },
+   {
+    "t": "0:25",
+    "text": "PREMIUM MAKES MIDDLE FEEL FAIR"
+   },
+   {
+    "t": "0:33",
+    "text": "FAVOURITE IN THE MIDDLE"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the warning.",
+   "Pricing."
+  ],
+  "sources": [],
+  "hookScore": "76",
+  "id": "edu-three-tiers"
+ },
+ {
+  "title": "Your best ad copy is already written. Your customers wrote it.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 98,
+  "length": "~39s",
+  "banner": "YOUR CUSTOMERS WROTE YOUR ADS",
+  "event": "3 E's: Education.",
+  "hook": "Your best ad copy is already written. Your customers wrote it.",
+  "script": "Your best ad copy is already written. Your customers wrote it. Most businesses write marketing in their own language. Comprehensive solutions. Industry-leading service. Nobody talks like that. So stop writing from scratch. Go read your reviews, your comments, your DMs, and the notes from your sales calls. Write down the exact phrases people use to describe their problem. Not your words. Theirs. Then put those phrases in your ads, your website, your scripts. When people see their own thoughts on the screen, they feel like you get them. That's when they stop scrolling. So before you write another ad, go read what your customers already said. Your best copy is already written.",
+  "hack": "Collect customers' exact phrases from reviews, comments, DMs and calls, and use them in your marketing.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "YOUR CUSTOMERS WROTE YOUR ADS"
+   },
+   {
+    "t": "0:07",
+    "text": "'INDUSTRY-LEADING' ✗"
+   },
+   {
+    "t": "0:15",
+    "text": "READ REVIEWS · DMS · CALL NOTES"
+   },
+   {
+    "t": "0:23",
+    "text": "COPY THEIR EXACT WORDS"
+   },
+   {
+    "t": "0:31",
+    "text": "THEY FEEL UNDERSTOOD"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the reveal.",
+   "Marketing and copywriting."
+  ],
+  "sources": [],
+  "hookScore": "61",
+  "id": "edu-customer-words"
+ },
+ {
+  "title": "Stop testing whole ads. Test the first line.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 99,
+  "length": "~39s",
+  "banner": "TEST THE FIRST LINE",
+  "event": "3 E's: Education.",
+  "hook": "Stop testing whole ads. Test the first line.",
+  "script": "Stop testing whole ads. Test the first line. Most people make five completely different ads and hope one wins. Then they don't know why it won. There's a cleaner way. Keep the same video, the same script, the same offer. Change only the first line. The hook. Make five versions of it, and run them against each other. The first few seconds decide if anyone sees the rest, so that's where the biggest swings are. Once you find the winning hook, then test the next piece. It's the same way I test trading strategies. One change at a time, so you actually know what worked. So stop testing whole ads. Test the first line.",
+  "hack": "Keep the ad the same and test only different hooks, one variable at a time.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "TEST THE FIRST LINE"
+   },
+   {
+    "t": "0:07",
+    "text": "5 RANDOM ADS = NO LESSON"
+   },
+   {
+    "t": "0:15",
+    "text": "SAME VIDEO · SAME OFFER"
+   },
+   {
+    "t": "0:23",
+    "text": "5 HOOKS HEAD TO HEAD"
+   },
+   {
+    "t": "0:31",
+    "text": "ONE CHANGE AT A TIME"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the command.",
+   "Advertising; ties to your one-variable testing."
+  ],
+  "sources": [],
+  "hookScore": "86",
+  "id": "edu-test-hooks"
+ },
+ {
+  "title": "Stop letting AI agree with you. Your offer could be losing sales you never see.",
+  "e": "Education",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 100,
+  "length": "~44s",
+  "banner": "MAKE AI ARGUE WITH YOU",
+  "event": "3 E's: Education.",
+  "hook": "Stop letting AI agree with you. Your offer could be losing sales you never see.",
+  "script": "Stop letting AI agree with you. Your offer could be losing sales you never see. Most people ask AI to make their ideas better. And it usually tells them the idea is great. So flip it. Before you launch an offer, an ad or a price, tell AI to act as your toughest customer. Ask it, why wouldn't you buy this? What sounds fake? What would make you scroll past? Then ask it to act as your biggest competitor, and tell you how it would beat you. You'll hear objections you never thought of, before a real customer ever has to say them. Fix those, and your offer gets a lot harder to say no to. So stop letting AI agree with you. Make it argue with you.",
+  "hack": "Have AI play a skeptical customer and a competitor to find weaknesses before launching.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "MAKE AI ARGUE WITH YOU"
+   },
+   {
+    "t": "0:08",
+    "text": "IT AGREES TOO MUCH"
+   },
+   {
+    "t": "0:17",
+    "text": "'ACT AS MY TOUGHEST CUSTOMER'"
+   },
+   {
+    "t": "0:26",
+    "text": "'HOW WOULD YOU BEAT ME?'"
+   },
+   {
+    "t": "0:35",
+    "text": "FIX IT BEFORE LAUNCH"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the diagnosis.",
+   "AI."
+  ],
+  "sources": [],
+  "hookScore": "74",
+  "id": "edu-ai-devils-advocate"
+ },
+ {
+  "title": "Leads ghosting you? One short message can get them to answer.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 101,
+  "length": "~40s",
+  "banner": "LEADS GHOSTING YOU?",
+  "event": "3 E's: Education.",
+  "hook": "Leads ghosting you? One short message can get them to answer.",
+  "script": "Leads ghosting you? One short message can get them to answer. You've called, texted and emailed. Nothing. Most people either keep chasing forever or quietly disappear. Instead, send one last short message. Something like: I haven't heard back, so I'm guessing now isn't the right time. Should I close your file? That's it. No pressure. No guilt trip. A lot of people reply to that one, 'cause nobody likes losing something, even something they ignored. Some will say, no, wait, I'm still interested. Others will say no thanks, and now you can stop wasting time. Either way, you get an answer. So if your leads are ghosting you, send one short message. Should I close your file?",
+  "hack": "After several unanswered follow-ups, send a short, polite 'should I close your file?' message.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "LEADS GHOSTING YOU?"
+   },
+   {
+    "t": "0:08",
+    "text": "CALLED · TEXTED · EMAILED"
+   },
+   {
+    "t": "0:16",
+    "text": "'SHOULD I CLOSE YOUR FILE?'"
+   },
+   {
+    "t": "0:24",
+    "text": "NO PRESSURE. NO GUILT."
+   },
+   {
+    "t": "0:32",
+    "text": "EITHER WAY, AN ANSWER"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the question.",
+   "Sales follow-up. Fits your dialing and follow-up story."
+  ],
+  "sources": [],
+  "hookScore": "46",
+  "id": "edu-close-file"
  }
 ]
