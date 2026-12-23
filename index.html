@@ -338,31 +338,55 @@ async function startCam(){
     else showMsg('Camera did not start','Something stopped the camera from starting.',['Tap Retry.','Then try closing the tab and reopening it in Safari.'],n+(e?.message?': '+e.message:''));
     return}
   const v=$('vid');v.srcObject=stream;try{await v.play()}catch(e){}
+  const vt=stream.getVideoTracks()[0];
+  if(vt){vt.onended=()=>{if(recording){stopRec();toast('The camera was interrupted, so the recording was saved up to that point')}};vt.onunmute=()=>{v.play().catch(()=>{})}}
+  v.onpause=()=>{if(stream)v.play().catch(()=>{})};
   sizeCanvas();draw();
   clearTimeout(watch);watch=setTimeout(()=>{if(stream&&!v.videoWidth)showMsg('Camera started but no picture','The camera opened but is not sending video.',['Tap Retry.','Close other apps using the camera, then retry.'],'videoWidth 0')},3500);
 }
-function stopCam(){clearTimeout(watch);cancelAnimationFrame(drawId);stream?.getTracks().forEach(t=>t.stop());stream=null;const c=$('cv');c.getContext('2d').clearRect(0,0,c.width,c.height)}
+function stopCam(){clearTimeout(watch);stopDraw();stream?.getTracks().forEach(t=>t.stop());stream=null;const c=$('cv');c.getContext('2d').clearRect(0,0,c.width,c.height)}
 function sizeCanvas(){const c=$('cv');if(st.fmt==='v'){c.width=1080;c.height=1920}else{c.width=1920;c.height=1080}}
-function draw(){
-  const v=$('vid'),c=$('cv'),x=c.getContext('2d');
+let tinH=0,ctx2d=null,lastDraw=0,lastFrame=0,vfcId=0,backup=0,keepId=0,lastT=-1,stuck=0;
+function getCtx(){const c=$('cv');if(!ctx2d||ctx2d.canvas!==c)ctx2d=c.getContext('2d',{alpha:false,desynchronized:true})||c.getContext('2d');return ctx2d}
+function paint(){
+  const v=$('vid'),c=$('cv'),x=getCtx();
   if(v.videoWidth&&v.readyState>=2){
     const s=Math.max(c.width/v.videoWidth,c.height/v.videoHeight),w=v.videoWidth*s,h=v.videoHeight*s;
     if(st.mirV)x.setTransform(-1,0,0,1,c.width,0);else x.setTransform(1,0,0,1,0,0);
     x.drawImage(v,(c.width-w)/2,(c.height-h)/2,w,h);
     x.setTransform(1,0,0,1,0,0);
+    lastDraw=performance.now();
   }
-  drawId=requestAnimationFrame(draw);
 }
+function onVideoFrame(){lastFrame=performance.now();paint();const v=$('vid');if(stream&&v.requestVideoFrameCallback)vfcId=v.requestVideoFrameCallback(onVideoFrame)}
+function draw(){
+  const v=$('vid');stopDraw();
+  if(v.requestVideoFrameCallback)vfcId=v.requestVideoFrameCallback(onVideoFrame);
+  else{const loop=()=>{paint();drawId=requestAnimationFrame(loop)};drawId=requestAnimationFrame(loop)}
+  // backup timer: keeps frames coming if the browser throttles the main loop
+  backup=setInterval(()=>{if(performance.now()-lastDraw>90)paint()},33);
+  // keep-alive: restart the camera preview if Safari pauses or freezes it
+  lastT=-1;stuck=0;
+  keepId=setInterval(()=>{
+    if(!stream)return;
+    if(v.paused||v.ended){v.play().catch(()=>{})}
+    const frozen=v.requestVideoFrameCallback?(lastFrame&&performance.now()-lastFrame>1500):false;
+    if(frozen){stuck++;if(stuck>=1){v.srcObject=null;v.srcObject=stream;v.play().catch(()=>{});lastFrame=performance.now();stuck=0;try{v.cancelVideoFrameCallback?.(vfcId)}catch(e){}vfcId=v.requestVideoFrameCallback(onVideoFrame)}}
+    else stuck=0;
+    lastT=v.currentTime;
+  },700);
+}
+function stopDraw(){const v=$('vid');cancelAnimationFrame(drawId);try{v.cancelVideoFrameCallback?.(vfcId)}catch(e){}clearInterval(backup);clearInterval(keepId)}
 function scrollStep(t){
   if(!scrolling)return;
   const dt=last?(t-last)/1000:0;last=t;
-  const h=$('tin').offsetHeight;
+  const h=tinH||($('tin').offsetHeight);
   y+=h/(words/st.wpm*60)*dt;
   if(y>=h){y=h;scrolling=false}
   ui();
   if(scrolling)scrollId=requestAnimationFrame(scrollStep);
 }
-const startScroll=()=>{scrolling=true;last=0;cancelAnimationFrame(scrollId);scrollId=requestAnimationFrame(scrollStep)};
+const startScroll=()=>{tinH=$('tin').offsetHeight;scrolling=true;last=0;cancelAnimationFrame(scrollId);scrollId=requestAnimationFrame(scrollStep)};
 const stopScroll=()=>{scrolling=false;cancelAnimationFrame(scrollId)};
 function pickMime(){
   if(!window.MediaRecorder)return null;
@@ -375,7 +399,7 @@ function beginRec(){
   const c=$('cv');let out;
   if(c.captureStream){out=c.captureStream(30);stream.getAudioTracks().forEach(t=>out.addTrack(t))}else out=stream;
   chunks=[];
-  try{rec=new MediaRecorder(out,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:8000000,audioBitsPerSecond:128000})}catch(e){rec=new MediaRecorder(out)}
+  try{rec=new MediaRecorder(out,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:6000000,audioBitsPerSecond:128000})}catch(e){rec=new MediaRecorder(out)}
   rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
   rec.onstop=finish;
   rec.start(1000);recording=true;t0=Date.now();
