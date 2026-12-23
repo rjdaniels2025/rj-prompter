@@ -130,6 +130,11 @@ dialog textarea{min-height:140px;line-height:1.5;border:1px solid var(--line);pa
 .acts .btn.pri{background:#f3f1ec;color:#000;border-color:#f3f1ec}
 .note{width:100%;text-align:center;color:#99958d;font-size:13px;margin:0}
 body.taping{overflow:hidden}
+.iw{position:relative}.iw .item{padding-right:56px}
+.favb{position:absolute;top:10px;right:0;width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.favb[aria-pressed=true],.st{color:#c9a227}
+.dtr{display:flex;align-items:center;gap:8px}
+.dfav{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:600;font-size:15px;color:var(--ink);display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -209,26 +214,28 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)};
 const pp=k=>P[k]||P.mkt;
-let base=[],items=[],sel=null,fStage=null,fPillar=null,q='',editing=null;
+let base=[],items=[],sel=null,fStage=null,fPillar=null,fFav=false,q='',editing=null;
 let local={edits:{},added:[],removed:[]};
 try{local=Object.assign(local,JSON.parse(localStorage.getItem('rjBoard')||'{}'))}catch(e){}
 try{sel=localStorage.getItem('rjSel')}catch(e){}
+const isFav=x=>!!x&&(local.favs&&x.id in local.favs?local.favs[x.id]:!!x.fav);
+const toggleFav=id=>{const x=items.find(i=>i.id===id);if(!x)return;const v=!isFav(x);local.favs=local.favs||{};local.favs[id]=v;saveLocal();render();toast(v?'Added to favourites':'Removed from favourites')};
 const saveLocal=()=>{try{localStorage.setItem('rjBoard',JSON.stringify(local))}catch(e){}};
 const merge=()=>{items=[...base,...local.added].filter(x=>!local.removed.includes(x.id)).map(x=>({...x,...(local.edits[x.id]||{})}))};
-const shown=()=>items.filter(x=>(!fStage||x.status===fStage)&&(!fPillar||x.pillar===fPillar)&&(!q||[x.title,x.event,x.hook,x.banner,x.script,x.hack].join(' ').toLowerCase().includes(q))).sort((a,b)=>S.indexOf(a.status)-S.indexOf(b.status)||(a.order??99)-(b.order??99));
+const shown=()=>items.filter(x=>(!fFav||isFav(x))&&(!fStage||x.status===fStage)&&(!fPillar||x.pillar===fPillar)&&(!q||[x.title,x.event,x.hook,x.banner,x.script,x.hack].join(' ').toLowerCase().includes(q))).sort((a,b)=>S.indexOf(a.status)-S.indexOf(b.status)||(a.order??99)-(b.order??99));
 
 function stages(){$('stages').innerHTML=S.map(s=>`<button class="stg" type="button" data-s="${s}" aria-pressed="${fStage===s}"><b>${items.filter(x=>x.status===s).length}</b><span>${s}</span></button>`).join('')}
-function chips(){$('chips').innerHTML=`<button class="chip" type="button" data-p="" aria-pressed="${!fPillar}">All topics</button>`+Object.entries(P).map(([k,[n,c]])=>`<button class="chip" type="button" data-p="${k}" aria-pressed="${fPillar===k}"><i style="background:${c}"></i>${n}</button>`).join('')}
+function chips(){$('chips').innerHTML=`<button class="chip" type="button" data-p="" aria-pressed="${!fPillar&&!fFav}">All topics</button><button class="chip" type="button" data-p="__fav" aria-pressed="${fFav}"><span class="st">★</span>Favourites (${items.filter(isFav).length})</button>`+Object.entries(P).map(([k,[n,c]])=>`<button class="chip" type="button" data-p="${k}" aria-pressed="${fPillar===k}"><i style="background:${c}"></i>${n}</button>`).join('')}
 function list(){
   const r=shown();
-  $('list').innerHTML=r.length?r.map(x=>`<button class="item" type="button" data-id="${esc(x.id)}" aria-current="${x.id===sel}"><h3>${esc(x.title)}</h3><span class="meta"><span><i style="background:${pp(x.pillar)[1]}"></i>${esc(pp(x.pillar)[0])}</span><span>${esc(x.status)}</span>${x.length?`<span>${esc(x.length)}</span>`:''}${x.hookScore?`<span>Hook ${esc(x.hookScore)}</span>`:''}</span></button>`).join(''):`<p class="empty">${items.length?'Nothing matches these filters.':'No videos yet. Add your first idea.'}</p>`;
+  $('list').innerHTML=r.length?r.map(x=>`<div class="iw"><button class="item" type="button" data-id="${esc(x.id)}" aria-current="${x.id===sel}"><h3>${esc(x.title)}</h3><span class="meta"><span><i style="background:${pp(x.pillar)[1]}"></i>${esc(pp(x.pillar)[0])}</span><span>${esc(x.status)}</span>${x.length?`<span>${esc(x.length)}</span>`:''}${x.hookScore?`<span>Hook ${esc(x.hookScore)}</span>`:''}</span></button><button class="favb" type="button" data-fav="${esc(x.id)}" aria-pressed="${isFav(x)}" aria-label="${isFav(x)?'Remove from favourites':'Add to favourites'}">${isFav(x)?'★':'☆'}</button></div>`).join(''):`<p class="empty">${items.length?'Nothing matches these filters.':'No videos yet. Add your first idea.'}</p>`;
 }
 function detail(){
   const d=$('detail'),x=items.find(i=>i.id===sel);
   if(!x){d.classList.remove('open');document.body.classList.remove('reading');d.innerHTML='<p class="ph">Tap a video to see its script.</p>';return}
   const st=[[x.hookScore||'–','Hook score'],[x.length||'–','Length'],[x.status,'Stage']];
   d.innerHTML=`<div class="dh">
-    <div class="dt"><span><i style="background:${pp(x.pillar)[1]}"></i>${esc(pp(x.pillar)[0])}</span><button class="close" type="button" id="close">Close</button></div>
+    <div class="dt"><span><i style="background:${pp(x.pillar)[1]}"></i>${esc(pp(x.pillar)[0])}</span><span class="dtr"><button class="dfav" type="button" id="fav" aria-pressed="${isFav(x)}"><span class="st">${isFav(x)?'★':'☆'}</span>${isFav(x)?'Favourited':'Favourite'}</button><button class="close" type="button" id="close">Close</button></span></div>
     <h2 class="banner">${esc(x.banner||x.title)}</h2>${x.event?`<p class="ev">${esc(x.event)}</p>`:''}
     <div class="stats">${st.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${l}</span></div>`).join('')}</div>
     ${x.script?'<button class="btn pri go-tp" type="button" id="openTp">Open teleprompter and record</button>':''}</div>
@@ -251,11 +258,12 @@ function render(){merge();stages();chips();list();detail()}
 const copy=async t=>{try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){toast('Could not copy')}};
 
 $('stages').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;fStage=fStage===b.dataset.s?null:b.dataset.s;render()});
-$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=b.dataset.p||null;fPillar=fPillar===p?null:p;render()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=b.dataset.p||null;if(p==='__fav'){fFav=!fFav;fPillar=null}else{fFav=false;fPillar=p&&fPillar!==p?p:null}render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();list()});
-$('list').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;sel=b.dataset.id;try{localStorage.setItem('rjSel',sel)}catch(err){}list();detail();$('detail').classList.add('open');$('detail').scrollTop=0;if(innerWidth<900){document.body.classList.add('reading');scrollTo(0,0)}});
+$('list').addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){toggleFav(f.dataset.fav);return}const b=e.target.closest('[data-id]');if(!b)return;sel=b.dataset.id;try{localStorage.setItem('rjSel',sel)}catch(err){}list();detail();$('detail').classList.add('open');$('detail').scrollTop=0;if(innerWidth<900){document.body.classList.add('reading');scrollTo(0,0)}});
 $('detail').addEventListener('click',e=>{
   const x=items.find(i=>i.id===sel);if(!x)return;
+  if(e.target.closest('#fav')){toggleFav(x.id);return}
   const id=e.target.id;
   if(id==='close'){$('detail').classList.remove('open');document.body.classList.remove('reading');const b=document.querySelector('.item[aria-current=true]');b?b.scrollIntoView({block:'center'}):scrollTo(0,0)}
   if(id==='copy'&&x.script)copy(x.script);
