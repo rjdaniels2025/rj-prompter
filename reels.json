@@ -3040,51 +3040,6 @@
   "id": "qa-where-start"
  },
  {
-  "banner": "Q: BUILD MY OWN CRM OR PAY?",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "Q: BUILD MY OWN CRM OR PAY?"
-   },
-   {
-    "t": "0:08",
-    "text": "HOW DIFFERENT ARE YOU?"
-   },
-   {
-    "t": "0:16",
-    "text": "STANDARD → PAY"
-   },
-   {
-    "t": "0:25",
-    "text": "FIGHTING IT → BUILD"
-   },
-   {
-    "t": "0:33",
-    "text": "SHEET = DATA · CRM = SCREEN"
-   },
-   {
-    "t": "0:41",
-    "text": "NEVER DIY PAYMENTS"
-   }
-  ],
-  "event": "AI Q&A series. On-screen question: Should I build my own CRM with AI or just pay for GoHighLevel?",
-  "hack": "Pay for standard software if your process is standard; build if you keep fighting it, starting with a sheet as the data layer, and keep payments and security on proven tools.",
-  "hook": "Should you build your own CRM with AI, or just pay for one? It depends on one thing.",
-  "hookScore": "43",
-  "length": "~50s",
-  "notes": [
-   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
-   "Frame it as a common question, not a quote from a specific person."
-  ],
-  "order": 74,
-  "pillar": "ai",
-  "script": "Should you build your own CRM with AI, or just pay for one? It depends on one thing. How different your business is. If your process is pretty standard and you hate tech, pay for the software. Your time is worth more. But if you keep fighting the software to fit how you actually sell, build. We built ours with Claude 'cause we wanted our own statuses and our own numbers tracked. New lead, follow up, booked, no show, application, settled. Start simple. A Google Sheet holds the data, and the CRM is just a clean screen on top of it. Then add pieces as you need them. Texts. Emails. Reporting. One rule. Don't rebuild payments or security yourself. Use proven tools for anything that handles money or passwords. So should you build your own CRM? Build if you keep fighting the software. Pay if you don't.",
-  "sources": [],
-  "status": "Scripted",
-  "title": "AI Q&A: Should I build my own CRM with AI or just pay for GoHighLevel?",
-  "id": "qa-build-or-buy-crm"
- },
- {
   "banner": "Q: HOW DO I STOP SOUNDING LIKE AI?",
   "cards": [
    {
@@ -3172,96 +3127,6 @@
   "id": "qa-client-data"
  },
  {
-  "banner": "Q: CAN AI DO MY FOLLOW-UP?",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "Q: CAN AI DO MY FOLLOW-UP?"
-   },
-   {
-    "t": "0:08",
-    "text": "1. LEADS IN ONE PLACE"
-   },
-   {
-    "t": "0:16",
-    "text": "2. EMAIL + TEXT CONNECTED"
-   },
-   {
-    "t": "0:24",
-    "text": "CONFIRM · REMIND · REBOOK"
-   },
-   {
-    "t": "0:32",
-    "text": "3. HUMAN ON THE IMPORTANT STUFF"
-   },
-   {
-    "t": "0:40",
-    "text": "OPT-IN ONLY · KEEP DIALING"
-   }
-  ],
-  "event": "AI Q&A series. On-screen question: Can AI handle my lead follow-up automatically?",
-  "hack": "Route leads to one list automatically, connect email and text services for confirmations, reminders and rebooking, keep humans on one-off messages and calls, and only text opted-in leads.",
-  "hook": "Can AI handle your lead follow-up automatically? Mostly, yes. This is the setup.",
-  "hookScore": "47",
-  "length": "~49s",
-  "notes": [
-   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
-   "Frame it as a common question, not a quote from a specific person."
-  ],
-  "order": 77,
-  "pillar": "ai",
-  "script": "Can AI handle your lead follow-up automatically? Mostly, yes. This is the setup. First, your leads need to land in one place automatically. Ours go from Facebook into a Google Sheet through Make. Second, connect an email service and a text service to that list. We use Resend for email and Twilio for texts. Now every new lead gets an instant confirmation. Every booked meeting gets a reminder. Every no-show gets a rebooking message. Third, keep a human on the important stuff. For one-off messages, I tell Claude what I need, it drafts it, I review it, then it sends. Two rules. Only text people who opted in. And keep calling. Automation backs up your dialing, it doesn't replace it. So can AI handle your lead follow-up automatically? The routine part, yes. The relationship part is still you.",
-  "sources": [],
-  "status": "Scripted",
-  "title": "AI Q&A: Can AI handle my lead follow-up automatically?",
-  "id": "qa-auto-followup"
- },
- {
-  "banner": "Q: NOT TECHNICAL. CAN I BUILD?",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "Q: NOT TECHNICAL. CAN I BUILD?"
-   },
-   {
-    "t": "0:07",
-    "text": "WHOLE APP IN ONE MESSAGE ✗"
-   },
-   {
-    "t": "0:15",
-    "text": "DESCRIBE THE OUTCOME"
-   },
-   {
-    "t": "0:23",
-    "text": "ONE PIECE AT A TIME"
-   },
-   {
-    "t": "0:31",
-    "text": "PASTE THE EXACT ERROR"
-   },
-   {
-    "t": "0:39",
-    "text": "START SMALL"
-   }
-  ],
-  "event": "AI Q&A series. On-screen question: I'm not technical. Can I really build software with AI?",
-  "hack": "Describe the outcome clearly, build and test one piece at a time, paste exact errors back to the AI, and start with a small internal tool.",
-  "hook": "Not technical? You can still build software with AI, if you do it in small pieces.",
-  "hookScore": "68",
-  "length": "~47s",
-  "notes": [
-   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
-   "Frame it as a common question, not a quote from a specific person."
-  ],
-  "order": 78,
-  "pillar": "ai",
-  "script": "Not technical? You can still build software with AI, if you do it in small pieces. Most people make the same mistake. They ask AI to build their whole app in one message, and they get a mess. Instead, describe the outcome first. Who uses it, what they click, what should happen. Then build one piece at a time, and test each piece before moving on. When something breaks, don't guess. Copy the exact error and give it back to the AI. That's how I work on client software. Find the real problem first, fix what's underneath, then change what people see. Start with something small, like a simple tool for your own business. I built my own teleprompter app that way. So if you're not technical, start small, and build one piece at a time.",
-  "sources": [],
-  "status": "Scripted",
-  "title": "AI Q&A: I'm not technical. Can I really build software with AI?",
-  "id": "qa-not-technical"
- },
- {
   "banner": "Q: WILL AI REPLACE MY STAFF?",
   "cards": [
    {
@@ -3301,47 +3166,6 @@
   "status": "Scripted",
   "title": "AI Q&A: Will AI replace my employees?",
   "id": "qa-replace-staff"
- },
- {
-  "banner": "Q: WHICH AI TOOL SHOULD I USE?",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "Q: WHICH AI TOOL SHOULD I USE?"
-   },
-   {
-    "t": "0:09",
-    "text": "10 TOOLS, USED TWICE ✗"
-   },
-   {
-    "t": "0:18",
-    "text": "ONE MAIN ASSISTANT"
-   },
-   {
-    "t": "0:27",
-    "text": "CONNECT YOUR TOOLS"
-   },
-   {
-    "t": "0:36",
-    "text": "ADD ONLY WHEN NEEDED"
-   }
-  ],
-  "event": "AI Q&A series. On-screen question: There are so many AI tools. Which one should I use?",
-  "hack": "Pick one main AI assistant, learn it deeply, connect it to your existing tools, and add specialized tools only for real needs.",
-  "hook": "So many AI tools out there. Which one should you use? Fewer than you think.",
-  "hookScore": "44",
-  "length": "~46s",
-  "notes": [
-   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
-   "Frame it as a common question, not a quote from a specific person."
-  ],
-  "order": 80,
-  "pillar": "ai",
-  "script": "So many AI tools out there. Which one should you use? Fewer than you think. Most people sign up for ten tools, use each one twice, and give up. Pick one main assistant and learn it deeply. For me, that's Claude. Then connect it to the tools you already use. Your email, your spreadsheet, your texts. That's when it gets powerful. It stops being a chat window and starts doing actual work in your business. Add a specialized tool only when you hit a real need. For example, we use Higgsfield for AI video in our ads, 'cause our main assistant doesn't make video. Every tool should earn its place by saving you time or making you money. So which AI tool should you use? One you actually learn, connected to everything else.",
-  "sources": [],
-  "status": "Scripted",
-  "title": "AI Q&A: There are so many AI tools. Which one should I use?",
-  "id": "qa-which-tool"
  },
  {
   "banner": "Q: AI ADS WITHOUT WORSE LEADS?",
