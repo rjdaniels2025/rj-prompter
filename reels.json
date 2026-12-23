@@ -1748,5 +1748,1132 @@
   "status": "Scripted",
   "title": "Most people stop calling leads too early. You could lose your best client.",
   "id": "exp-keep-dialing"
+ },
+ {
+  "banner": "WE BUILT OUR OWN CRM",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "WE BUILT OUR OWN CRM"
+   },
+   {
+    "t": "0:10",
+    "text": "RENT vs BUILD"
+   },
+   {
+    "t": "0:20",
+    "text": "OUR STATUSES, OUR METRICS"
+   },
+   {
+    "t": "0:30",
+    "text": "CHANGE IT THE SAME DAY"
+   },
+   {
+    "t": "0:40",
+    "text": "COULD YOU BUILD IT?"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Before paying for another monthly tool, describe exactly what you need to AI and see if you can build a version tailored to your business.",
+  "hook": "Our custom CRM costs almost nothing. Without it, our business wouldn't work.",
+  "hookScore": "80",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the confession.",
+   "Show the CRM on screen with client details blurred.",
+   "Keeps it to your experience; no claim that those companies will fail."
+  ],
+  "order": 37,
+  "pillar": "ai",
+  "script": "Our custom CRM costs almost nothing. Without it, our business wouldn't work. Tools like GoHighLevel and Monday charge every month for pipelines, follow-ups and dashboards. We built ours with Claude, for basically the cost of the subscription. And it's honestly the reason our business works. It tracks exactly what we care about. New lead, follow up, meeting booked, no show, application, settled. Our metrics, not someone else's template. When something doesn't fit how we sell, we change it that day. No support ticket. No upgrade plan. That's the shift most people haven't caught yet. You used to rent software built for everybody. Now you can build software built for you. So before you sign up for another monthly tool, ask one question. Could I describe what I need to AI and build it myself? Our custom CRM costs almost nothing, and without it, our business wouldn't work.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Our custom CRM costs almost nothing. Without it, our business wouldn't work.",
+  "id": "ai-custom-crm"
+ },
+ {
+  "banner": "TELL FACEBOOK WHO BOUGHT",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "TELL FACEBOOK WHO BOUGHT"
+   },
+   {
+    "t": "0:10",
+    "text": "FORM FILL ≠ CLIENT"
+   },
+   {
+    "t": "0:20",
+    "text": "SHEETS → CONVERSIONS API"
+   },
+   {
+    "t": "0:30",
+    "text": "OPT-IN → BOOKED → CLOSED"
+   },
+   {
+    "t": "0:40",
+    "text": "CLOSE THE LOOP"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Send each lead's later stages, booked, showed, closed, back to Meta with the Conversions API so it optimizes for clients, not form fills.",
+  "hook": "Stop letting Facebook find form-fillers. Tell it who actually bought.",
+  "hookScore": "93",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the claim.",
+   "Only send the data your privacy policy and Meta's rules allow for financial services; no sensitive details."
+  ],
+  "order": 38,
+  "pillar": "ai",
+  "script": "Stop letting Facebook find form-fillers. Tell it who actually bought. Most people run lead ads and stop there. Facebook only knows someone filled out a form. It has no idea if they ever became a client. So it keeps finding more form-fillers. We fixed that. Our leads land in Google Sheets through Make. Every time a lead moves forward, booked a meeting, showed up, closed, that update gets sent back to Meta through the Conversions API. Now Meta sees the whole journey, from opt-in to client. And with enough of that data, it starts looking for more people like the ones who actually closed. Not just the ones who clicked. That's how a campaign gets better over time instead of worse. So if you're running lead ads, don't just collect leads. Close the loop. So stop letting Facebook find form-fillers, and tell it who actually bought.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop letting Facebook find form-fillers. Tell it who actually bought.",
+  "id": "ai-capi-feedback"
+ },
+ {
+  "banner": "EMAIL: RESEND · TEXT: TWILIO",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "EMAIL: RESEND · TEXT: TWILIO"
+   },
+   {
+    "t": "0:09",
+    "text": "CONFIRM · REMIND · REBOOK"
+   },
+   {
+    "t": "0:19",
+    "text": "YOUR WORDS, ANYTIME"
+   },
+   {
+    "t": "0:29",
+    "text": "PENNIES PER MESSAGE"
+   },
+   {
+    "t": "0:39",
+    "text": "OPT-IN FIRST"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Connect an email API and a texting API to your lead list so confirmations, reminders and rebooking messages go out automatically, to people who opted in.",
+  "hook": "Our lead texts and emails cost pennies. Your platform might cost hundreds.",
+  "hookScore": "76",
+  "length": "~49s",
+  "notes": [
+   "Hook style: the number-free claim.",
+   "Mention consent: texting rules apply in Canada and the US."
+  ],
+  "order": 39,
+  "pillar": "ai",
+  "script": "Our lead texts and emails cost pennies. Your platform might cost hundreds. A lot of businesses pay for a big platform just to send reminders. We plugged two tools straight into our system instead. Resend for email. Twilio for texts. Now every lead who opts in gets confirmations, reminders and follow-ups, written exactly how we want them. Meeting tomorrow? They get a text. Didn't pick up? They get a short email. Missed the meeting? A follow-up goes out to rebook. And because it's ours, we can change the wording anytime and see what gets more replies. The cost is pennies per message, not another monthly plan. Just make sure people opted in before you text them. That part isn't optional. Your follow-up shouldn't depend on you remembering. Build it once. Our texts and emails cost pennies, and yours could too.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Our lead texts and emails cost pennies. Your platform might cost hundreds.",
+  "id": "ai-email-text-stack"
+ },
+ {
+  "banner": "VOICE NOTE → DONE",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "VOICE NOTE → DONE"
+   },
+   {
+    "t": "0:10",
+    "text": "CRM · EMAIL · TEXT → CLAUDE"
+   },
+   {
+    "t": "0:20",
+    "text": "DRAFT → I REVIEW → SEND"
+   },
+   {
+    "t": "0:31",
+    "text": "AI DRAFTS. I APPROVE."
+   },
+   {
+    "t": "0:41",
+    "text": "READY AT 11 P.M."
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Connect your tools to one AI assistant, give instructions by voice, and always review drafts before anything is sent.",
+  "hook": "Stop logging into 5 apps. I run my business with voice notes.",
+  "hookScore": "79",
+  "length": "~52s",
+  "notes": [
+   "Hook style: the reveal.",
+   "Great as a screen recording of you sending a voice note."
+  ],
+  "order": 40,
+  "pillar": "ai",
+  "script": "Stop logging into 5 apps. I run my business with voice notes. Our CRM, our emails and our texts are all connected to Claude. So when I need something done, I don't log into five different apps. I just record what I need. Send a follow-up to everyone who missed yesterday's meeting. Rewrite the reminder text so it sounds friendlier. Change the wording on this part of the campaign. Claude drafts the emails and texts and shows them to me first. I read them, fix anything, and then I tell it to send. That review step matters. AI drafts, I approve. Never the other way around. It's like having an assistant who already knows every lead, every message and every tool we use. And it's ready at 11 p.m. when I finally have time. That's why I stopped logging into 5 apps, and run my business with voice notes.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop logging into 5 apps. I run my business with voice notes.",
+  "id": "ai-voice-assistant"
+ },
+ {
+  "banner": "FORM → SHEET → CRM",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "FORM → SHEET → CRM"
+   },
+   {
+    "t": "0:10",
+    "text": "TEXT + EMAIL INSTANTLY"
+   },
+   {
+    "t": "0:20",
+    "text": "EVERY STATUS LOGGED"
+   },
+   {
+    "t": "0:31",
+    "text": "DATA BACK TO META"
+   },
+   {
+    "t": "0:41",
+    "text": "NO COPY-PASTE"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Map every step from form fill to close, then connect each step so the hand-off happens automatically.",
+  "hook": "Stop losing leads to slow follow-up. Ours is automatic in seconds.",
+  "hookScore": "84",
+  "length": "~52s",
+  "notes": [
+   "Hook style: the walkthrough.",
+   "Film as a quick diagram or screen tour."
+  ],
+  "order": 41,
+  "pillar": "ai",
+  "script": "Stop losing leads to slow follow-up. Ours is automatic in seconds. First, the lead comes in from our Facebook campaign. Make sends it straight into a Google Sheet. The moment it hits the sheet, it shows up in our custom CRM. A text and an email go out, so they know who's calling. We call, and every status change gets logged. Booked, showed, closed. Each step goes back to Meta, so the ads keep learning who our best clients are. Nobody copies and pastes anything. Nothing falls through the cracks. And no piece of this is expensive. A sheet, an automation, a few APIs, and AI to build the parts that connect them. You don't need an enterprise budget to run like a bigger company. You just need every step to hand off to the next one. So stop losing leads to slow follow-up. Make yours automatic in seconds.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop losing leads to slow follow-up. Ours is automatic in seconds.",
+  "id": "ai-lead-pipeline"
+ },
+ {
+  "banner": "RENT vs BUILD",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "RENT vs BUILD"
+   },
+   {
+    "t": "0:10",
+    "text": "KEEP: PAYMENTS · SECURITY"
+   },
+   {
+    "t": "0:21",
+    "text": "BUILD: ORGANIZE · REMIND"
+   },
+   {
+    "t": "0:32",
+    "text": "AUDIT YOUR SUBSCRIPTIONS"
+   },
+   {
+    "t": "0:43",
+    "text": "SPECIAL OR SPREADSHEET?"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Audit subscriptions: keep the specialized ones, and consider building the ones that mostly organize information and send reminders.",
+  "hook": "Half your software bill might be a spreadsheet with a nicer screen.",
+  "hookScore": "54",
+  "length": "~54s",
+  "notes": [
+   "Hook style: the challenge.",
+   "Balanced on purpose: not every tool should be rebuilt."
+  ],
+  "order": 42,
+  "pillar": "ai",
+  "script": "Half your software bill might be a spreadsheet with a nicer screen. I used to think business software was something you rent. CRM, follow-up sequences, dashboards. Pick a platform, pay every month, live with its limits. Then we built our own CRM with AI, and it fit our business better than anything we'd tried. That changed how I look at every subscription. Now, some tools are worth paying for. Payments, security, anything you can't afford to get wrong. But a lot of what businesses pay for is really just organizing information and sending reminders. That's exactly what AI is good at helping you build. So go through your subscriptions this week. For each one, ask: is this doing something special, or is it a spreadsheet with a nicer screen? The second kind is where you can save money and get something built around you. 'Cause half your software bill might be a spreadsheet with a nicer screen.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Half your software bill might be a spreadsheet with a nicer screen.",
+  "id": "ai-saas-shift"
+ },
+ {
+  "banner": "AI TOOK JOBS I'D HIRE FOR",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI TOOK JOBS I'D HIRE FOR"
+   },
+   {
+    "t": "0:10",
+    "text": "CRM · EMAILS · AD EDITS"
+   },
+   {
+    "t": "0:21",
+    "text": "I STILL REVIEW IT ALL"
+   },
+   {
+    "t": "0:31",
+    "text": "REPLACES BUSYWORK"
+   },
+   {
+    "t": "0:42",
+    "text": "LEARN TO DIRECT IT"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Use AI on the busywork around your expertise, and keep reviewing what it produces.",
+  "hook": "AI isn't taking your job. It's taking 4 jobs I'd have to hire for.",
+  "hookScore": "44",
+  "length": "~53s",
+  "notes": [
+   "Hook style: the contrast.",
+   "Replaces strategy idea #28."
+  ],
+  "order": 43,
+  "pillar": "ai",
+  "script": "AI isn't taking your job. It's taking 4 jobs I'd have to hire for. Think about what it takes to run a lead business. Someone to build the CRM. Someone to write follow-up emails and texts. Someone to edit the ads. Someone to update the campaign copy. In my business, AI helps with all of that. We built our CRM with it. It drafts our emails and texts. It applies edits to our ad videos. And I still review everything before it goes out. So this is how I see it. AI isn't replacing the person who knows the business. It's replacing the busywork around them. The people who learn to direct it get to do the work of a much bigger team. So don't just worry about it. Learn to use it on your own work this week. AI isn't taking your job. It's taking the 4 jobs I'd have to hire for.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI isn't taking your job. It's taking 4 jobs I'd have to hire for.",
+  "id": "ai-jobs-team"
+ },
+ {
+  "banner": "EVERY NO-SHOW FIX. NOTHING.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "EVERY NO-SHOW FIX. NOTHING."
+   },
+   {
+    "t": "0:10",
+    "text": "SHOW RATE: [YOUR %]"
+   },
+   {
+    "t": "0:21",
+    "text": "REMINDERS · FAST CALLS ✗"
+   },
+   {
+    "t": "0:31",
+    "text": "VOLUME · DIALING · MARGINS"
+   },
+   {
+    "t": "0:42",
+    "text": "FOLLOW ALONG"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "When one metric won't budge, build the business so it still works: more volume, persistent follow-up, strong margins.",
+  "hook": "Losing booked meetings to no-shows? Every fix I tried failed.",
+  "hookScore": "80",
+  "length": "~53s",
+  "notes": [
+   "Hook style: the confession.",
+   "Merges strategy ideas #1 and #2. Opens a series you can update.",
+   "Fill in your show rate."
+  ],
+  "order": 44,
+  "pillar": "biz",
+  "script": "Losing booked meetings to no-shows? Every fix I tried failed. Our ads book plenty of meetings. But about [your %] of people don't show up. So we did what everyone tells you to do. Reminder texts. Reminder emails. Calling back fast, right after they opt in. It barely moved. So instead of only chasing the no-show rate, we changed what we focus on. More volume, so the people who do show up are enough. Dialing every morning and evening, so we catch the ones who were just busy. And a business with margins high enough that one client covers the month. I'm still working on the show rate, and I'll share what actually moves it when I find it. But don't let one bad number stop a business that already works. Losing booked meetings to no-shows? Every fix I tried failed, and the real fix was what I built around it.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Losing booked meetings to no-shows? Every fix I tried failed.",
+  "id": "exp-no-show"
+ },
+ {
+  "banner": "STOP TALKING ABOUT SCHOOL",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "STOP TALKING ABOUT SCHOOL"
+   },
+   {
+    "t": "0:09",
+    "text": "EVERYONE SAYS 'EDUCATION'"
+   },
+   {
+    "t": "0:18",
+    "text": "18 YEARS = TIME"
+   },
+   {
+    "t": "0:27",
+    "text": "CAR · HOME · BUSINESS · WEDDING"
+   },
+   {
+    "t": "0:36",
+    "text": "SELL THE BIGGER OUTCOME"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Stand out by speaking to the bigger outcome customers actually want, not the category's default message.",
+  "hook": "Stop talking about school. Parents ignored our ads until we did.",
+  "hookScore": "84",
+  "length": "~46s",
+  "notes": [
+   "Hook style: the reversal.",
+   "Business lesson, not a pitch. No sales bridge."
+  ],
+  "order": 45,
+  "pillar": "biz",
+  "script": "Stop talking about school. Parents ignored our ads until we did. Most ads in our space say the same thing. Save for your kid's education. Parents have heard it a hundred times, and they scroll right past. So we changed the angle. Instead of school, we talked about the first 18 years as time. Time to plan for everything after school. The first car. A down payment on a home. Starting a business. The wedding. Even retirement. That landed, 'cause it's how parents actually think about their kids' future. Not one bill. A whole life. The lesson works for any business. If your message sounds like everyone else's, people stop hearing it. Find the bigger outcome your customer really wants, and talk about that. Stop talking about school. Parents ignored our ads until we did.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop talking about school. Parents ignored our ads until we did.",
+  "id": "exp-milestones-angle"
+ },
+ {
+  "banner": "STOP ASKING FOR REFERRALS",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "STOP ASKING FOR REFERRALS"
+   },
+   {
+    "t": "0:10",
+    "text": "CO-ADVISOR, NOT REFERRAL"
+   },
+   {
+    "t": "0:20",
+    "text": "RETAINED EARNINGS"
+   },
+   {
+    "t": "0:30",
+    "text": "THEY STAY THE TRUSTED ADVISOR"
+   },
+   {
+    "t": "0:40",
+    "text": "MAKE THEM LOOK GOOD"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "With referral partners, position yourself as making them look better to their clients, not as asking for favours.",
+  "hook": "Stop asking accountants for referrals. You're losing them with that pitch.",
+  "hookScore": "86",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the flip.",
+   "Fits The Forever Fund story."
+  ],
+  "order": 46,
+  "pillar": "biz",
+  "script": "Stop asking accountants for referrals. You're losing them with that pitch. In financial planning, everyone wants accountants to refer clients. So accountants get the same pitch over and over, and most of it goes nowhere. I flipped it. Instead of asking for referrals, I offered to work alongside them as a co-advisor. Their clients often have retained earnings sitting inside the corporation, doing very little. The accountant sees it every year at tax time. I come in with a planning strategy, and they stay the trusted advisor in the room. They're not handing off a client. They're adding value for one. That's a very different conversation. It works in any business that relies on partners. Don't ask what they can give you. Show them how you make them look better to their own clients. So stop asking accountants for referrals, and give them a reason to bring you in.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop asking accountants for referrals. You're losing them with that pitch.",
+  "id": "exp-accountant-pitch"
+ },
+ {
+  "banner": "I BUILT THIS TELEPROMPTER",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "I BUILT THIS TELEPROMPTER"
+   },
+   {
+    "t": "0:10",
+    "text": "SCRIPTS ON A BOARD"
+   },
+   {
+    "t": "0:20",
+    "text": "SCROLL + RECORD ON IPAD"
+   },
+   {
+    "t": "0:30",
+    "text": "NO DEV · NO FEE"
+   },
+   {
+    "t": "0:40",
+    "text": "WHAT WOULD YOU BUILD?"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Describe a small recurring problem to AI and build a tool for it yourself.",
+  "hook": "No developer, no app store. I built this teleprompter with AI.",
+  "hookScore": "47",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the meta reveal.",
+   "Film it in the app, then flip to a screen recording."
+  ],
+  "order": 47,
+  "pillar": "ai",
+  "script": "No developer, no app store. I built this teleprompter with AI. I needed to film a lot of videos, fast. So I described exactly what I wanted to Claude. My scripts on a board, organized by topic. Tap one, read it, then hit record. The words scroll while my iPad camera records. It mirrors the video, saves it to my photos, and runs straight from a website. Every time I update a script, it shows up in the app automatically. No developer. No app store. No monthly fee. The point isn't the teleprompter. It's that the small annoying problems in your business can now be solved with a tool built just for you. So what's the one thing you keep wishing an app did? Describe it to AI and see how far you get. No developer, no app store. I built this teleprompter with AI, and you can build yours.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "No developer, no app store. I built this teleprompter with AI.",
+  "id": "ai-teleprompter-app"
+ },
+ {
+  "banner": "POSTS STOPPED PUBLISHING",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "POSTS STOPPED PUBLISHING"
+   },
+   {
+    "t": "0:10",
+    "text": "GUESSING ✗"
+   },
+   {
+    "t": "0:20",
+    "text": "LOGS + DATABASE FIRST"
+   },
+   {
+    "t": "0:30",
+    "text": "BACK END FIRST"
+   },
+   {
+    "t": "0:40",
+    "text": "EVIDENCE BEFORE FIXES"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Start problem-solving with the evidence (logs, data) and let AI help read it before changing anything.",
+  "hook": "My client's posts stopped publishing. Guessing would've lost me the client.",
+  "hookScore": "57",
+  "length": "~50s",
+  "notes": [
+   "Hook style: the story.",
+   "Client stays anonymous."
+  ],
+  "order": 48,
+  "pillar": "ai",
+  "script": "My client's posts stopped publishing. Guessing would've lost me the client. I run social media scheduling software, and one of my clients reported problems. Posts failing. Things running slow. The old way is guessing. Changing random things and hoping. Instead, I started with the logs and the database, and worked through them with Claude. We found a login setting that was misconfigured, and video posts to one platform that needed to retry properly. Then we fixed the back end first, before touching anything the client sees. The client got a working product, and I didn't need a big dev team to do it. The lesson works for any problem in your business. Don't start with fixes. Start with evidence. AI is great at reading a mess of information and pointing at what's wrong. My client's posts stopped publishing, and guessing would've lost me the client.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "My client's posts stopped publishing. Guessing would've lost me the client.",
+  "id": "ai-client-bug"
+ },
+ {
+  "banner": "SAME 3 STEPS EVERY TIME",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SAME 3 STEPS EVERY TIME"
+   },
+   {
+    "t": "0:09",
+    "text": "1. DIAGNOSE"
+   },
+   {
+    "t": "0:18",
+    "text": "2. FIX THE BACK END"
+   },
+   {
+    "t": "0:28",
+    "text": "3. THEN THE FRONT END"
+   },
+   {
+    "t": "0:37",
+    "text": "CLEAR PROMPT = CLEAN RESULT"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Diagnose from evidence, fix the foundation, then use a clear prompt for the visible changes.",
+  "hook": "Stop guessing when something breaks. I use 3 steps with AI.",
+  "hookScore": "80",
+  "length": "~47s",
+  "notes": [
+   "Hook style: the system."
+  ],
+  "order": 49,
+  "pillar": "ai",
+  "script": "Stop guessing when something breaks. I use 3 steps with AI. Step one. Diagnose before you touch anything. I pull the logs and the data and have Claude walk through what actually happened. Most bugs are obvious once you look at the evidence. Step two. Fix the back end first. The data, the connections, the things users never see. If those are wrong, nothing on screen matters. Step three. Then the front end. I write a clear prompt describing exactly what should change on screen, and let AI build it. Clear prompts get clean results. Vague prompts get a mess. That process is how I run software for clients without a team. And it works outside of code too. Understand the problem, fix the foundation, then polish. So stop guessing when something breaks. Use the 3 steps.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop guessing when something breaks. I use 3 steps with AI.",
+  "id": "ai-my-workflow"
+ },
+ {
+  "banner": "AI WRITES THE PROGRAM",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI WRITES THE PROGRAM"
+   },
+   {
+    "t": "0:09",
+    "text": "HOURS → SECONDS"
+   },
+   {
+    "t": "0:19",
+    "text": "COACH STAYS IN CONTROL"
+   },
+   {
+    "t": "0:29",
+    "text": "PLANS · PROPOSALS · QUOTES"
+   },
+   {
+    "t": "0:39",
+    "text": "WHAT DO YOU REPEAT?"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Find work you repeat in the same shape and let AI write first drafts the expert then reviews.",
+  "hook": "Coaches waste hours writing programs. My AI app does it in seconds.",
+  "hookScore": "47",
+  "length": "~49s",
+  "notes": [
+   "Hook style: the build reveal.",
+   "Keep the client anonymous."
+  ],
+  "order": 50,
+  "pillar": "ai",
+  "script": "Coaches waste hours writing programs. My AI app does it in seconds. It was for a coaching client. Coaches spend hours writing programs one client at a time. So we built an app where AI creates the program from each person's details. The coach stays in control, but the first draft is done in seconds. That's the pattern I see everywhere now. Any business where someone writes the same kind of document again and again can use this. Plans. Proposals. Quotes. Programs. AI writes the first draft. The expert checks it and makes it theirs. The client gets something personal, faster, and the expert gets hours back every week. So look at your own work. What do you write over and over that follows the same shape? Coaches waste hours writing programs, and an AI app can do the first draft in seconds.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Coaches waste hours writing programs. My AI app does it in seconds.",
+  "id": "ai-fitness-app"
+ },
+ {
+  "banner": "ORDER → PHONE, INSTANTLY",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "ORDER → PHONE, INSTANTLY"
+   },
+   {
+    "t": "0:08",
+    "text": "STORE → DISCORD"
+   },
+   {
+    "t": "0:16",
+    "text": "NO MORE REFRESHING"
+   },
+   {
+    "t": "0:25",
+    "text": "ORDERS · LEADS · PAYMENTS"
+   },
+   {
+    "t": "0:33",
+    "text": "AUTOMATE THE CHECKING"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Automate notifications for things you check repeatedly, delivered to an app you already use.",
+  "hook": "Stop refreshing your dashboard. Your phone can tell you about every order.",
+  "hookScore": "80",
+  "length": "~42s",
+  "notes": [
+   "Hook style: the demo."
+  ],
+  "order": 51,
+  "pillar": "ai",
+  "script": "Stop refreshing your dashboard. Your phone can tell you about every order. I run an online jersey store. Checking a dashboard all day for new orders is a waste of time. So I connected the store to Discord. Every new order sends a notification instantly, with the details I need. Now I see it, pack it and ship it, without refreshing anything. It sounds small, but small automations add up. Every minute you spend checking something is a minute you're not selling. So pick one thing you check over and over. New orders. New leads. Payments. Reviews. Then ask AI how to send it to you automatically, where you already are. Stop refreshing your dashboard. Your phone can tell you about every order.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop refreshing your dashboard. Your phone can tell you about every order.",
+  "id": "ai-order-alerts"
+ },
+ {
+  "banner": "AI VIDEOS REJECTED",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI VIDEOS REJECTED"
+   },
+   {
+    "t": "0:08",
+    "text": "SAME INPUTS. FAILED."
+   },
+   {
+    "t": "0:16",
+    "text": "HIDDEN METADATA"
+   },
+   {
+    "t": "0:25",
+    "text": "STRIP IT → FIXED"
+   },
+   {
+    "t": "0:33",
+    "text": "CHECK WHAT YOU CAN'T SEE"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "When a tool keeps failing, look for hidden causes like file metadata instead of retrying.",
+  "hook": "My AI videos kept getting rejected. One hidden setting was the problem.",
+  "hookScore": "61",
+  "length": "~42s",
+  "notes": [
+   "Hook style: the mystery.",
+   "Don't present this as a way around a platform's own labelling rules."
+  ],
+  "order": 52,
+  "pillar": "ai",
+  "script": "My AI videos kept getting rejected. One hidden setting was the problem. I use AI video tools to make ad creatives. And for a while, my uploads kept failing. Same images, same prompts, rejected every time. Turns out, image files carry hidden information called metadata. Some of it says where the image came from, and that was causing the rejection. So we stripped the metadata off the images before sending them in. Problem gone. The lesson isn't really about video. When a tool keeps failing for no obvious reason, the problem is often something you can't see. Don't keep retrying the same thing. Check what's hiding in the file. That's how my AI videos kept getting rejected, until one hidden setting was fixed.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "My AI videos kept getting rejected. One hidden setting was the problem.",
+  "id": "ai-video-metadata"
+ },
+ {
+  "banner": "MONEY SITTING IN YOUR CORP",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "MONEY SITTING IN YOUR CORP"
+   },
+   {
+    "t": "0:10",
+    "text": "PROFITS STAY INSIDE"
+   },
+   {
+    "t": "0:21",
+    "text": "RETAINED EARNINGS"
+   },
+   {
+    "t": "0:32",
+    "text": "GIVE IT A JOB"
+   },
+   {
+    "t": "0:43",
+    "text": "ACCOUNTANT + PLANNER"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Check how much is sitting in retained earnings and talk to your accountant and a planner about giving it a job.",
+  "hook": "Is your corporation sitting on cash? You could be losing growth every year.",
+  "hookScore": "59",
+  "length": "~54s",
+  "notes": [
+   "Hook style: the callout.",
+   "Education only. No specific product."
+  ],
+  "order": 53,
+  "pillar": "tax",
+  "script": "Is your corporation sitting on cash? You could be losing growth every year. I see this all the time as a financial planner. The business has a good year. Profits stay inside the corporation. And then that money just sits in a business account, barely earning anything. Year after year, it piles up. It's called retained earnings, and for a lot of owners it's the biggest pile of money they have. But nobody gave it a job. There are ways to put it to work inside the corporation, from investing it to planning strategies that also protect the business. Which one fits depends on your situation, so this is a conversation for your accountant and a planner together. The mistake isn't picking the wrong strategy. It's never asking the question. So look at your last year-end statement, and find that number. 'Cause if your corporation is sitting on cash, you could be losing growth every year.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Is your corporation sitting on cash? You could be losing growth every year.",
+  "id": "money-corp-earnings"
+ },
+ {
+  "banner": "SOME INSURANCE BUILDS CASH",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SOME INSURANCE BUILDS CASH"
+   },
+   {
+    "t": "0:10",
+    "text": "TERM = RENTING"
+   },
+   {
+    "t": "0:20",
+    "text": "PERMANENT = BUILDS VALUE"
+   },
+   {
+    "t": "0:30",
+    "text": "COSTS MORE · NOT FOR EVERYONE"
+   },
+   {
+    "t": "0:40",
+    "text": "ASK YOUR ADVISOR"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Know whether your policy is term or permanent, and ask whether it builds cash value and how much.",
+  "hook": "Does your life insurance have cash in it? Most people never ask.",
+  "hookScore": "61",
+  "length": "~50s",
+  "notes": [
+   "Hook style: the explainer.",
+   "General education; no recommendation."
+  ],
+  "order": 54,
+  "pillar": "tax",
+  "script": "Does your life insurance have cash in it? Most people never ask. When I sit down with clients, a lot of them don't know what cash value is. The simple version. Term insurance is like renting. You pay, you're covered for a set time, and then it ends. Permanent insurance, like whole life, is built differently. Part of what you pay builds up inside the policy over time. That's the cash value. Depending on the policy, you may be able to borrow against it or use it later on. It costs more than term, so it isn't right for everyone. The point is to understand what you're actually buying. So if you already have a policy, ask your advisor one question. Does mine build cash value, and how much is in there? Does your life insurance have cash in it? Now you know to ask.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Does your life insurance have cash in it? Most people never ask.",
+  "id": "money-cash-value"
+ },
+ {
+  "banner": "18 YEARS",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "18 YEARS"
+   },
+   {
+    "t": "0:09",
+    "text": "NOT JUST SCHOOL"
+   },
+   {
+    "t": "0:18",
+    "text": "CAR · HOME · BUSINESS · WEDDING"
+   },
+   {
+    "t": "0:27",
+    "text": "TIME IS THE ADVANTAGE"
+   },
+   {
+    "t": "0:36",
+    "text": "SMALL · EARLY · AUTOMATIC"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "List every milestone beyond school and start a small automatic monthly amount early.",
+  "hook": "You have 18 years with your kid. Most parents only plan for school.",
+  "hookScore": "78",
+  "length": "~46s",
+  "notes": [
+   "Hook style: the reframe.",
+   "Pure value, no product mention."
+  ],
+  "order": 55,
+  "pillar": "kids",
+  "script": "You have 18 years with your kid. Most parents only plan for school. I talk to parents every week, and almost everyone's thinking about one thing. Paying for school. But think about what comes after. Their first car. A down payment on a home. Maybe a business. A wedding. And the biggest advantage you'll ever have for all of it is time. Eighteen years of time. Small amounts, started early, have years to grow. Start late, and you need much bigger amounts to catch up. So write down every milestone you'd love to help with, not just school. Then pick one small amount you can set aside every month, starting now. Make it automatic, so it happens even on busy months. You have 18 years with your kid. Plan for more than school.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "You have 18 years with your kid. Most parents only plan for school.",
+  "id": "kids-18-years"
+ },
+ {
+  "banner": "17 VERSIONS",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "17 VERSIONS"
+   },
+   {
+    "t": "0:09",
+    "text": "TEST · FAIL · REPEAT"
+   },
+   {
+    "t": "0:19",
+    "text": "1-MIN → 5-MIN"
+   },
+   {
+    "t": "0:28",
+    "text": "FILTERS OFF · 1.5R"
+   },
+   {
+    "t": "0:38",
+    "text": "TEST BEFORE YOU TRUST"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Test and iterate before trusting a strategy with real money; the first version is usually wrong.",
+  "hook": "I rebuilt my trading strategy 17 times before a backtest came out positive.",
+  "hookScore": "71",
+  "length": "~48s",
+  "notes": [
+   "Hook style: the journey.",
+   "Say clearly that backtests aren't promises."
+  ],
+  "order": 56,
+  "pillar": "mkt",
+  "script": "I rebuilt my trading strategy 17 times before a backtest came out positive. I code my own strategies, and this one was a break-of-structure scalper. Version after version, it didn't hold up. Different coins, different markets, different settings. Most people would've quit, or worse, traded it anyway. I kept testing, one change at a time. And what finally worked surprised me. Moving from the 1-minute chart to the 5-minute, removing my filters, and aiming for 1.5 times my risk. That was the first version that actually came out positive. The lesson isn't the settings. Those are mine, and a backtest isn't a promise. It's that the first version of anything is usually wrong. Test it before you trust it with real money. That's why I rebuilt my strategy 17 times before a backtest came out positive.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "I rebuilt my trading strategy 17 times before a backtest came out positive.",
+  "id": "trade-17-versions"
+ },
+ {
+  "banner": "4 FILTERS = WORSE",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "4 FILTERS = WORSE"
+   },
+   {
+    "t": "0:09",
+    "text": "VOLUME · ADX · CONVICTION · TREND"
+   },
+   {
+    "t": "0:19",
+    "text": "TESTED ONE AT A TIME"
+   },
+   {
+    "t": "0:28",
+    "text": "FILTERED OUT WINNERS"
+   },
+   {
+    "t": "0:38",
+    "text": "TRY TAKING RULES AWAY"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Test removing conditions, not just adding them; extra filters can cut winners too.",
+  "hook": "I added 4 filters to my strategy. It lost more of my winners.",
+  "hookScore": "75",
+  "length": "~48s",
+  "notes": [
+   "Hook style: the surprise.",
+   "Mention it's your backtest, not advice."
+  ],
+  "order": 57,
+  "pillar": "mkt",
+  "script": "I added 4 filters to my strategy. It lost more of my winners. Volume, trend strength, conviction, trend direction. More filters should mean better trades, right? Only the best setups get through. So I tested it properly, one variable at a time, on Bitcoin, the 1-minute chart. And the filters made it worse. They cut out a lot of the winning trades along with the bad ones. When I removed them on the 5-minute chart, the results finally turned positive. That broke something I believed about trading. More rules don't automatically mean more edge. Sometimes you're just filtering out your own profits. So if your strategy has a long list of conditions, test what happens when you take some away. You might be surprised, just like I was when I added 4 filters and lost my winners.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "I added 4 filters to my strategy. It lost more of my winners.",
+  "id": "trade-filters-worse"
+ },
+ {
+  "banner": "COULD AUTOMATE. DIDN'T.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "COULD AUTOMATE. DIDN'T."
+   },
+   {
+    "t": "0:09",
+    "text": "CODE FINDS · I DECIDE"
+   },
+   {
+    "t": "0:19",
+    "text": "ALERTS, NOT A BOT"
+   },
+   {
+    "t": "0:28",
+    "text": "AUTOMATION MULTIPLIES"
+   },
+   {
+    "t": "0:38",
+    "text": "MASTER IT BY HAND FIRST"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Understand a process well enough to do it manually before automating it.",
+  "hook": "I could automate my trading. I chose not to.",
+  "hookScore": "41",
+  "length": "~48s",
+  "notes": [
+   "Hook style: the contrarian choice.",
+   "Fill in your reason in the bracketed line before recording."
+  ],
+  "order": 58,
+  "pillar": "mkt",
+  "script": "I could automate my trading. I chose not to. I write my own strategies in code. Turning one into a trading bot would be the obvious next step. I've actually looked at building one. And I put it on hold, to keep trading manually. [Your reason, in one or two sentences.] A bot does exactly what you told it, even when the market is doing something you never planned for. I'd rather use my code to find setups and alert me, and make the final call myself. Automation is powerful. But it multiplies whatever you give it, good or bad. So before you automate anything, in trading or in business, make sure you understand it well enough to do it by hand. Then decide if it's worth handing over. That's why I could automate my trading, and chose not to.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "I could automate my trading. I chose not to.",
+  "id": "trade-manual"
+ },
+ {
+  "banner": "ONE CANDLE",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "ONE CANDLE"
+   },
+   {
+    "t": "0:10",
+    "text": "RANGE → BREAK"
+   },
+   {
+    "t": "0:20",
+    "text": "30-MIN · 85–90% BODY"
+   },
+   {
+    "t": "0:30",
+    "text": "5-MIN VOLUME CONFIRMS"
+   },
+   {
+    "t": "0:40",
+    "text": "STOP BEYOND THE PIVOT"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Define a clear entry rule and a clear exit if wrong, instead of trading on feel.",
+  "hook": "You could stop trading on feelings. One candle tells me when to enter.",
+  "hookScore": "75",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the reveal.",
+   "Show a chart example; say it's not advice."
+  ],
+  "order": 59,
+  "pillar": "mkt",
+  "script": "You could stop trading on feelings. One candle tells me when to enter. I trade futures, mostly looking for markets coming out of a range. Price goes sideways, buyers and sellers fight, and eventually one side wins. The question is when. For me, it's a strong-bodied close on the 30-minute chart. Most of that candle is body, around 85 to 90 percent, not long wicks. Then I check the 5-minute for a jump in volume and candle size. That tells me real money is behind it, not just noise. My stop goes beyond the last pivot, so if I'm wrong, I'm out. This is my setup, not a signal to copy. Nothing works every time. But every trader needs a clear rule for when they get in, instead of a feeling. You could stop trading on feelings, 'cause one candle tells me when to enter.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "You could stop trading on feelings. One candle tells me when to enter.",
+  "id": "trade-range-break"
+ },
+ {
+  "banner": "CHANGE 1 THING",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "CHANGE 1 THING"
+   },
+   {
+    "t": "0:08",
+    "text": "TEST · LOG · REPEAT"
+   },
+   {
+    "t": "0:16",
+    "text": "EVERY VERSION IN A SHEET"
+   },
+   {
+    "t": "0:25",
+    "text": "SLOW = PROOF"
+   },
+   {
+    "t": "0:33",
+    "text": "ADS · PRICES · SCRIPTS TOO"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Test one variable at a time and log every result in a spreadsheet.",
+  "hook": "If you change three things at once, you'll never know what worked.",
+  "hookScore": "80",
+  "length": "~42s",
+  "notes": [
+   "Hook style: the principle."
+  ],
+  "order": 60,
+  "pillar": "mkt",
+  "script": "If you change three things at once, you'll never know what worked. When I test a trading strategy, I change one thing at a time. One setting. Run the test. Write down the result. I keep everything in a simple spreadsheet, every version, every result. It's slow, and it's boring. But it's the only way I actually know what helps and what hurts. That's how I found out my filters were making things worse. If I'd changed everything together, I would've thrown away the one change that worked. And it isn't just trading. Ads. Prices. Sales scripts. Change one thing, measure it, then move on. Your spreadsheet becomes your proof. 'Cause if you change three things at once, you'll never know what worked.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "If you change three things at once, you'll never know what worked.",
+  "id": "trade-one-variable"
+ },
+ {
+  "banner": "HIRING MY FIRST APPOINTMENT SETTER TAUGH",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: What did you look for, what went wrong or right, and what would you do differently?",
+  "hook": "Hiring my first appointment setter taught me this.",
+  "hookScore": "45",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 61,
+  "pillar": "biz",
+  "sources": [],
+  "status": "Idea",
+  "title": "Hiring my first appointment setter taught me this.",
+  "id": "exp-first-setter"
+ },
+ {
+  "banner": "THE FIRST 10 SECONDS OF MY SALES CALL DE",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: What's your actual opener on the first call, and why does it work?",
+  "hook": "The first 10 seconds of my sales call decide everything.",
+  "hookScore": "78",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 62,
+  "pillar": "biz",
+  "sources": [],
+  "status": "Idea",
+  "title": "The first 10 seconds of my sales call decide everything.",
+  "id": "exp-call-opener"
+ },
+ {
+  "banner": "AI BUILDS A LOT OF MY BUSINESS. IT STILL",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: Where has AI let you down or needed you to step in?",
+  "hook": "AI builds a lot of my business. It still can't do this.",
+  "hookScore": "45",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 63,
+  "pillar": "ai",
+  "sources": [],
+  "status": "Idea",
+  "title": "AI builds a lot of my business. It still can't do this.",
+  "id": "ai-where-it-fails"
+ },
+ {
+  "banner": "I'M LICENSED IN CANADA AND THE US. SAME ",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: One real difference you see between Canadian and US clients for the same goal.",
+  "hook": "I'm licensed in Canada and the US. Same goal, different playbook.",
+  "hookScore": "45",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 64,
+  "pillar": "tax",
+  "sources": [],
+  "status": "Idea",
+  "title": "I'm licensed in Canada and the US. Same goal, different playbook.",
+  "id": "money-canada-us"
+ },
+ {
+  "banner": "THE MONEY QUESTION CLIENTS ASK ME MOST.",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: The question you hear most from clients and how you answer it.",
+  "hook": "The money question clients ask me most.",
+  "hookScore": "34",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 65,
+  "pillar": "tax",
+  "sources": [],
+  "status": "Idea",
+  "title": "The money question clients ask me most.",
+  "id": "money-top-question"
+ },
+ {
+  "banner": "THE TRADE THAT TAUGHT ME TO RESPECT MY S",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: A real trade where ignoring or moving your stop cost you, and what changed.",
+  "hook": "The trade that taught me to respect my stop.",
+  "hookScore": "41",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 66,
+  "pillar": "mkt",
+  "sources": [],
+  "status": "Idea",
+  "title": "The trade that taught me to respect my stop.",
+  "id": "trade-stop-lesson"
+ },
+ {
+  "banner": "RATES WENT UP. THIS IS WHAT MY CLIENTS A",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: What clients have been asking since rates rose.",
+  "hook": "Rates went up. This is what my clients are asking me now.",
+  "hookScore": "43",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 67,
+  "pillar": "tax",
+  "sources": [],
+  "status": "Idea",
+  "title": "Rates went up. This is what my clients are asking me now.",
+  "id": "lens-rates-clients"
+ },
+ {
+  "banner": "SMALL BUSINESS COSTS ARE RISING. WHAT I ",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: What you actually cut or replaced when costs went up.",
+  "hook": "Small business costs are rising. What I cut first in my own business.",
+  "hookScore": "79",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 68,
+  "pillar": "biz",
+  "sources": [],
+  "status": "Idea",
+  "title": "Small business costs are rising. What I cut first in my own business.",
+  "id": "lens-costs-cut"
+ },
+ {
+  "banner": "MARKETS DROPPED TODAY. WHAT I DID IN MY ",
+  "event": "Your experience: needs your story.",
+  "hack": "Tell me: Record on a real red day: what you did and why.",
+  "hook": "Markets dropped today. What I did in my own account.",
+  "hookScore": "43",
+  "notes": [
+   "Send a voice note with the story and I'll script it."
+  ],
+  "order": 69,
+  "pillar": "mkt",
+  "sources": [],
+  "status": "Idea",
+  "title": "Markets dropped today. What I did in my own account.",
+  "id": "lens-market-drop"
  }
 ]
