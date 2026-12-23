@@ -1489,5 +1489,264 @@
   "status": "Scripted",
   "title": "Nvidia lost 5% on a bill that isn't law. Your stocks could too.",
   "id": "nvidia-headline-drop"
+ },
+ {
+  "banner": "FIX THE SCRIPT FIRST",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "IT'S YOUR SCRIPT"
+   },
+   {
+    "t": "0:04",
+    "text": "[X] MONTHS OF BAD LEADS"
+   },
+   {
+    "t": "0:10",
+    "text": "VIDEO · TARGETING · OFFER ✗"
+   },
+   {
+    "t": "0:15",
+    "text": "TEST THE WORDS"
+   },
+   {
+    "t": "0:25",
+    "text": "WORKS FOR ANYONE = PROVEN"
+   },
+   {
+    "t": "0:40",
+    "text": "WORDS FIRST. THEN SCALE."
+   }
+  ],
+  "event": "Your experience: months of ads with weak leads until one script worked for anyone who read it.",
+  "hack": "Test the words before the creative. A script is proven when different people can read it and still bring in good clients.",
+  "hook": "Your ads aren't losing you leads. Your script is.",
+  "hookScore": "78",
+  "length": "~50s",
+  "notes": [
+   "Hook style: the reframe.",
+   "Your experience series. Fill in [X months] before recording."
+  ],
+  "order": 31,
+  "pillar": "biz",
+  "script": "Your ads aren't losing you leads. Your script is. For [X months] we ran Facebook ads for our insurance business, and the leads were bad. We changed the video. The targeting. The offer. Nothing stuck. The problem was the message. So we stopped tweaking everything else and tested the words, over and over, until one script finally worked. Then something interesting happened. Different people read that same script, and they still brought in good clients. That's the test. If it only works when one person says it, you found a good person. If it works no matter who says it, you found a good script. And a good script is a machine you can run again and again. So before you spend another dollar on ads, find the words that work for anyone. Then scale. 'Cause your ads aren't losing you leads. Your script is.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Your ads aren't losing you leads. Your script is.",
+  "id": "exp-proven-script"
+ },
+ {
+  "banner": "SAME SCRIPT. NEW FACE.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AD FATIGUE KILLED OUR BEST AD"
+   },
+   {
+    "t": "0:06",
+    "text": "AFTER [X] WEEKS: WORSE LEADS"
+   },
+   {
+    "t": "0:13",
+    "text": "SEEN IT TOO MANY TIMES"
+   },
+   {
+    "t": "0:20",
+    "text": "KEEP THE WORDS"
+   },
+   {
+    "t": "0:26",
+    "text": "CHANGE THE FACE"
+   },
+   {
+    "t": "0:38",
+    "text": "SAME SCRIPT. NEW FACE."
+   }
+  ],
+  "event": "Your experience: a winning ad faded from fatigue, and a UGC creator reading the same script brought quality leads back.",
+  "hack": "When a winning ad fades, keep the proven script and change the person and setting.",
+  "hook": "Ad fatigue killed our best ad. Same script, new face, quality leads again.",
+  "hookScore": "75",
+  "length": "~51s",
+  "notes": [
+   "Hook style: the story.",
+   "Fill in [X weeks] and the UGC cost."
+  ],
+  "order": 32,
+  "pillar": "biz",
+  "script": "Ad fatigue killed our best ad. Same script, new face, quality leads again. We had a winner. Proven script, good video, quality leads. Then after about [X weeks], the leads got worse. Same ad. Same targeting. People had just seen it too many times. That's ad fatigue, and every winning ad hits it eventually. Our first instinct was to rewrite everything, but the script was still proven, so we kept the words and changed the face. We paid a UGC creator about [$X] to film the exact same script. And the quality leads came back. The message never stopped working. People just got tired of the same person saying it. So when your winner slips, don't throw out the script. Keep the words, and change who says them and where. 'Cause ad fatigue killed our best ad, and the same script with a new face brought it back.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Ad fatigue killed our best ad. Same script, new face, quality leads again.",
+  "id": "exp-ad-fatigue"
+ },
+ {
+  "banner": "5 ADS A DAY · 30 MIN EACH",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "5 ADS A DAY · 30 MIN EACH"
+   },
+   {
+    "t": "0:08",
+    "text": "WE NEEDED A LOT OF FACES"
+   },
+   {
+    "t": "0:16",
+    "text": "AI CREATORS (HIGGSFIELD)"
+   },
+   {
+    "t": "0:22",
+    "text": "SAME EDITS, APPLIED BY CLAUDE"
+   },
+   {
+    "t": "0:30",
+    "text": "~30 MIN PER AD"
+   },
+   {
+    "t": "0:42",
+    "text": "SCRIPT SELLS. CREATIVE REFRESHES."
+   }
+  ],
+  "event": "Your experience: AI-generated UGC creators in Higgsfield plus Claude-applied edits produce 5 new creatives a day, each in about 30 minutes, still bringing in quality leads.",
+  "hack": "Lock in a proven script, then use AI creators and repeatable edits to make many fresh variations fast.",
+  "hook": "5 ads a day in 30 minutes each. You don't need a film crew.",
+  "hookScore": "82",
+  "length": "~55s",
+  "notes": [
+   "Hook style: the number.",
+   "Great spot for screen recording of the workflow.",
+   "Check that your ads follow Meta's labelling rules for AI-generated people, and that AI creators never pose as real customers."
+  ],
+  "order": 33,
+  "pillar": "ai",
+  "script": "5 ads a day in 30 minutes each. You don't need a film crew. Once we learned a new face could revive a tired ad, we had a new problem. We needed a lot of faces. Hiring a UGC creator for every single version wasn't sustainable. Too slow, too expensive. So we tested AI-generated creators, using a tool called Higgsfield. They look incredibly real. Then we had Claude apply the same edits our best ads already had. Same cuts, same text, same pacing. Now each new ad takes about 30 minutes. That's 5 different creatives in a single day, each a small variation on the proven script. And they're still bringing in quality leads. The script does the selling. The creative just keeps it fresh. So if ad fatigue is killing your results, stop waiting on a film shoot. Lock in the script, then let AI give you the volume. 5 ads a day, 30 minutes each, and no film crew.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "5 ads a day in 30 minutes each. You don't need a film crew.",
+  "id": "exp-ai-ugc"
+ },
+ {
+  "banner": "$6 LEADS · DIAL AM + PM",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "$6 LEAD = $0 IF YOU DON'T CALL"
+   },
+   {
+    "t": "0:12",
+    "text": "MOST CALL ONCE. MAYBE TWICE."
+   },
+   {
+    "t": "0:18",
+    "text": "DIAL AM + PM"
+   },
+   {
+    "t": "0:24",
+    "text": "10 A.M. NO → 6 P.M. YES"
+   },
+   {
+    "t": "0:38",
+    "text": "BLOCK IT LIKE A MEETING"
+   }
+  ],
+  "event": "Your experience: about $6 per lead, made to work by dialing a few hours every morning and evening.",
+  "hack": "Block dialing time every morning and evening; busy leads answer at different times.",
+  "hook": "A $6 lead is worthless if you don't call it back.",
+  "hookScore": "87",
+  "length": "~54s",
+  "notes": [
+   "Hook style: the bold claim.",
+   "Ready to record as written."
+  ],
+  "order": 34,
+  "pillar": "biz",
+  "script": "A $6 lead is worthless if you don't call it back. Our ads bring in leads for about $6 each. That sounds amazing, and it is. But cheap leads also mean a lot of people who filled out a form and then got busy. Most advisors call once, maybe twice, and move on. We don't. We dial for a few hours every morning, and a few hours every evening. 'Cause the person who ignored your call at 10 a.m. might pick up at 6 p.m. after work. They were still interested. They just weren't free. That's where the money is. Low cost per lead only matters if you actually reach the people. So block the time on your calendar, morning and evening, and treat it like a meeting you can't skip. Speed matters, and so does showing up again the next day. 'Cause a $6 lead is worthless if you don't call it back.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "A $6 lead is worthless if you don't call it back.",
+  "id": "exp-six-dollar-lead"
+ },
+ {
+  "banner": "ONE CLIENT = WHOLE MONTH",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "ONE CLIENT = WHOLE MONTH"
+   },
+   {
+    "t": "0:05",
+    "text": "SHOW RATE: [YOUR %]"
+   },
+   {
+    "t": "0:12",
+    "text": "NO OFFICE · NO INVENTORY"
+   },
+   {
+    "t": "0:20",
+    "text": "CLIENT [$X] vs ADS [$X]/MO"
+   },
+   {
+    "t": "0:35",
+    "text": "MARGINS BEFORE ADS"
+   }
+  ],
+  "event": "Your experience: a high-margin online service business where one closed client covers the month's ad spend with profit, despite a modest show rate.",
+  "hack": "Know what one client is worth versus monthly ad spend; high margins let you keep going through low show rates.",
+  "hook": "Losing money on ads? One client pays for our whole month.",
+  "hookScore": "78",
+  "length": "~55s",
+  "notes": [
+   "Hook style: the question.",
+   "Fill in show rate, client value and monthly ad spend, or swap them for ranges you're comfortable sharing."
+  ],
+  "order": 35,
+  "pillar": "biz",
+  "script": "Losing money on ads? One client pays for our whole month. Our show rate is about [your %]. A lot of booked meetings don't show up. And we're still very profitable. Why? Margins. The business is online and service-based. No office, no inventory, no big staff, so almost the only real cost is ads. One client is worth about [$X] to us, and our ad spend runs about [$X] a month. So when we close even one quality client, it covers the entire month, with a lot of profit left over. That changes how you think. You stop panicking over every no-show and focus on volume, and on the few people who show up ready. So if your ads feel expensive, look at your margins before you look at your ads. What's one client actually worth to you? If one sale pays for a month, you can afford to keep going until it comes, 'cause one client pays for the whole month.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Losing money on ads? One client pays for our whole month.",
+  "id": "exp-margins"
+ },
+ {
+  "banner": "KEEP DIALING",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "YOU STOP TOO EARLY"
+   },
+   {
+    "t": "0:06",
+    "text": "[X] HOURS. ZERO MEETINGS."
+   },
+   {
+    "t": "0:14",
+    "text": "WHEN MOST PEOPLE QUIT"
+   },
+   {
+    "t": "0:20",
+    "text": "ONE CLOSE PAYS IT ALL BACK"
+   },
+   {
+    "t": "0:36",
+    "text": "THEY DON'T LOSE. THEY STOP."
+   }
+  ],
+  "event": "Your experience: consistent follow-up through weeks with no results, because one close pays back the month's money and effort.",
+  "hack": "Consistency is the edge: keep following up through quiet weeks because one close pays back the effort.",
+  "hook": "Most people stop calling leads too early. You could lose your best client.",
+  "hookScore": "84",
+  "length": "~48s",
+  "notes": [
+   "Hook style: the warning.",
+   "Fill in the hours from a real quiet week."
+  ],
+  "order": 36,
+  "pillar": "biz",
+  "script": "Most people stop calling leads too early. You could lose your best client. Nobody talks about this part of running ads. Some weeks we dial for about [X] hours, morning and night, and get nothing. No meetings. No sales. Just voicemails. That's exactly when most people quit. We keep going 'cause we know the math: in our business, one closed client pays back every hour and every dollar we put in that month. So the job isn't to win every day. It's to keep showing up until the win comes. Follow up again. Dial again. Stay on every lead, even when nothing's working yet. Most people don't lose 'cause they're bad at sales. They lose 'cause they stop. So keep dialing on the quiet weeks, 'cause most people stop calling leads too early, and they never meet their best client.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Most people stop calling leads too early. You could lose your best client.",
+  "id": "exp-keep-dialing"
  }
 ]
