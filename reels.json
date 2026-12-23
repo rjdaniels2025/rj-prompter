@@ -3319,5 +3319,432 @@
    }
   ],
   "id": "ai-voice-clone-scam"
+ },
+ {
+  "title": "Stop paying AI companies to fix a fire they started. Microsoft's CEO just called it out.",
+  "e": "Entertainment",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 84,
+  "length": "~61s",
+  "banner": "SELLING THE FIRE AND THE EXTINGUISHER",
+  "event": "3 E's: Entertainment.",
+  "hook": "Stop paying AI companies to fix a fire they started. Microsoft's CEO just called it out.",
+  "script": "Stop paying AI companies to fix a fire they started. Microsoft's CEO just called it out. On Sunday, Satya Nadella wrote that frontier AI labs are helping create a cybersecurity crisis, then getting paid to defend against it. He even quoted Jamie Dimon, who compared it to buying a fire extinguisher from the arsonists. Think about that model for a second. Every new AI release makes attackers more capable. Then businesses pay more just to stay as safe as they were yesterday. Now, Microsoft sells AI too. So keep an eye on everybody's motives, including his. But the pattern is real, and it shows up all over business. The company that creates the problem often sells the solution. So before you buy the next shiny security add-on, cover the basics that cost nothing. Two-factor on every account. A password manager. A callback rule for any request involving money. And always ask who profits from the fear you're feeling. So stop paying AI companies to fix a fire they started, at least until the free basics are covered.",
+  "hack": "Cover free security basics first (two-factor, password manager, callback rule) and ask who profits from the fear before buying more.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SELLING THE FIRE AND THE EXTINGUISHER"
+   },
+   {
+    "t": "0:12",
+    "text": "NADELLA vs AI LABS"
+   },
+   {
+    "t": "0:24",
+    "text": "'FIRE EXTINGUISHER FROM THE ARSONISTS'"
+   },
+   {
+    "t": "0:36",
+    "text": "WHO PROFITS FROM THE FEAR?"
+   },
+   {
+    "t": "0:48",
+    "text": "2FA · PASSWORD MANAGER · CALLBACK"
+   }
+  ],
+  "notes": [
+   "3 E's: Entertainment.",
+   "Hook style: the accusation.",
+   "Follow-the-money angle, stated as Nadella's view, with his own conflict noted."
+  ],
+  "sources": [
+   {
+    "label": "The AI Insider, Dec 23: Nadella criticizes AI labs, cites Dimon's arsonist line",
+    "url": "https://theaiinsider.tech/2026/12/23/microsoft-ceo-satya-nadella-urges-ai-labs-to-put-cyber-defense-ahead-of-finding-exploits/"
+   },
+   {
+    "label": "NewsLantern (TechCrunch), Dec 21: Microsoft CEO blasts AI labs",
+    "url": "https://newslantern.com/news/29029/2026-12-21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then"
+   }
+  ],
+  "hookScore": "63",
+  "id": "ent-fire-extinguisher"
+ },
+ {
+  "title": "Your encrypted messages might not be private. A lawsuit says Meta's AI read them.",
+  "e": "Entertainment",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 85,
+  "length": "~56s",
+  "banner": "META'S AI READ HIS MESSAGES?",
+  "event": "3 E's: Entertainment.",
+  "hook": "Your encrypted messages might not be private. A lawsuit says Meta's AI read them.",
+  "script": "Your encrypted messages might not be private. A lawsuit says Meta's AI read them. Last week, a California man filed a class action against Meta. He says its AI assistant, Muse, got into his Signal messages, his health records and his financial accounts without permission. And the wild part? It didn't need to break Signal's encryption. The lawsuit says it read his messages from his phone's notifications. The previews that pop up on your screen. These are still allegations. Nothing has been proven in court, and Meta disputes the framing. But it exposes something most people never think about. Encryption protects your messages on the way. It doesn't protect what your phone shows on the screen. So do two things tonight. Hide message previews in your notification settings. And check which apps have notification access. If you don't know why an app needs it, turn it off. 'Cause if an AI can read your notifications, your encrypted messages might not be private.",
+  "hack": "Hide message previews in notification settings and remove notification access from apps that don't need it.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "META'S AI READ HIS MESSAGES?"
+   },
+   {
+    "t": "0:09",
+    "text": "CLASS ACTION · DEC 18"
+   },
+   {
+    "t": "0:18",
+    "text": "VIA NOTIFICATION PREVIEWS"
+   },
+   {
+    "t": "0:28",
+    "text": "ALLEGATIONS · NOT PROVEN"
+   },
+   {
+    "t": "0:37",
+    "text": "HIDE PREVIEWS"
+   },
+   {
+    "t": "0:46",
+    "text": "CHECK NOTIFICATION ACCESS"
+   }
+  ],
+  "notes": [
+   "3 E's: Entertainment.",
+   "Hook style: the claim.",
+   "Always say 'allegations' and 'lawsuit claims'. Meta disputes it."
+  ],
+  "sources": [
+   {
+    "label": "AI Weekly, Dec 22: Meta sued over Muse AI scanning Signal notifications",
+    "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
+   },
+   {
+    "label": "AI Chat Daily: Meta disputes the framing; encryption not broken",
+    "url": "https://www.aichatdaily.com/ai-security/meta-sued-over-claims-muse-ai-agent-read"
+   }
+  ],
+  "hookScore": "58",
+  "id": "ent-ai-read-messages"
+ },
+ {
+  "title": "$10 billion in Bitcoin bets expire Christmas morning. Some traders say the price is rigged.",
+  "e": "Entertainment",
+  "pillar": "btc",
+  "status": "Scripted",
+  "order": 86,
+  "length": "~56s",
+  "banner": "$10B IN BITCOIN BETS · DEC 25",
+  "event": "3 E's: Entertainment.",
+  "hook": "$10 billion in Bitcoin bets expire Christmas morning. Some traders say the price is rigged.",
+  "script": "$10 billion in Bitcoin bets expire Christmas morning. Some traders say the price is rigged. On Deribit, the biggest crypto options exchange, almost $10 billion in Bitcoin options settle on December 25th. Across the big exchanges, it's about $12 billion. And there's a theory traders love. It's called max pain. It's the price where the most options expire worthless, so the most option buyers lose. The theory says price drifts toward that level before expiry. For Christmas, max pain sits near $64,000, way above where Bitcoin is trading. So is the market rigged to go there? Honestly, the evidence for max pain is weak. It's more of a story traders tell than a law. What is real is this. Holidays mean thin trading, and thin trading means bigger, faster swings. So if you trade this week, size smaller, use limit orders, and don't chase candles. 'Cause $10 billion in Bitcoin bets expire Christmas morning, and the only thing you control is your risk.",
+  "hack": "Holiday markets are thin and volatile: size smaller, use limit orders, and don't chase moves.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "$10B IN BITCOIN BETS · DEC 25"
+   },
+   {
+    "t": "0:09",
+    "text": "~$12B ACROSS EXCHANGES"
+   },
+   {
+    "t": "0:18",
+    "text": "'MAX PAIN' ≈ $64,000"
+   },
+   {
+    "t": "0:28",
+    "text": "RIGGED? EVIDENCE IS WEAK"
+   },
+   {
+    "t": "0:37",
+    "text": "THIN MARKETS = BIG SWINGS"
+   },
+   {
+    "t": "0:46",
+    "text": "SMALLER · LIMIT ORDERS"
+   }
+  ],
+  "notes": [
+   "3 E's: Entertainment.",
+   "Hook style: the theory.",
+   "Post by Dec 24. After Christmas it's stale.",
+   "Debunks the theory honestly while keeping the intrigue."
+  ],
+  "sources": [
+   {
+    "label": "UEEX, Dec: $9.8B Deribit Christmas expiry, max pain near $64,000",
+    "url": "https://blog.ueex.com/bitcoin-options-expiry-christmas-max-pain/"
+   },
+   {
+    "label": "Cointribune: ~$12B across Deribit, Binance and OKX; max pain is no promise",
+    "url": "https://www.cointribune.com/en/bitcoin-braces-for-a-12-billion-christmas-options-expiry/"
+   }
+  ],
+  "hookScore": "57",
+  "id": "ent-btc-max-pain"
+ },
+ {
+  "title": "Stop wasting money on things your customers never notice. Spend like Birkin, save like Zara.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 87,
+  "length": "~49s",
+  "banner": "BIRKIN + ZARA",
+  "event": "3 E's: Education.",
+  "hook": "Stop wasting money on things your customers never notice. Spend like Birkin, save like Zara.",
+  "script": "Stop wasting money on things your customers never notice. Spend like Birkin, save like Zara. The CEO of Antler, a big startup investor, says AI founders mix expensive and cheap AI models like pairing a Birkin bag with Zara and H&M. Premium where it shows. Cheap everywhere else. That's how I think about spending too. We built our own CRM with AI instead of paying for a big platform every month. I built my own teleprompter app instead of paying for one. But we never cheap out on payments, security, or the parts customers actually feel. So go through what you spend every month. For each line, ask one question. Would a customer notice if this got cheaper? If not, downgrade it. If yes, that's your Birkin. Spend there. 'Cause most businesses don't have a money problem. They have a Birkin-everywhere problem.",
+  "hack": "For every expense, ask if a customer would notice it getting cheaper; downgrade if not, invest if yes.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "BIRKIN + ZARA"
+   },
+   {
+    "t": "0:09",
+    "text": "PREMIUM WHERE IT SHOWS"
+   },
+   {
+    "t": "0:19",
+    "text": "BUILT: CRM · TELEPROMPTER"
+   },
+   {
+    "t": "0:29",
+    "text": "NEVER CHEAP: PAYMENTS · SECURITY"
+   },
+   {
+    "t": "0:39",
+    "text": "WOULD A CUSTOMER NOTICE?"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the warning."
+  ],
+  "sources": [
+   {
+    "label": "Fortune, Dec 23: Antler's CEO on mixing costly and cheap AI models",
+    "url": "https://fortune.com/"
+   }
+  ],
+  "hookScore": "77",
+  "id": "edu-birkin-zara"
+ },
+ {
+  "title": "Trading this week? Market orders could cost you money in thin holiday markets.",
+  "e": "Education",
+  "pillar": "mkt",
+  "status": "Scripted",
+  "order": 88,
+  "length": "~50s",
+  "banner": "HOLIDAY WEEK = THIN MARKETS",
+  "event": "3 E's: Education.",
+  "hook": "Trading this week? Market orders could cost you money in thin holiday markets.",
+  "script": "Trading this week? Market orders could cost you money in thin holiday markets. Between Christmas and New Year's, a lot of traders are off. Fewer people buying and selling means less liquidity. And when liquidity is thin, the gap between the buying price and the selling price gets wider. That's where market orders hurt. A market order says, fill me now, at whatever price is available. In a thin market, whatever's available can be a lot worse than the price you saw on screen. So use limit orders. You set the exact price you're willing to pay, and you never get filled worse. Trade smaller too, 'cause moves can be sharper than usual. And crypto never closes, so it often moves the most while everyone's away. I'd rather miss a trade than take a bad fill. So if you're trading this holiday week, skip the market orders.",
+  "hack": "In thin holiday markets, use limit orders instead of market orders and trade smaller.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "HOLIDAY WEEK = THIN MARKETS"
+   },
+   {
+    "t": "0:10",
+    "text": "WIDER SPREADS"
+   },
+   {
+    "t": "0:20",
+    "text": "MARKET ORDER = ANY PRICE"
+   },
+   {
+    "t": "0:30",
+    "text": "LIMIT ORDER = YOUR PRICE"
+   },
+   {
+    "t": "0:40",
+    "text": "TRADE SMALLER"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the warning.",
+   "Education, not advice. Post between Dec 24 and Dec 31."
+  ],
+  "sources": [],
+  "hookScore": "75",
+  "id": "edu-holiday-orders"
+ },
+ {
+  "title": "Before January, pull 3 numbers from your business, or you'll spend next year guessing.",
+  "e": "Education",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 89,
+  "length": "~47s",
+  "banner": "3 NUMBERS BEFORE JANUARY",
+  "event": "3 E's: Education.",
+  "hook": "Before January, pull 3 numbers from your business, or you'll spend next year guessing.",
+  "script": "Before January, pull 3 numbers from your business, or you'll spend next year guessing. Number one. What it costs you to get a lead or a customer. For us, that's our cost per lead from ads. Ours averages around $6. Number two. What one customer is actually worth to you. Not what they pay once. What they're worth over time, after costs. Number three. Your conversion rate. Out of every 100 leads, how many become paying customers? Put those three together, and you know exactly how much you can afford to spend to grow. That's how we know one client can cover a whole month of ads. Without those numbers, every decision is a feeling. With them, it's math. So take one hour before New Year's and find them. 'Cause without these 3 numbers, you're guessing all year.",
+  "hack": "Know cost per lead or customer, value per customer, and conversion rate before planning next year's spend.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "3 NUMBERS BEFORE JANUARY"
+   },
+   {
+    "t": "0:09",
+    "text": "1. COST PER LEAD (~$6)"
+   },
+   {
+    "t": "0:18",
+    "text": "2. VALUE PER CUSTOMER"
+   },
+   {
+    "t": "0:28",
+    "text": "3. CONVERSION RATE"
+   },
+   {
+    "t": "0:37",
+    "text": "FEELINGS → MATH"
+   }
+  ],
+  "notes": [
+   "3 E's: Education.",
+   "Hook style: the deadline.",
+   "Uses your real $6 cost per lead."
+  ],
+  "sources": [],
+  "hookScore": "79",
+  "id": "edu-three-numbers"
+ },
+ {
+  "title": "Stop spending your best months. Joseph saved 20% for 7 years and fed a nation.",
+  "e": "Empowerment",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 90,
+  "length": "~57s",
+  "banner": "FROM PRISON TO EGYPT'S ECONOMY",
+  "event": "3 E's: Empowerment.",
+  "hook": "Stop spending your best months. Joseph saved 20% for 7 years and fed a nation.",
+  "script": "Stop spending your best months. Joseph saved 20% for 7 years and fed a nation. Joseph was sold by his own brothers, falsely accused, and locked up for years. Then Pharaoh had a dream nobody could explain. Seven healthy cows, then seven starving ones. Joseph explained it. Seven years of plenty, then seven years of famine. His plan was simple. Save a fifth of the harvest during the good years. Genesis 41 says, take up the fifth part of the land of Egypt in the seven plenteous years. When the famine hit, Egypt had food, and all countries came to Egypt to buy. The business lesson is simple. Your good months are not the time to spend more. They're the time to store up. Set aside a percentage of every good month, in your business and at home. Seasons change, and the ones who planned during plenty get through the famine. So stop spending your best months. Joseph saved through the plenty, and it fed a nation.",
+  "hack": "Save a fixed share of income during strong months so you can get through slow seasons.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "FROM PRISON TO EGYPT'S ECONOMY"
+   },
+   {
+    "t": "0:11",
+    "text": "7 YEARS PLENTY · 7 YEARS FAMINE"
+   },
+   {
+    "t": "0:22",
+    "text": "SAVE ONE-FIFTH"
+   },
+   {
+    "t": "0:34",
+    "text": "GENESIS 41:34"
+   },
+   {
+    "t": "0:45",
+    "text": "STORE UP IN GOOD MONTHS"
+   }
+  ],
+  "notes": [
+   "3 E's: Empowerment.",
+   "Hook style: the story.",
+   "Quotes are from the King James Version (public domain)."
+  ],
+  "sources": [],
+  "hookScore": "77",
+  "id": "emp-joseph-plenty"
+ },
+ {
+  "title": "Stop copying big companies. David almost faced Goliath in someone else's armor.",
+  "e": "Empowerment",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 91,
+  "length": "~50s",
+  "banner": "STOP COPYING BIG COMPANIES",
+  "event": "3 E's: Empowerment.",
+  "hook": "Stop copying big companies. David almost faced Goliath in someone else's armor.",
+  "script": "Stop copying big companies. David almost faced Goliath in someone else's armor. Before the fight, King Saul gave David his own armor. A helmet, a coat of mail, a sword. The best equipment in the kingdom. David tried it on, and took it off. In 1 Samuel 17 he says, I cannot go with these; for I have not proved them. Then he picked five smooth stones and a sling. The tools he'd actually used. And you know how that ended. A lot of small business owners do the opposite. They copy the big company's software, the big company's ads, the big company's structure. And it's too heavy for them. Your advantage is speed. Being personal. Being able to call every lead yourself. Use the tools you've proven, not the ones that look impressive. 'Cause David didn't beat Goliath in someone else's armor, and you won't either.",
+  "hack": "Use the tools and strengths you've proven instead of copying big-company playbooks.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "STOP COPYING BIG COMPANIES"
+   },
+   {
+    "t": "0:10",
+    "text": "SAUL'S ARMOR"
+   },
+   {
+    "t": "0:20",
+    "text": "'I HAVE NOT PROVED THEM'"
+   },
+   {
+    "t": "0:30",
+    "text": "5 STONES + A SLING"
+   },
+   {
+    "t": "0:40",
+    "text": "USE WHAT YOU'VE PROVEN"
+   }
+  ],
+  "notes": [
+   "3 E's: Empowerment.",
+   "Hook style: the command.",
+   "Quote is from the King James Version, 1 Samuel 17:39."
+  ],
+  "sources": [],
+  "hookScore": "82",
+  "id": "emp-david-armor"
+ },
+ {
+  "title": "Your critics can't stop you. Nehemiah built a wall in 52 days while they mocked him.",
+  "e": "Empowerment",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 92,
+  "length": "~55s",
+  "banner": "52 DAYS",
+  "event": "3 E's: Empowerment.",
+  "hook": "Your critics can't stop you. Nehemiah built a wall in 52 days while they mocked him.",
+  "script": "Your critics can't stop you. Nehemiah built a wall in 52 days while they mocked him. Jerusalem's walls were broken down, and Nehemiah decided to rebuild them. Right away, people laughed. One of them said that if a fox climbed on that wall, it would break it down. Then they tried to distract him. Come meet with us, they said, over and over. His answer is a line worth remembering. Nehemiah 6:3. I am doing a great work, so that I cannot come down. He didn't argue. He didn't stop to prove anything. He kept building. And Nehemiah 6:15 says the wall was finished in fifty and two days. When you start something, people will laugh, doubt you, and try to pull you into conversations that don't matter. You don't owe them a debate. You owe your work your focus. So the next time someone mocks what you're building, remember Nehemiah. 52 days, and the wall was done.",
+  "hack": "Ignore distractions and critics, keep building, and let the finished work answer them.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "52 DAYS"
+   },
+   {
+    "t": "0:11",
+    "text": "MOCKED THE WHOLE TIME"
+   },
+   {
+    "t": "0:22",
+    "text": "'IF A FOX GO UP...'"
+   },
+   {
+    "t": "0:33",
+    "text": "'I AM DOING A GREAT WORK'"
+   },
+   {
+    "t": "0:44",
+    "text": "NO DEBATE. JUST FOCUS."
+   }
+  ],
+  "notes": [
+   "3 E's: Empowerment.",
+   "Hook style: the story.",
+   "Quotes are from the King James Version, Nehemiah 4:3, 6:3 and 6:15."
+  ],
+  "sources": [],
+  "hookScore": "67",
+  "id": "emp-nehemiah-52"
  }
 ]
