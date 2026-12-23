@@ -3256,5 +3256,68 @@
   "status": "Scripted",
   "title": "AI Q&A: How much should I spend on AI for my business?",
   "id": "qa-ai-budget"
+ },
+ {
+  "title": "Scammers only need 3 seconds of your voice to steal from your business.",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 83,
+  "hookScore": "79",
+  "length": "~59s",
+  "banner": "3 SECONDS OF YOUR VOICE",
+  "event": "AI voice-clone scams impersonating business owners are rising. The FBI's latest internet crime report included an AI section for the first time: 22,000+ complaints and $893M in losses for 2025. Agencies are warning of higher scam risk over the holidays.",
+  "hook": "Scammers only need 3 seconds of your voice to steal from your business.",
+  "script": "Scammers only need 3 seconds of your voice to steal from your business. I post my voice online every day, so I take this seriously. Some AI tools can copy a voice from just a few seconds of audio. Picture this. Someone on your team gets a call that sounds exactly like you. It's urgent. Send a payment. Change the bank details. Read me the code that just hit your phone. For the first time, the FBI's crime report had a whole section on AI. Over 22,000 complaints, and $893 million lost in 2025. And it gets worse around the holidays, when everyone's rushed. So set two rules this week. One. Any request for money, bank changes or codes gets verified by hanging up and calling back on a number you already have. Two. Pick a code word with your team and your family. No code word, no action. Real emergencies can wait five minutes. 'Cause scammers only need 3 seconds of your voice, and these two rules make it useless to them.",
+  "hack": "Verify any money, bank-detail or code request by hanging up and calling back on a known number, and set a code word with your team and family.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "3 SECONDS OF YOUR VOICE"
+   },
+   {
+    "t": "0:08",
+    "text": "SOUNDS EXACTLY LIKE YOU"
+   },
+   {
+    "t": "0:16",
+    "text": "PAY · BANK DETAILS · CODES"
+   },
+   {
+    "t": "0:25",
+    "text": "FBI: 22,000+ AI COMPLAINTS · $893M"
+   },
+   {
+    "t": "0:33",
+    "text": "1. HANG UP. CALL BACK."
+   },
+   {
+    "t": "0:42",
+    "text": "2. CODE WORD"
+   },
+   {
+    "t": "0:50",
+    "text": "NO CODE WORD, NO ACTION"
+   }
+  ],
+  "notes": [
+   "Hook style: the threat.",
+   "Ties to you: your voice is public in every reel.",
+   "'A few seconds of audio' is widely reported by security researchers; keep it as 'some AI tools'."
+  ],
+  "sources": [
+   {
+    "label": "TMGR, Dec 2026: FBI report AI section, 22,000+ complaints, $893M lost in 2025",
+    "url": "https://www.tmgr.com/cybersecurity-in-2026/"
+   },
+   {
+    "label": "Investment Executive, Dec 21: AI making phone fraud more convincing",
+    "url": "https://investmentexecutive.com/news/ai-making-phone-fraud-more-convincing"
+   },
+   {
+    "label": "Zella Technologies: how AI voice scams target businesses",
+    "url": "https://www.zellatech.com/2026/12/05/how-to-protect-your-business-from-ai-voice-scams/"
+   }
+  ],
+  "id": "ai-voice-clone-scam"
  }
 ]
