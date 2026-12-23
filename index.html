@@ -105,6 +105,9 @@ dialog textarea{min-height:140px;line-height:1.5;border:1px solid var(--line);pa
 .x{position:absolute;z-index:8;top:calc(env(safe-area-inset-top) + 12px);left:calc(env(safe-area-inset-left) + 12px);min-height:48px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.65);color:#fff;font-weight:700;font-size:15px}
 #rec.top-on .x{top:auto;bottom:calc(env(safe-area-inset-bottom) + 132px)}
 .pr{position:absolute;z-index:3;overflow:hidden;background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.6));-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent)}
+.pr.center{left:50%;transform:translateX(-50%);top:0;width:min(92vw,480px);height:36%;padding:calc(env(safe-area-inset-top) + 8px) 12px 0;text-align:center;border-radius:0 0 22px 22px}
+#tin{display:block}#tin .ln{display:table;margin:0 auto;white-space:nowrap}
+#rec.top-on .x{bottom:calc(var(--rb,120px) + 10px)}
 .pr.top{left:0;right:0;top:0;height:40%;padding:calc(env(safe-area-inset-top) + 8px) 6vw 0}
 .pr.left{top:0;bottom:120px;left:0;width:42%;padding:20px 24px}
 .pr.right{top:0;bottom:120px;right:0;width:42%;padding:20px 24px}
@@ -181,7 +184,7 @@ body.taping{overflow:hidden}
   <div class="cnt" id="cnt"></div>
   <div class="timer" id="timer" hidden>0:00</div>
   <div class="msg" id="msg" hidden><div><b id="msgT">Camera blocked</b><span id="msgB"></span><ol id="msgL"></ol><p class="row" style="justify-content:center"><button class="btn pri" id="retry" type="button">Retry</button><button class="btn" id="msgExit" type="button">Back to script</button></p><code id="msgC"></code></div></div>
-  <div class="rbar">
+  <div class="rbar" id="rb">
     <button class="btn" id="fmt" type="button">9:16</button>
     <button class="btn" id="flipCam" type="button">Rear camera</button>
     <button class="btn" id="pos" type="button">Text: top</button>
@@ -291,31 +294,47 @@ $('f').addEventListener('submit',e=>{
 });
 
 /* ---------- teleprompter + recorder ---------- */
-const st={wpm:175,fs:34,pos:'top',fmt:'v',cam:'user',mir:false,mirV:true};
+const st={wpm:175,fs:34,pos:'center',fmt:'v',cam:'user',mir:false,mirV:true};
 try{Object.assign(st,JSON.parse(localStorage.getItem('rjPrompter')||'{}'))}catch(e){}
+if(!st.v3){st.pos='center';st.v3=1}
 const keep=()=>{try{localStorage.setItem('rjPrompter',JSON.stringify(st))}catch(e){}};
 let script='',words=0,stream=null,rec=null,chunks=[],blob=null,drawId=0,scrollId=0,y=0,last=0,scrolling=false,recording=false,t0=0,tick=0,lock=null,mime='',cd=0,leaving=false,watch=0,pageY=0;
 
 function ui(){
   $('wpm').textContent=st.wpm+' wpm';
-  $('txt').style.setProperty('--fs',st.fs+'px');
+  $('txt').style.setProperty('--fs',(st.pos==='center'&&fitMax?Math.min(st.fs,fitMax):st.fs)+'px');
   $('pr').className='pr '+st.pos;
   $('txt').style.transform=`translateY(${-y}px)`+(st.mir?' scaleX(-1)':'');
-  $('pos').textContent='Text: '+st.pos;
+  $('pos').textContent='Text: '+(st.pos==='center'?'top center':st.pos);
   $('fmt').textContent=st.fmt==='v'?'9:16':'16:9';
   $('flipCam').textContent=st.cam==='user'?'Rear camera':'Front camera';
   $('mir').setAttribute('aria-pressed',st.mir);
   $('mirV').setAttribute('aria-pressed',st.mirV);$('mirV').textContent='Mirror video: '+(st.mirV?'on':'off');
   $('cv').classList.toggle('mir',st.cam==='user'&&!st.mirV);
   $('vid').classList.toggle('mir',st.cam==='user');
-  $('rec').classList.toggle('top-on',st.pos==='top');
+  $('rec').classList.toggle('top-on',st.pos==='top'||st.pos==='center');
   $('go').classList.toggle('on',recording);
   $('go').setAttribute('aria-label',recording?'Stop':'Record');
 }
+let fitMax=0;
+function fit(){
+  fitMax=0;const r=$('rb');if(r)$('rec').style.setProperty('--rb',r.offsetHeight+'px');
+  if(st.pos!=='center')return;
+  const t=$('txt');t.style.setProperty('--fs',st.fs+'px');
+  const ls=[...$('tin').querySelectorAll('.ln')];if(!ls.length)return;
+  const avail=t.clientWidth-8,maxW=Math.max(...ls.map(l=>l.offsetWidth));
+  if(maxW>avail)fitMax=Math.floor(st.fs*avail/maxW);
+}
+function setText(){
+  const t=$('tin'),w=script.split(/\s+/).filter(Boolean);
+  if(st.pos==='center'){const out=[];for(let i=0;i<w.length;i+=3)out.push('<span class="ln">'+esc(w.slice(i,i+3).join(' '))+'</span>');t.innerHTML=out.join('')}
+  else t.textContent=script;
+  tinH=0;fit();
+}
 async function openTp(s){
   script=s;words=s.split(/\s+/).filter(Boolean).length;
-  $('tin').textContent=s;y=0;pageY=scrollY;
-  $('done').hidden=true;$('rec').hidden=false;document.body.classList.add('taping');
+  setText();y=0;pageY=scrollY;
+  $('done').hidden=true;$('rec').hidden=false;requestAnimationFrame(()=>{fit();tinH=0;ui()});document.body.classList.add('taping');
   ui();await startCam();
 }
 function closeTp(){
@@ -439,11 +458,12 @@ $('txt').addEventListener('click',()=>{if(!recording)return;scrolling?stopScroll
 $('re').addEventListener('click',()=>{y=0;ui();if(recording)startScroll()});
 $('slow').addEventListener('click',()=>{st.wpm=Math.max(90,st.wpm-10);keep();ui()});
 $('fast').addEventListener('click',()=>{st.wpm=Math.min(260,st.wpm+10);keep();ui()});
-$('sm').addEventListener('click',()=>{st.fs=Math.max(20,st.fs-3);keep();ui()});
-$('lg').addEventListener('click',()=>{st.fs=Math.min(80,st.fs+3);keep();ui()});
+$('sm').addEventListener('click',()=>{st.fs=Math.max(20,st.fs-3);keep();fit();tinH=0;ui()});
+addEventListener('resize',()=>{if(!$('rec').hidden){fit();tinH=0;ui()}});
+$('lg').addEventListener('click',()=>{st.fs=Math.min(80,st.fs+3);keep();fit();tinH=0;ui()});
 $('mir').addEventListener('click',()=>{st.mir=!st.mir;keep();ui()});
 $('mirV').addEventListener('click',()=>{if(recording)return;st.mirV=!st.mirV;keep();ui()});
-$('pos').addEventListener('click',()=>{st.pos={top:'left',left:'right',right:'top'}[st.pos];keep();ui()});
+$('pos').addEventListener('click',()=>{st.pos={center:'top',top:'left',left:'right',right:'center'}[st.pos]||'center';keep();setText();ui()});
 $('fmt').addEventListener('click',()=>{if(recording)return;st.fmt=st.fmt==='v'?'h':'v';keep();sizeCanvas();ui()});
 $('flipCam').addEventListener('click',()=>{if(recording)return;st.cam=st.cam==='user'?'environment':'user';keep();ui();startCam()});
 $('retry').addEventListener('click',startCam);
