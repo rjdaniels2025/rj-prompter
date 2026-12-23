@@ -2875,5 +2875,127 @@
   "status": "Idea",
   "title": "Markets dropped today. What I did in my own account.",
   "id": "lens-market-drop"
+ },
+ {
+  "banner": "AI DRAFTS FROM THE NUMBERS",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI DRAFTS FROM THE NUMBERS"
+   },
+   {
+    "t": "0:12",
+    "text": "PROTECTION + CASH VALUE"
+   },
+   {
+    "t": "0:24",
+    "text": "FILES + TEMPLATE → DRAFT"
+   },
+   {
+    "t": "0:36",
+    "text": "I CHECK EVERY FIGURE"
+   },
+   {
+    "t": "0:48",
+    "text": "QUOTES · PROPOSALS · RECAPS"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Give AI your template and the client's numbers, then check every figure before sending.",
+  "hook": "Stop writing client follow-ups from scratch. AI drafts mine from the numbers.",
+  "hookScore": "50",
+  "length": "~60s",
+  "notes": [
+   "Hook style: the command.",
+   "Never show a real client's illustration or name on screen."
+  ],
+  "order": 70,
+  "pillar": "ai",
+  "script": "Stop writing client follow-ups from scratch. AI drafts mine from the numbers. After I meet with a client, I send them a summary of their life insurance illustration. How much protection they have. How the cash value grows over time. Every email has the same structure, but different numbers and different goals. That used to be slow, careful work. One wrong number and the whole email is useless. Now I give Claude the illustration files and my standard template. It pulls the right numbers, writes the email around that client's situation, and hands me a draft. I check every figure against the illustration, adjust the tone, and send it. Same quality. A fraction of the time. And this works in almost any business. Quotes. Proposals. Recaps after a call. If you send the same kind of document with different numbers, give AI your template and your data. Then review it like your name is on it, 'cause it is. Stop writing client follow-ups from scratch, and let AI draft from the numbers.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Stop writing client follow-ups from scratch. AI drafts mine from the numbers.",
+  "id": "ai-client-emails"
+ },
+ {
+  "banner": "7 VIDEOS → MY VOICE",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "7 VIDEOS → MY VOICE"
+   },
+   {
+    "t": "0:10",
+    "text": "CORPORATE BLOG ✗"
+   },
+   {
+    "t": "0:20",
+    "text": "PHRASES · RHYTHM · NEVER-SAY"
+   },
+   {
+    "t": "0:31",
+    "text": "SAVED AS A VOICE PROFILE"
+   },
+   {
+    "t": "0:41",
+    "text": "SHOW, DON'T DESCRIBE"
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Show AI real examples of how you talk instead of describing your style.",
+  "hook": "Your AI sounds generic 'cause you never showed it 7 of your videos.",
+  "hookScore": "59",
+  "length": "~52s",
+  "notes": [
+   "Hook style: the diagnosis."
+  ],
+  "order": 71,
+  "pillar": "ai",
+  "script": "Your AI sounds generic 'cause you never showed it 7 of your videos. When I first used AI for scripts, everything came out sounding like a corporate blog. Big words. Perfect sentences. Nothing like how I actually talk. So I gave it 7 of my own reels. It went through what I said and how I said it. My phrases. My rhythm. How short my sentences get. The words I'd never use. Then we saved all of that as a voice profile. Now every script starts out sounding like me, so I can read it on camera without rewriting half of it. Most people tell AI to sound casual or sound professional. That's too vague. Show it real examples of you, and it'll learn the difference. Your old videos, your emails, your texts. That's your voice, already written down. 'Cause your AI sounds generic until you show it 7 of your videos.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Your AI sounds generic 'cause you never showed it 7 of your videos.",
+  "id": "ai-my-voice"
+ },
+ {
+  "banner": "7 VIDEOS · ONE SITTING",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "7 VIDEOS · ONE SITTING"
+   },
+   {
+    "t": "0:11",
+    "text": "SUNDAY: 20-MIN VOICE NOTE"
+   },
+   {
+    "t": "0:22",
+    "text": "AI → SCRIPTS ON MY BOARD"
+   },
+   {
+    "t": "0:33",
+    "text": "MONDAY: RECORD ALL 7"
+   },
+   {
+    "t": "0:44",
+    "text": "MY NUMBERS. NEVER MADE UP."
+   }
+  ],
+  "event": "Your experience.",
+  "hack": "Record one weekly voice note, turn it into scripts with AI, and batch-record them in one sitting.",
+  "hook": "Posting every day costs most people hours. I film 7 videos in one sitting.",
+  "hookScore": "72",
+  "length": "~55s",
+  "notes": [
+   "Hook style: the behind-the-scenes.",
+   "Film part of it in rj-prompter so viewers see the board."
+  ],
+  "order": 72,
+  "pillar": "ai",
+  "script": "Posting every day costs most people hours. I film 7 videos in one sitting. This is my week, start to finish. Sunday, I record a 20-minute voice note about what happened in my business. What worked, what broke, what a client said, what I learned. I send it to Claude. It pulls out the best stories and writes them as scripts in my voice. It checks every hook and every length, and loads them onto my content board. Monday, I open my teleprompter app, read each script, and record all 7 back to back. About 90 minutes, and the week is done. The one thing AI never makes up is my numbers. Those come from me. That's the real unlock. You don't need more ideas. You already lived them. You just need a system that pulls them out of your head every week. Posting every day costs most people hours, and I film 7 videos in one sitting.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "Posting every day costs most people hours. I film 7 videos in one sitting.",
+  "id": "ai-content-system"
  }
 ]
