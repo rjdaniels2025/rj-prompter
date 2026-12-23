@@ -2997,5 +2997,440 @@
   "status": "Scripted",
   "title": "Posting every day costs most people hours. I film 7 videos in one sitting.",
   "id": "ai-content-system"
+ },
+ {
+  "banner": "Q: WHERE DO I START WITH AI?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: WHERE DO I START WITH AI?"
+   },
+   {
+    "t": "0:09",
+    "text": "NOT A TOOL. NOT A COURSE."
+   },
+   {
+    "t": "0:19",
+    "text": "LIST YOUR REPEAT TASKS"
+   },
+   {
+    "t": "0:28",
+    "text": "PICK THE MOST BORING ONE"
+   },
+   {
+    "t": "0:38",
+    "text": "ONE WIN, THEN THE NEXT"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: I run a small business. Where do I even start with AI?",
+  "hack": "List repeated weekly tasks, pick the most time-consuming repetitive one, and make that the first AI project.",
+  "hook": "Run a small business and don't know where to start with AI? Start with your most boring task.",
+  "hookScore": "49",
+  "length": "~48s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 73,
+  "pillar": "ai",
+  "script": "Run a small business and don't know where to start with AI? Start with your most boring task. Not with a tool. Not with a course. Write down every task you repeat each week. Follow-up emails. Quotes. Updating your spreadsheet. Reminding people about appointments. Circle the one that eats the most time and follows the same pattern every time. That's your first AI project. For me, it was lead follow-up and tracking. That turned into our own CRM, and our emails and texts now run on their own. But I didn't start there. I started with one annoying task. Get that one working, see the hours come back, then pick the next. Most people fail with AI 'cause they try to change everything at once. So if you're asking where to start, start with your most boring task.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: I run a small business. Where do I even start with AI?",
+  "id": "qa-where-start"
+ },
+ {
+  "banner": "Q: BUILD MY OWN CRM OR PAY?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: BUILD MY OWN CRM OR PAY?"
+   },
+   {
+    "t": "0:08",
+    "text": "HOW DIFFERENT ARE YOU?"
+   },
+   {
+    "t": "0:16",
+    "text": "STANDARD → PAY"
+   },
+   {
+    "t": "0:25",
+    "text": "FIGHTING IT → BUILD"
+   },
+   {
+    "t": "0:33",
+    "text": "SHEET = DATA · CRM = SCREEN"
+   },
+   {
+    "t": "0:41",
+    "text": "NEVER DIY PAYMENTS"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: Should I build my own CRM with AI or just pay for GoHighLevel?",
+  "hack": "Pay for standard software if your process is standard; build if you keep fighting it, starting with a sheet as the data layer, and keep payments and security on proven tools.",
+  "hook": "Should you build your own CRM with AI, or just pay for one? It depends on one thing.",
+  "hookScore": "43",
+  "length": "~50s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 74,
+  "pillar": "ai",
+  "script": "Should you build your own CRM with AI, or just pay for one? It depends on one thing. How different your business is. If your process is pretty standard and you hate tech, pay for the software. Your time is worth more. But if you keep fighting the software to fit how you actually sell, build. We built ours with Claude 'cause we wanted our own statuses and our own numbers tracked. New lead, follow up, booked, no show, application, settled. Start simple. A Google Sheet holds the data, and the CRM is just a clean screen on top of it. Then add pieces as you need them. Texts. Emails. Reporting. One rule. Don't rebuild payments or security yourself. Use proven tools for anything that handles money or passwords. So should you build your own CRM? Build if you keep fighting the software. Pay if you don't.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: Should I build my own CRM with AI or just pay for GoHighLevel?",
+  "id": "qa-build-or-buy-crm"
+ },
+ {
+  "banner": "Q: HOW DO I STOP SOUNDING LIKE AI?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: HOW DO I STOP SOUNDING LIKE AI?"
+   },
+   {
+    "t": "0:07",
+    "text": "'MAKE IT CASUAL' ✗"
+   },
+   {
+    "t": "0:15",
+    "text": "GIVE IT REAL EXAMPLES"
+   },
+   {
+    "t": "0:22",
+    "text": "TELL IT WHAT TO CUT"
+   },
+   {
+    "t": "0:30",
+    "text": "READ IT OUT LOUD"
+   },
+   {
+    "t": "0:37",
+    "text": "SAVE IT. REUSE IT."
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: How do I get AI to stop sounding like AI?",
+  "hack": "Give AI real samples of your writing, list words and patterns to avoid, read drafts out loud, and save it all as a reusable voice profile.",
+  "hook": "Your AI writing sounds robotic? That's 'cause you're describing your voice instead of showing it.",
+  "hookScore": "41",
+  "length": "~45s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 75,
+  "pillar": "ai",
+  "script": "Your AI writing sounds robotic? That's 'cause you're describing your voice instead of showing it. Most people type 'make it sound casual.' That means nothing to AI. Give it real examples instead. Your best emails. Your texts to clients. Transcripts of your videos. I gave it 7 of my own reels, and it learned my phrases, my rhythm, and the words I'd never say. Then tell it what to cut. Long words. Perfect grammar. Phrases you'd never say out loud. And always read it out loud before you use it. If you trip over a sentence, a real person would too. Rewrite it. Save your examples and rules in one place, so you never start from zero again. So if your AI writing sounds robotic, stop describing your voice. Show it.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: How do I get AI to stop sounding like AI?",
+  "id": "qa-sound-human"
+ },
+ {
+  "banner": "Q: IS CLIENT DATA SAFE IN AI?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: IS CLIENT DATA SAFE IN AI?"
+   },
+   {
+    "t": "0:10",
+    "text": "1. BUSINESS PLAN + SETTINGS"
+   },
+   {
+    "t": "0:20",
+    "text": "2. SHARE THE MINIMUM"
+   },
+   {
+    "t": "0:30",
+    "text": "3. KNOW YOUR INDUSTRY'S RULES"
+   },
+   {
+    "t": "0:40",
+    "text": "4. HUMAN REVIEWS EVERYTHING"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: Is it safe to put my client information into AI?",
+  "hack": "Use a business plan with training turned off, share the minimum data, never paste ID or account numbers, follow industry rules, and review before sending.",
+  "hook": "Should you put client information into AI? Not without a few rules.",
+  "hookScore": "86",
+  "length": "~50s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person.",
+   "Beyond your direct experience but well within what you advise on. Don't name specific plans' policies on camera since those change."
+  ],
+  "order": 76,
+  "pillar": "ai",
+  "script": "Should you put client information into AI? Not without a few rules. I work with financial details every day, so I take this seriously. Rule one. Use a business or team plan, and check the data settings. Know whether your conversations can be used for training, and turn it off if you can. Rule two. Share the minimum. AI doesn't need someone's full name, birthday and account number to write an email. Never paste in things like government ID numbers, bank account numbers or passwords. Rule three. Know your industry's rules. Finance, health and legal all have their own requirements. Rule four. A human reviews anything before it goes to a client. AI can save you hours with client work. Just treat client data like it's still sitting in your filing cabinet. So can you put client information into AI? Yes, but only with rules.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: Is it safe to put my client information into AI?",
+  "id": "qa-client-data"
+ },
+ {
+  "banner": "Q: CAN AI DO MY FOLLOW-UP?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: CAN AI DO MY FOLLOW-UP?"
+   },
+   {
+    "t": "0:08",
+    "text": "1. LEADS IN ONE PLACE"
+   },
+   {
+    "t": "0:16",
+    "text": "2. EMAIL + TEXT CONNECTED"
+   },
+   {
+    "t": "0:24",
+    "text": "CONFIRM · REMIND · REBOOK"
+   },
+   {
+    "t": "0:32",
+    "text": "3. HUMAN ON THE IMPORTANT STUFF"
+   },
+   {
+    "t": "0:40",
+    "text": "OPT-IN ONLY · KEEP DIALING"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: Can AI handle my lead follow-up automatically?",
+  "hack": "Route leads to one list automatically, connect email and text services for confirmations, reminders and rebooking, keep humans on one-off messages and calls, and only text opted-in leads.",
+  "hook": "Can AI handle your lead follow-up automatically? Mostly, yes. This is the setup.",
+  "hookScore": "47",
+  "length": "~49s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 77,
+  "pillar": "ai",
+  "script": "Can AI handle your lead follow-up automatically? Mostly, yes. This is the setup. First, your leads need to land in one place automatically. Ours go from Facebook into a Google Sheet through Make. Second, connect an email service and a text service to that list. We use Resend for email and Twilio for texts. Now every new lead gets an instant confirmation. Every booked meeting gets a reminder. Every no-show gets a rebooking message. Third, keep a human on the important stuff. For one-off messages, I tell Claude what I need, it drafts it, I review it, then it sends. Two rules. Only text people who opted in. And keep calling. Automation backs up your dialing, it doesn't replace it. So can AI handle your lead follow-up automatically? The routine part, yes. The relationship part is still you.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: Can AI handle my lead follow-up automatically?",
+  "id": "qa-auto-followup"
+ },
+ {
+  "banner": "Q: NOT TECHNICAL. CAN I BUILD?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: NOT TECHNICAL. CAN I BUILD?"
+   },
+   {
+    "t": "0:07",
+    "text": "WHOLE APP IN ONE MESSAGE ✗"
+   },
+   {
+    "t": "0:15",
+    "text": "DESCRIBE THE OUTCOME"
+   },
+   {
+    "t": "0:23",
+    "text": "ONE PIECE AT A TIME"
+   },
+   {
+    "t": "0:31",
+    "text": "PASTE THE EXACT ERROR"
+   },
+   {
+    "t": "0:39",
+    "text": "START SMALL"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: I'm not technical. Can I really build software with AI?",
+  "hack": "Describe the outcome clearly, build and test one piece at a time, paste exact errors back to the AI, and start with a small internal tool.",
+  "hook": "Not technical? You can still build software with AI, if you do it in small pieces.",
+  "hookScore": "68",
+  "length": "~47s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 78,
+  "pillar": "ai",
+  "script": "Not technical? You can still build software with AI, if you do it in small pieces. Most people make the same mistake. They ask AI to build their whole app in one message, and they get a mess. Instead, describe the outcome first. Who uses it, what they click, what should happen. Then build one piece at a time, and test each piece before moving on. When something breaks, don't guess. Copy the exact error and give it back to the AI. That's how I work on client software. Find the real problem first, fix what's underneath, then change what people see. Start with something small, like a simple tool for your own business. I built my own teleprompter app that way. So if you're not technical, start small, and build one piece at a time.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: I'm not technical. Can I really build software with AI?",
+  "id": "qa-not-technical"
+ },
+ {
+  "banner": "Q: WILL AI REPLACE MY STAFF?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: WILL AI REPLACE MY STAFF?"
+   },
+   {
+    "t": "0:09",
+    "text": "IT REPLACES TASKS"
+   },
+   {
+    "t": "0:18",
+    "text": "WE STILL DIAL EVERY DAY"
+   },
+   {
+    "t": "0:27",
+    "text": "PEOPLE BUY FROM PEOPLE"
+   },
+   {
+    "t": "0:36",
+    "text": "WHAT WOULD 10 HOURS BUY?"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: Will AI replace my employees?",
+  "hack": "Use AI to remove tasks, then move people to high-value work like calls, replies and client service.",
+  "hook": "Will AI replace your employees? It'll replace tasks. What you do with that time is up to you.",
+  "hookScore": "38",
+  "length": "~45s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 79,
+  "pillar": "ai",
+  "script": "Will AI replace your employees? It'll replace tasks. What you do with that time is up to you. In my business, AI drafts emails and texts, helps build our tools, and applies edits to our ads. But we still pick up the phone and dial leads every morning and every evening. Because people buy from people. So instead of asking who you can cut, ask what your team would do with ten extra hours a week. More calls. Faster replies. Better service for the clients you already have. The businesses that win with AI won't be the ones with the smallest team. They'll be the ones whose team spends its time on the work that actually makes money. So will AI replace your employees? It'll replace their busywork, if you let it.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: Will AI replace my employees?",
+  "id": "qa-replace-staff"
+ },
+ {
+  "banner": "Q: WHICH AI TOOL SHOULD I USE?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: WHICH AI TOOL SHOULD I USE?"
+   },
+   {
+    "t": "0:09",
+    "text": "10 TOOLS, USED TWICE ✗"
+   },
+   {
+    "t": "0:18",
+    "text": "ONE MAIN ASSISTANT"
+   },
+   {
+    "t": "0:27",
+    "text": "CONNECT YOUR TOOLS"
+   },
+   {
+    "t": "0:36",
+    "text": "ADD ONLY WHEN NEEDED"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: There are so many AI tools. Which one should I use?",
+  "hack": "Pick one main AI assistant, learn it deeply, connect it to your existing tools, and add specialized tools only for real needs.",
+  "hook": "So many AI tools out there. Which one should you use? Fewer than you think.",
+  "hookScore": "44",
+  "length": "~46s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 80,
+  "pillar": "ai",
+  "script": "So many AI tools out there. Which one should you use? Fewer than you think. Most people sign up for ten tools, use each one twice, and give up. Pick one main assistant and learn it deeply. For me, that's Claude. Then connect it to the tools you already use. Your email, your spreadsheet, your texts. That's when it gets powerful. It stops being a chat window and starts doing actual work in your business. Add a specialized tool only when you hit a real need. For example, we use Higgsfield for AI video in our ads, 'cause our main assistant doesn't make video. Every tool should earn its place by saving you time or making you money. So which AI tool should you use? One you actually learn, connected to everything else.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: There are so many AI tools. Which one should I use?",
+  "id": "qa-which-tool"
+ },
+ {
+  "banner": "Q: AI ADS WITHOUT WORSE LEADS?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: AI ADS WITHOUT WORSE LEADS?"
+   },
+   {
+    "t": "0:08",
+    "text": "SCRIPT FIRST. AI SECOND."
+   },
+   {
+    "t": "0:16",
+    "text": "AI = VOLUME ENGINE"
+   },
+   {
+    "t": "0:24",
+    "text": "~30 MIN · 5 A DAY"
+   },
+   {
+    "t": "0:32",
+    "text": "SEND CLOSES BACK TO META"
+   },
+   {
+    "t": "0:40",
+    "text": "LABEL AI · NO FAKE REVIEWS"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: Can I use AI to make my ads without hurting lead quality?",
+  "hack": "Prove the script first, use AI for creative variations to beat ad fatigue, feed conversion data back to Meta, and follow AI labelling rules.",
+  "hook": "Can AI make your ads without hurting lead quality? Yes, if you get the order right.",
+  "hookScore": "61",
+  "length": "~49s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 81,
+  "pillar": "ai",
+  "script": "Can AI make your ads without hurting lead quality? Yes, if you get the order right. Script first. AI second. We spent a long time finding a script that works no matter who says it. That's what brings in the quality leads. Once we had that, AI became our volume engine. We make new creatives with AI-generated people using the same proven script, and Claude applies the same edits our best ads use. About 30 minutes each, up to 5 in a day, so we can beat ad fatigue. Then we send booked and closed leads back to Meta, so it keeps finding people like our real clients. And follow the platform's rules for labelling AI content. Never use AI people to fake a customer review. So can AI make your ads? Get the script right first, then let AI make it scale.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: Can I use AI to make my ads without hurting lead quality?",
+  "id": "qa-ai-ads"
+ },
+ {
+  "banner": "Q: HOW MUCH SHOULD I SPEND ON AI?",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "Q: HOW MUCH SHOULD I SPEND ON AI?"
+   },
+   {
+    "t": "0:08",
+    "text": "START: ONE SUBSCRIPTION"
+   },
+   {
+    "t": "0:17",
+    "text": "TRACK HOURS SAVED"
+   },
+   {
+    "t": "0:25",
+    "text": "PAY PER USE > MONTHLY"
+   },
+   {
+    "t": "0:34",
+    "text": "5 HRS × $50 = $250 VALUE"
+   },
+   {
+    "t": "0:42",
+    "text": "NO TIME SAVED? CANCEL"
+   }
+  ],
+  "event": "AI Q&A series. On-screen question: How much should I spend on AI for my business?",
+  "hack": "Start with one subscription, track time saved, prefer pay-per-use tools, and value each tool by hours saved times your hourly worth.",
+  "hook": "How much should you spend on AI for your business? Less than you think, to start.",
+  "hookScore": "64",
+  "length": "~51s",
+  "notes": [
+   "Series: AI Q&A. Put the question on screen as a text card or a comment-reply sticker before you answer.",
+   "Frame it as a common question, not a quote from a specific person."
+  ],
+  "order": 82,
+  "pillar": "ai",
+  "script": "How much should you spend on AI for your business? Less than you think, to start. Start with one paid AI subscription. That's it. Use it every day for a month on real work, and track the hours it saves you. Then add tools that charge per use, not per month. Our emails and texts run on services that cost a small amount per message, instead of another monthly platform. The math that matters is simple. If a tool saves you five hours a month and your time is worth fifty dollars an hour, it's worth up to two hundred fifty a month. If it doesn't save time or make money, cancel it. Some of what we built with AI replaced software we'd otherwise pay for every month. So how much should you spend on AI? Start small, track the hours, and let it earn its way up.",
+  "sources": [],
+  "status": "Scripted",
+  "title": "AI Q&A: How much should I spend on AI for my business?",
+  "id": "qa-ai-budget"
  }
 ]
