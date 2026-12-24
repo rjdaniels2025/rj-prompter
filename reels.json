@@ -187,5 +187,268 @@
   ],
   "hookScore": "57",
   "id": "news-openai-toronto"
+ },
+ {
+  "title": "Ben Affleck sold an AI company for $587 million. He's an actor.",
+  "series": "Who's Getting Rich Off AI",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 7,
+  "length": "~38s",
+  "banner": "AN ACTOR SOLD AN AI CO. FOR $587M",
+  "event": "Series: Who's Getting Rich Off AI.",
+  "hook": "Ben Affleck sold an AI company for $587 million. He's an actor.",
+  "script": "Ben Affleck sold an AI company for $587 million. He's an actor. Netflix paid cash for his startup, InterPositive. And he didn't build a chatbot. He built AI that fixes problems in the industry he already knew. Bad lighting. Missing shots. Fixing footage after filming. That's the pattern I see over and over. The money isn't in knowing AI. It's in knowing a business, and pointing AI at its problems. I did the same thing on a smaller scale. I built my own CRM with AI, 'cause I knew exactly what my sales process needed. So stop asking what AI can do. Ask what's broken in the business you already know.",
+  "hack": "The money is in applying AI to a business you already understand, not in knowing AI itself.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AN ACTOR SOLD AN AI CO. FOR $587M"
+   },
+   {
+    "t": "0:09",
+    "text": "NETFLIX PAID CASH"
+   },
+   {
+    "t": "0:19",
+    "text": "AI FOR HIS OWN INDUSTRY"
+   },
+   {
+    "t": "0:28",
+    "text": "KNOW A BUSINESS. POINT AI AT IT."
+   }
+  ],
+  "notes": [
+   "Series: Who's Getting Rich Off AI.",
+   "The deal closed in March; Netflix disclosed the price in July. Frame it as a story, not breaking news.",
+   "Affleck says the $587M figure isn't all his, since he didn't own the whole company."
+  ],
+  "sources": [
+   {
+    "label": "TheWrap: Netflix paid $587M in cash for InterPositive",
+    "url": "https://thewrap.com/industry-news/business/netflix-ben-affleck-interpositive-purchase-price-587-million/"
+   },
+   {
+    "label": "Variety: what InterPositive's tools do",
+    "url": "https://au.variety.com/?p=38668"
+   }
+  ],
+  "id": "aim-affleck"
+ },
+ {
+  "title": "AI isn't coming for entry-level jobs first. It's coming for managers.",
+  "series": "AI vs Your Job",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 8,
+  "length": "~36s",
+  "banner": "AI IS COMING FOR MANAGERS",
+  "event": "Series: AI vs Your Job.",
+  "hook": "AI isn't coming for entry-level jobs first. It's coming for managers.",
+  "script": "AI isn't coming for entry-level jobs first. It's coming for managers. The New York Times says CEOs are redrawing their org charts right now, and middle managers are the target. Think about what a lot of managers actually do. Track who's doing what. Send reminders. Chase updates. Report numbers up the chain. In my business, AI already does most of that. It tracks every lead, sends the follow-ups, and shows me the numbers. So the safe job isn't the one with a title. It's the one that makes decisions AI can't. Become the person who directs the AI, not the person it replaces.",
+  "hack": "Move from coordinating work to making decisions, and learn to direct AI tools.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI IS COMING FOR MANAGERS"
+   },
+   {
+    "t": "0:09",
+    "text": "CEOs REDRAWING ORG CHARTS"
+   },
+   {
+    "t": "0:18",
+    "text": "TRACK · REMIND · CHASE · REPORT"
+   },
+   {
+    "t": "0:27",
+    "text": "DIRECT THE AI"
+   }
+  ],
+  "notes": [
+   "Series: AI vs Your Job.",
+   "Your seat: AI already does the coordination work in your business."
+  ],
+  "sources": [
+   {
+    "label": "New York Times, Dec 23: AI Is Coming for the Corporate Org Chart, and Middle Managers",
+    "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html"
+   }
+  ],
+  "id": "aim-managers"
+ },
+ {
+  "title": "The guy from The Big Short thinks an AI company could go bankrupt.",
+  "series": "AI Just Did What?",
+  "pillar": "mkt",
+  "status": "Scripted",
+  "order": 9,
+  "length": "~37s",
+  "banner": "THE BIG SHORT GUY vs AN AI CO.",
+  "event": "Series: AI Just Did What?.",
+  "hook": "The guy from The Big Short thinks an AI company could go bankrupt.",
+  "script": "The guy from The Big Short thinks an AI company could go bankrupt. Steve Eisman, the investor who called the 2008 crash, said it on his podcast last week. The company is CoreWeave. It rents out AI computing power. His problem is the debt. Reports put it around $47.5 billion, with about $11 billion due next year. And the wild part? The stock jumped 36% the week before. That's the lesson. A company can be in the hottest industry in the world and still have a balance sheet that breaks it. Hype isn't a business model. Before you buy anything in AI, look at what it owes.",
+  "hack": "Check a company's debt and cash flow, not just its industry hype, before investing.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "THE BIG SHORT GUY vs AN AI CO."
+   },
+   {
+    "t": "0:07",
+    "text": "COREWEAVE: ~$47.5B DEBT"
+   },
+   {
+    "t": "0:14",
+    "text": "~$11B DUE NEXT YEAR"
+   },
+   {
+    "t": "0:22",
+    "text": "STOCK +36% THE WEEK BEFORE"
+   },
+   {
+    "t": "0:29",
+    "text": "LOOK AT WHAT IT OWES"
+   }
+  ],
+  "notes": [
+   "Series: AI Just Did What?",
+   "Eisman's view is an opinion, not a prediction you're endorsing. No buy or sell call."
+  ],
+  "sources": [
+   {
+    "label": "Yahoo Finance, Dec 21: Eisman says CoreWeave could go bankrupt; ~$11B due next year",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-173603362.html"
+   },
+   {
+    "label": "Invezz, Dec 22: $47.5B in debt",
+    "url": "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/"
+   },
+   {
+    "label": "24/7 Wall St, Dec 21: CRWV rose 36% the prior week",
+    "url": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/"
+   }
+  ],
+  "id": "aim-big-short"
+ },
+ {
+  "title": "AI made 5 ads for my business in one day. Watch this.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 10,
+  "length": "~30s",
+  "banner": "5 ADS IN 1 DAY",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "AI made 5 ads for my business in one day. Watch this.",
+  "script": "AI made 5 ads for my business in one day. Watch this. Our ads kept dying from ad fatigue. Same script, same face, people stopped caring. So now I make the face with AI. It's a tool called Higgsfield. Then Claude applies the same edits our best ads use. About 30 minutes per ad. Five new ads in a day. And they still bring in quality leads, 'cause the script didn't change. Only the face did. AI didn't replace the strategy. It just made the volume possible.",
+  "hack": "Keep a proven script and use AI to make fresh creative variations fast.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "5 ADS IN 1 DAY"
+   },
+   {
+    "t": "0:06",
+    "text": "AD FATIGUE KILLED OUR WINNER"
+   },
+   {
+    "t": "0:12",
+    "text": "AI FACE · CLAUDE EDITS"
+   },
+   {
+    "t": "0:18",
+    "text": "~30 MIN PER AD"
+   },
+   {
+    "t": "0:24",
+    "text": "SAME SCRIPT. NEW FACE."
+   }
+  ],
+  "notes": [
+   "Series: New Tool, Real Test.",
+   "Show the screen: the tool, then a finished ad.",
+   "Follow Meta's labelling rules for AI-generated people."
+  ],
+  "sources": [],
+  "id": "aim-five-ads"
+ },
+ {
+  "title": "I stopped paying for a CRM. AI built me one for the cost of a subscription.",
+  "series": "Your Money Result",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 11,
+  "length": "~35s",
+  "banner": "I STOPPED PAYING FOR A CRM",
+  "event": "Series: Your Money Result.",
+  "hook": "I stopped paying for a CRM. AI built me one for the cost of a subscription.",
+  "script": "I stopped paying for a CRM. AI built me one for the cost of a subscription. Most CRM platforms charge every single month, and you still have to bend your business to fit them. I described exactly how I sell to Claude. My stages, my numbers, my follow-ups. It built it. Leads flow in from my ads, texts and emails go out on their own, and I see every number I care about. Honestly, I don't think my business works without it. If you're paying monthly for software that doesn't fit you, you might be able to build one that does.",
+  "hack": "If monthly software doesn't fit your business, describe your process to AI and build your own version.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "I STOPPED PAYING FOR A CRM"
+   },
+   {
+    "t": "0:08",
+    "text": "AI BUILT IT"
+   },
+   {
+    "t": "0:17",
+    "text": "MY STAGES · MY NUMBERS"
+   },
+   {
+    "t": "0:26",
+    "text": "LEADS → TEXTS → EMAILS, AUTOMATIC"
+   }
+  ],
+  "notes": [
+   "Series: Your Money Result.",
+   "Show your CRM on screen with client details blurred."
+  ],
+  "sources": [],
+  "id": "aim-crm-cost"
+ },
+ {
+  "title": "The people who wait on AI are making the same mistake as the man who buried his money.",
+  "series": "Own It",
+  "pillar": "biz",
+  "status": "Scripted",
+  "order": 12,
+  "length": "~38s",
+  "banner": "DON'T BURY YOUR TALENT",
+  "event": "Series: Own It.",
+  "hook": "The people who wait on AI are making the same mistake as the man who buried his money.",
+  "script": "The people who wait on AI are making the same mistake as the man who buried his money. In Matthew 25, a master gives three servants money before he leaves. Two of them put it to work and doubled it. The third was scared. He said, I was afraid, and went and hid thy talent in the earth. He didn't lose it. He just didn't grow it. And that was the problem. That's what waiting on AI looks like. You're not losing anything today. You're just falling behind the people using what they've been given. So don't bury it. Pick one task this week and put AI to work on it.",
+  "hack": "Don't let fear keep tools unused; put AI to work on one task this week.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "DON'T BURY YOUR TALENT"
+   },
+   {
+    "t": "0:07",
+    "text": "MATTHEW 25"
+   },
+   {
+    "t": "0:15",
+    "text": "2 SERVANTS DOUBLED IT"
+   },
+   {
+    "t": "0:22",
+    "text": "'I WAS AFRAID, AND HID THY TALENT'"
+   },
+   {
+    "t": "0:30",
+    "text": "PUT IT TO WORK THIS WEEK"
+   }
+  ],
+  "notes": [
+   "Series: Own It.",
+   "Quote is from the King James Version, Matthew 25:25."
+  ],
+  "sources": [],
+  "id": "aim-buried-talent"
  }
 ]
