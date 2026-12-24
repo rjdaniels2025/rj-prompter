@@ -194,28 +194,28 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 7,
-  "length": "~68s",
+  "length": "~65s",
   "banner": "AN ACTOR SOLD AN AI CO. FOR $587M",
   "event": "Series: Who's Getting Rich Off AI.",
   "hook": "Ben Affleck sold an AI company for $587 million. He's an actor.",
-  "script": "Ben Affleck sold an AI company for $587 million. He's an actor. Netflix paid cash for his startup, InterPositive, and brought the whole team in-house. Now, you'd think a deal that big came from some genius coder in Silicon Valley. It didn't. It came from a guy who knew filmmaking inside and out. He didn't build another chatbot. He built AI that fixes the problems filmmakers deal with every day. Bad lighting. Missing shots. Fixing footage after the cameras stop rolling. And that's the pattern I keep seeing. The money isn't in knowing AI. Everybody has access to the same tools now. The money is in knowing a business really well, and pointing AI at what's broken in it. I did the same thing on a smaller scale. I knew exactly what my sales process needed, so I had AI build me my own CRM. Now it runs my whole pipeline. So if you work in real estate, insurance, fitness, trades, whatever it is, you already have the advantage. Stop asking what AI can do. Ask what's broken in the business you already know. 'Cause that's how an actor sold an AI company for $587 million.",
-  "hack": "The money is in applying AI to a business you already understand, not in knowing AI itself.",
+  "script": "Ben Affleck sold an AI company for $587 million. He's an actor. Netflix paid cash for his startup, InterPositive, and brought the whole team in-house. Now, you'd think a deal that big came from some genius coder in Silicon Valley. It didn't. It came from a guy who knew filmmaking inside and out. He didn't build another chatbot. He built AI that fixes the problems filmmakers deal with every day. Bad lighting. Missing shots. Fixing footage after the cameras stop rolling. Everybody has the same AI tools now. So the tools aren't the advantage anymore. What you know is. The person who knows a business, its customers, its headaches, is now the most valuable person in the room. If you own a business, the question isn't whether to use AI. It's which problem you point it at first. And if you work for someone else, the years you spent learning your industry just got more valuable. Real estate, insurance, fitness, trades, whatever it is. Stop asking what AI can do. Ask what's broken in the world you already know. 'Cause that's how an actor sold an AI company for $587 million.",
+  "hack": "Everyone has the same AI tools now. The advantage is knowing a business well enough to point AI at what's broken in it.",
   "cards": [
    {
     "t": "0:00",
     "text": "AN ACTOR SOLD AN AI CO. FOR $587M"
    },
    {
-    "t": "0:17",
+    "t": "0:16",
     "text": "NETFLIX PAID CASH"
    },
    {
-    "t": "0:34",
-    "text": "AI FOR HIS OWN INDUSTRY"
+    "t": "0:32",
+    "text": "TOOLS ARE CHEAP. KNOWLEDGE ISN'T."
    },
    {
-    "t": "0:51",
-    "text": "KNOW A BUSINESS. POINT AI AT IT."
+    "t": "0:48",
+    "text": "WHAT'S BROKEN IN YOUR WORLD?"
    }
   ],
   "notes": [
