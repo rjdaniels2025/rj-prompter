@@ -165,6 +165,11 @@ dialog label.sl{font-size:15px;color:var(--ink)}
 .sl output{min-width:58px;text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}
 .cn{margin:0;color:var(--soft);font-size:14px}
 .rbar .btn:disabled{opacity:.45}
+.mnow{margin:0 0 6px;font-weight:700}
+.lvl{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:4px 0 12px}
+.lvl i{display:block;height:100%;background:#3fae5b;transform-origin:left;transform:scaleX(0);transition:transform .06s linear}
+.lvl i.hot{background:var(--red,#d33)}
+.mic .tg{margin-top:6px}
 </style>
 </head>
 <body>
@@ -254,6 +259,14 @@ dialog label.sl{font-size:15px;color:var(--ink)}
     <section class="tgs">
       <label class="tg"><input type="checkbox" id="cMirP">Mirror preview (front camera)</label>
       <label class="tg"><input type="checkbox" id="cMirV">Mirror the recording itself (uses Framed mode)</label>
+    </section>
+    <section class="mic">
+      <h3>Microphone</h3>
+      <p class="mnow" id="mNow"></p>
+      <div class="lvl" aria-hidden="true"><i id="mLvl"></i></div>
+      <label>Input<select id="cMic"></select></label>
+      <label class="tg"><input type="checkbox" id="cRaw">Clean audio (no echo cancelling, noise reduction or auto volume)</label>
+      <p class="cn" id="cRawNote"></p>
     </section>
     <section>
       <h3>Exposure, focus and white balance</h3>
@@ -353,7 +366,7 @@ $('f').addEventListener('submit',e=>{
 const RES={'720':[1280,720,'720p HD'],'1080':[1920,1080,'1080p Full HD'],'2160':[3840,2160,'4K Ultra HD']};
 const VBR={8:'Standard · 8 Mbps',16:'High · 16 Mbps',30:'Ultra · 30 Mbps'};
 const ABR={128:'Standard · 128 kbps',192:'High · 192 kbps',256:'Ultra · 256 kbps'};
-const st={wpm:175,fs:34,pos:'center',fmt:'v',cam:'user',mir:false,mirV:false,res:'2160',fps:30,vbr:30,abr:192,mode:'native',mirP:true,vbrCap:0};
+const st={wpm:175,fs:34,pos:'center',fmt:'v',cam:'user',mir:false,mirV:false,res:'2160',fps:30,vbr:30,abr:192,mode:'native',mirP:true,vbrCap:0,mic:'',raw:null};
 try{Object.assign(st,JSON.parse(localStorage.getItem('rjPrompter')||'{}'))}catch(e){}
 if(!st.v3){st.pos='center';st.v3=1}
 // v4: high-quality defaults. Native recording, mirrored preview only, mirrored recording off.
@@ -415,7 +428,7 @@ function showMsg(t,b,steps,code){$('msgT').textContent=t;$('msgB').textContent=b
 /* camera: ask for the chosen quality first, then step down. "ideal" never fails on its own,
    so the ladder only matters when a browser rejects a request outright. */
 async function getCam(){
-  const aud={echoCancellation:true,noiseSuppression:true,sampleRate:{ideal:48000}};
+  const aud=await audCons();
   const order=['2160','1080','720'];
   const ladder=order.slice(order.indexOf(st.res));
   const tries=ladder.map(r=>({video:{facingMode:st.cam,width:{ideal:RES[r][0]},height:{ideal:RES[r][1]},frameRate:{ideal:st.fps}},audio:aud}));
@@ -440,9 +453,74 @@ async function startCam(){
   if(vt){vt.onended=()=>{if(recording){stopRec();toast('The camera was interrupted, so the recording was saved up to that point')}};vt.onunmute=()=>{v.play().catch(()=>{})}}
   v.onpause=()=>{if(stream)v.play().catch(()=>{})};
   v.onresize=()=>{readCam();if(!native())sizeCanvas()};
-  readCam();sizeCanvas();draw();ui();
+  readCam();sizeCanvas();draw();ui();autoClean().then(()=>{if($('camDlg').open){fillMics();fillReadout()}});
   clearTimeout(watch);watch=setTimeout(()=>{if(stream&&!v.videoWidth)showMsg('Camera started but no picture','The camera opened but is not sending video.',['Tap Retry.','Close other apps using the camera, then retry.'],'videoWidth 0')},3500);
 }
+/* ---------- microphone ---------- */
+const BUILTIN=/ipad|iphone|built-?in|internal|macbook|imac/i;
+const isExternal=l=>!!l&&!BUILTIN.test(l)&&!/^default$/i.test(l.trim());
+let mics=[],meter=null;
+async function listMics(){try{mics=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput'&&d.deviceId!=='communications')}catch(e){mics=[]}return mics}
+// raw:null = automatic: clean audio (no echo cancel / noise suppression / auto gain) for external mics, processing for the built-in one
+const rawOn=label=>st.raw===null?isExternal(label):!!st.raw;
+async function audCons(label){
+  if(st.mic){await listMics();if(mics.length&&!mics.some(m=>m.deviceId===st.mic)){st.mic='';keep();toast('Your chosen microphone is not connected, so the default one is being used')}}
+  // name of the mic that will be used: the chosen one, else the system default, else whatever is live now
+  const name=label??(st.mic?mics.find(m=>m.deviceId===st.mic)?.label:(mics.find(m=>m.deviceId==='default')?.label||micLabel()))??'';
+  const raw=rawOn(name);
+  return {...(st.mic?{deviceId:{exact:st.mic}}:{}),echoCancellation:!raw,noiseSuppression:!raw,autoGainControl:!raw,sampleRate:{ideal:48000}};
+}
+const micTrack=()=>stream?.getAudioTracks()[0];
+const micLabel=()=>micTrack()?.label||'';
+// swap only the audio track: no camera restart, used for mic changes and the clean-audio switch
+async function setAudio(){
+  if(!stream||recording)return;
+  try{
+    const a=await navigator.mediaDevices.getUserMedia({audio:await audCons()});
+    const t=a.getAudioTracks()[0];
+    stream.getAudioTracks().forEach(o=>{stream.removeTrack(o);o.stop()});
+    stream.addTrack(t);
+  }catch(e){toast('That microphone could not be opened');st.mic='';keep()}
+  startMeter();
+}
+// after the camera starts in automatic mode, the mic's name is known: switch to clean audio if it's external
+async function autoClean(){
+  const t=micTrack();if(!t||st.raw!==null)return;
+  const s=t.getSettings?.()||{};
+  if(isExternal(t.label)&&s.echoCancellation!==false){
+    try{await t.applyConstraints({echoCancellation:false,noiseSuppression:false,autoGainControl:false})}catch(e){}
+    if((t.getSettings?.()||{}).echoCancellation!==false)await setAudio();
+  }
+}
+function startMeter(){
+  stopMeter();const t=micTrack();if(!t||!$('camDlg').open)return;
+  try{
+    const C=window.AudioContext||window.webkitAudioContext,ac=new C(),src=ac.createMediaStreamSource(new MediaStream([t])),an=ac.createAnalyser();
+    an.fftSize=512;src.connect(an);const buf=new Uint8Array(an.fftSize);
+    const loop=()=>{an.getByteTimeDomainData(buf);let pk=0;for(const v of buf)pk=Math.max(pk,Math.abs(v-128));
+      const lv=Math.min(1,pk/100);$('mLvl').style.transform=`scaleX(${lv})`;$('mLvl').classList.toggle('hot',lv>.95);meter.raf=requestAnimationFrame(loop)};
+    meter={ac,raf:requestAnimationFrame(loop)};ac.resume?.();
+  }catch(e){}
+}
+function stopMeter(){if(!meter)return;cancelAnimationFrame(meter.raf);try{meter.ac.close()}catch(e){}meter=null;const l=$('mLvl');if(l)l.style.transform='scaleX(0)'}
+async function fillMics(){
+  await listMics();
+  const cur=micTrack()?.getSettings?.().deviceId||st.mic;
+  $('cMic').innerHTML='<option value="">System default</option>'+mics.map((m,i)=>`<option value="${esc(m.deviceId)}">${esc(m.label||'Microphone '+(i+1))}${isExternal(m.label)?' (external)':''}</option>`).join('');
+  $('cMic').value=st.mic&&mics.some(m=>m.deviceId===st.mic)?st.mic:'';
+  const lab=micLabel();
+  $('mNow').textContent=lab?`Recording from: ${lab}${isExternal(lab)?' (external mic)':' (built-in mic)'}`:'Start the camera to see which mic is in use.';
+  $('cRaw').checked=rawOn(lab);
+  $('cRawNote').textContent=st.raw===null?'Automatic: on for external mics, off for the built-in mic.':'Set by you.';
+  $('cMic').disabled=$('cRaw').disabled=recording;
+}
+navigator.mediaDevices?.addEventListener?.('devicechange',async()=>{
+  if(!stream)return;
+  await listMics();
+  if(st.mic&&!mics.some(m=>m.deviceId===st.mic)){st.mic='';keep();toast('The microphone was unplugged. Using the default one.');if(!recording)await setAudio()}
+  else if(!st.mic&&!recording){toast('Microphones changed. Using the new default.');await setAudio()}
+  if($('camDlg').open){fillMics();fillReadout()}
+});
 function readCam(){
   const vt=stream?.getVideoTracks()[0];if(!vt)return;
   camSet=vt.getSettings?vt.getSettings():{};
@@ -591,6 +669,8 @@ function fillReadout(){
     ['Audio bitrate',st.abr+' kbps'],
     ['Format',fmtName(pickMime())],
     ['Camera',(s.facingMode||st.cam)==='environment'?'Rear':'Front'],
+    ['Microphone',micLabel()||'–'],
+    ['Audio processing',micTrack()?((micTrack().getSettings?.()||{}).echoCancellation===false?'Off (clean audio)':'On'):'–'],
     ['Mode',n?'Native: camera frames recorded directly':`Framed: cropped to ${st.fmt==='v'?'9:16':'16:9'}${st.mirV?', mirrored':''}`]
   ];
   if(!n&&s.width)rows.push(['Camera source',`${s.width} × ${s.height}`]);
@@ -662,10 +742,13 @@ $('camDlg').addEventListener('change',async e=>{
   else{if(st.mode!==old.mode||st.mirV!==old.mirV){sizeCanvas();paint()}ui();setOpts()}
   fillReadout();updQ();
 });
-function openCam(){setOpts();fillReadout();$('camDlg').showModal()}
+function openCam(){setOpts();fillReadout();$('camDlg').showModal();fillMics().then(fillReadout);startMeter()}
 $('camBtn').addEventListener('click',openCam);
 $('qchip').addEventListener('click',openCam);
 $('camClose').addEventListener('click',()=>$('camDlg').close());
+$('camDlg').addEventListener('close',stopMeter);
+$('cMic').addEventListener('change',async()=>{if(recording)return;st.mic=$('cMic').value;keep();await setAudio();await fillMics();fillReadout()});
+$('cRaw').addEventListener('change',async()=>{if(recording)return;st.raw=$('cRaw').checked;keep();await setAudio();await fillMics();fillReadout()});
 
 $('go').addEventListener('click',toggleRec);
 $('txt').addEventListener('click',()=>{if(!recording)return;scrolling?stopScroll():startScroll()});
