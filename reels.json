@@ -4,11 +4,11 @@
   "pillar": "btc",
   "status": "Scripted",
   "order": 2,
-  "length": "~31s",
+  "length": "~58s",
   "banner": "EVERYONE'S TERRIFIED",
   "event": "News from Dec 22–23, 2026.",
   "hook": "Everyone's terrified of Bitcoin right now. I'm watching two things instead.",
-  "script": "Everyone's terrified of Bitcoin right now. I'm watching two things instead. Bitcoin jumped 5% today, and the fear index sat at 10 out of 100. Extreme fear, on a green day. Funds even sold into the rally. I trade crypto, and I don't trade feelings. Fear tells you how people feel. It doesn't tell you where price goes. So I watch two things. Is the candle closing strong? Is volume backing it? That's it. So when everyone's terrified, stop asking how they feel. Watch what price is actually doing.",
+  "script": "Everyone's terrified of Bitcoin right now. I'm watching two things instead. Bitcoin jumped 5% today, and the fear index sat at 10 out of 100. That's extreme fear, on a green day. Bitcoin funds even saw money flowing out, right into the rally. So what's going on? After a brutal few months, people don't trust green candles anymore. Every bounce feels like a trap, so they sell into it. I trade crypto, and I learned a long time ago not to trade feelings. Mine or anyone else's. The fear index tells you how people feel. It doesn't tell you where price goes next. So I watch two things. One. Is the candle closing strong, or is it all wick? Two. Is volume actually backing the move? If those line up, I pay attention. If they don't, I don't care how scared or excited the crowd is. So the next time you see extreme fear or extreme greed, stop asking how people feel. Watch what price is actually doing.",
   "hack": "Treat sentiment indexes as context, not signals, and trade on price behaviour like candle strength and volume.",
   "cards": [
    {
@@ -16,15 +16,15 @@
     "text": "EVERYONE'S TERRIFIED"
    },
    {
-    "t": "0:07",
+    "t": "0:14",
     "text": "BTC +5% · FEAR: 10/100"
    },
    {
-    "t": "0:15",
+    "t": "0:29",
     "text": "I DON'T TRADE FEELINGS"
    },
    {
-    "t": "0:23",
+    "t": "0:43",
     "text": "1. STRONG CLOSE · 2. VOLUME"
    }
   ],
@@ -52,11 +52,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 4,
-  "length": "~24s",
+  "length": "~56s",
   "banner": "META'S AI READ HIS LOCK SCREEN?",
   "event": "News from Dec 22–23, 2026.",
   "hook": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen.",
-  "script": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen. It didn't break any encryption. It just read his notifications. Those little previews. Meta disputes it, and nothing's proven yet. But I'm turning this off right now. Watch. Settings. Notifications. Show previews. Never. Then check which apps can read your notifications. Don't know why one needs it? Off. Encryption protects your messages. Your lock screen doesn't.",
+  "script": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen. Last week, a California man filed a class action against Meta. He claims its AI assistant, Muse, got into his Signal messages, his health records and his financial accounts without his permission. And it didn't break any encryption. The lawsuit says it just read his notifications. Those little message previews that pop up on your screen. Meta disputes it, and nothing's been proven in court yet. But it shows something most people never think about. I connect AI to my own email, texts and CRM, so I know how much access these tools ask for. And most people tap allow without reading a thing. So I'm turning this off right now. Watch. Settings. Notifications. Show previews. Never. Then check which apps can read your notifications. If you don't know why an app needs that, turn it off. Encryption protects your messages on the way. Your lock screen doesn't.",
   "hack": "Hide message previews on the lock screen and remove notification access from apps that don't need it.",
   "cards": [
    {
@@ -64,15 +64,15 @@
     "text": "META'S AI READ HIS LOCK SCREEN?"
    },
    {
-    "t": "0:06",
+    "t": "0:14",
     "text": "NOT HACKED. JUST PREVIEWS."
    },
    {
-    "t": "0:12",
+    "t": "0:28",
     "text": "ALLEGED · META DISPUTES"
    },
    {
-    "t": "0:18",
+    "t": "0:42",
     "text": "SHOW PREVIEWS → NEVER"
    }
   ],
@@ -99,11 +99,11 @@
   "pillar": "biz",
   "status": "Scripted",
   "order": 5,
-  "length": "~33s",
+  "length": "~65s",
   "banner": "$200K+ ELECTRICIANS",
   "event": "News from Dec 22–23, 2026.",
   "hook": "Electricians are making over $200,000 off the AI boom, and AI can't replace them.",
-  "script": "Electricians are making over $200,000 off the AI boom, and AI can't replace them. Every AI company needs data centers. Every data center needs electricians. About 1.7 million trade jobs open up every year in the U.S. But the people who'll really win won't just do the work. They'll own the business. I get leads for my business for about $6 each. That same playbook works for a plumber or an electrician. AI can write code. It can't wire a building. And the people who can are about to get very busy.",
+  "script": "Electricians are making over $200,000 off the AI boom, and AI can't replace them. Every AI company needs data centers. And every data center needs electricians, plumbers and HVAC techs to build it and keep it running. In the U.S., about 1.7 million skilled-trade jobs are expected to open up every year through 2035. Some electricians on those data center sites are already making over $200,000 a year. But the people who'll really win won't just do the work. They'll own the business. A great plumber with no marketing stays busy. A great plumber with a lead system builds a company. I run Facebook ads in my own business that bring in leads for about $6 each. That exact playbook works for an electrician, a roofer or an HVAC company. A proven script. A simple ad. And calling every lead back fast. So if you're in the trades, you have one of the most AI-proof skills there is. Add marketing, and you have a business. AI can write code. It can't wire a building. And the people who can are about to get very busy.",
   "hack": "Tradespeople can turn an AI-proof skill into a growing business by adding a simple lead system: proven script, simple ads, fast callbacks.",
   "cards": [
    {
@@ -111,19 +111,19 @@
     "text": "$200K+ ELECTRICIANS"
    },
    {
-    "t": "0:06",
+    "t": "0:13",
     "text": "AI NEEDS DATA CENTERS"
    },
    {
-    "t": "0:13",
+    "t": "0:26",
     "text": "1.7M TRADE JOBS A YEAR (US)"
    },
    {
-    "t": "0:19",
+    "t": "0:39",
     "text": "OWN THE BUSINESS"
    },
    {
-    "t": "0:26",
+    "t": "0:52",
     "text": "$6 LEADS WORK HERE TOO"
    }
   ],
@@ -146,11 +146,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 6,
-  "length": "~26s",
+  "length": "~62s",
   "banner": "OPENAI → TORONTO",
   "event": "News from Dec 22–23, 2026.",
   "hook": "OpenAI just moved into my city, with jobs paying up to $330,000.",
-  "script": "OpenAI just moved into my city, with jobs paying up to $330,000. For Canadian tech talent, that's huge. You don't have to move to San Francisco anymore. But there's a catch people are fighting about. Who controls the AI that Canadian businesses run on? My take? Whoever controls it, the businesses that learn it first win. AI isn't coming. It just moved in down the street. So start using it this month, before your competitor does.",
+  "script": "OpenAI just moved into my city, with jobs paying up to $330,000. The company behind ChatGPT is opening an office right here in Toronto. And some of the roles they've posted pay between two hundred and three hundred thirty thousand a year. For Canadian tech talent, that's huge. You don't have to move to San Francisco to get paid like that anymore. But there's a catch people are fighting about. It's called digital sovereignty. Basically, who controls the AI, and the data, that Canadians and Canadian businesses run on? Some experts think having the biggest American AI company here is great for jobs. Others worry Canada is handing over control. My take? Whoever ends up controlling it, the businesses that learn it first are the ones that win. AI isn't some Silicon Valley thing anymore. It just moved in down the street. So whether you love OpenAI or not, start using AI in your business this month. Learn it now, or end up competing against someone who did. 'Cause OpenAI just moved into Toronto, and the future came with it.",
   "hack": "AI is arriving locally; Canadian business owners should start using AI in their operations now.",
   "cards": [
    {
@@ -158,15 +158,15 @@
     "text": "OPENAI → TORONTO"
    },
    {
-    "t": "0:06",
+    "t": "0:15",
     "text": "JOBS UP TO $330K"
    },
    {
-    "t": "0:13",
+    "t": "0:31",
     "text": "WHO CONTROLS IT?"
    },
    {
-    "t": "0:19",
+    "t": "0:46",
     "text": "LEARN IT FIRST, WIN"
    }
   ],
@@ -194,11 +194,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 7,
-  "length": "~38s",
+  "length": "~68s",
   "banner": "AN ACTOR SOLD AN AI CO. FOR $587M",
   "event": "Series: Who's Getting Rich Off AI.",
   "hook": "Ben Affleck sold an AI company for $587 million. He's an actor.",
-  "script": "Ben Affleck sold an AI company for $587 million. He's an actor. Netflix paid cash for his startup, InterPositive. And he didn't build a chatbot. He built AI that fixes problems in the industry he already knew. Bad lighting. Missing shots. Fixing footage after filming. That's the pattern I see over and over. The money isn't in knowing AI. It's in knowing a business, and pointing AI at its problems. I did the same thing on a smaller scale. I built my own CRM with AI, 'cause I knew exactly what my sales process needed. So stop asking what AI can do. Ask what's broken in the business you already know.",
+  "script": "Ben Affleck sold an AI company for $587 million. He's an actor. Netflix paid cash for his startup, InterPositive, and brought the whole team in-house. Now, you'd think a deal that big came from some genius coder in Silicon Valley. It didn't. It came from a guy who knew filmmaking inside and out. He didn't build another chatbot. He built AI that fixes the problems filmmakers deal with every day. Bad lighting. Missing shots. Fixing footage after the cameras stop rolling. And that's the pattern I keep seeing. The money isn't in knowing AI. Everybody has access to the same tools now. The money is in knowing a business really well, and pointing AI at what's broken in it. I did the same thing on a smaller scale. I knew exactly what my sales process needed, so I had AI build me my own CRM. Now it runs my whole pipeline. So if you work in real estate, insurance, fitness, trades, whatever it is, you already have the advantage. Stop asking what AI can do. Ask what's broken in the business you already know. 'Cause that's how an actor sold an AI company for $587 million.",
   "hack": "The money is in applying AI to a business you already understand, not in knowing AI itself.",
   "cards": [
    {
@@ -206,15 +206,15 @@
     "text": "AN ACTOR SOLD AN AI CO. FOR $587M"
    },
    {
-    "t": "0:09",
+    "t": "0:17",
     "text": "NETFLIX PAID CASH"
    },
    {
-    "t": "0:19",
+    "t": "0:34",
     "text": "AI FOR HIS OWN INDUSTRY"
    },
    {
-    "t": "0:28",
+    "t": "0:51",
     "text": "KNOW A BUSINESS. POINT AI AT IT."
    }
   ],
@@ -241,11 +241,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 8,
-  "length": "~36s",
+  "length": "~68s",
   "banner": "AI IS COMING FOR MANAGERS",
   "event": "Series: AI vs Your Job.",
   "hook": "AI isn't coming for entry-level jobs first. It's coming for managers.",
-  "script": "AI isn't coming for entry-level jobs first. It's coming for managers. The New York Times says CEOs are redrawing their org charts right now, and middle managers are the target. Think about what a lot of managers actually do. Track who's doing what. Send reminders. Chase updates. Report numbers up the chain. In my business, AI already does most of that. It tracks every lead, sends the follow-ups, and shows me the numbers. So the safe job isn't the one with a title. It's the one that makes decisions AI can't. Become the person who directs the AI, not the person it replaces.",
+  "script": "AI isn't coming for entry-level jobs first. It's coming for managers. The New York Times just reported that CEOs are redrawing their org charts, and middle managers are the target. And when you think about it, it makes sense. A lot of management is coordination. Tracking who's doing what. Sending reminders. Chasing updates. Putting numbers in a report for the boss. That's exactly what AI is good at. In my business, AI already does most of it. It tracks every single lead, sends the follow-up texts and emails, and shows me the numbers that matter, without anyone chasing anything. So the people at risk aren't just the ones at the bottom. They're anyone whose job is mostly passing information along. The safe job isn't the one with a title. It's the one that makes decisions AI can't. Talking to clients. Making judgment calls. Taking responsibility when something goes wrong. So if you're a manager, or you want to be one, learn to run the AI instead of competing with it. Become the person who directs the AI, not the person it replaces. 'Cause AI isn't coming for entry-level jobs first. It's coming for managers.",
   "hack": "Move from coordinating work to making decisions, and learn to direct AI tools.",
   "cards": [
    {
@@ -253,15 +253,15 @@
     "text": "AI IS COMING FOR MANAGERS"
    },
    {
-    "t": "0:09",
+    "t": "0:17",
     "text": "CEOs REDRAWING ORG CHARTS"
    },
    {
-    "t": "0:18",
+    "t": "0:34",
     "text": "TRACK · REMIND · CHASE · REPORT"
    },
    {
-    "t": "0:27",
+    "t": "0:51",
     "text": "DIRECT THE AI"
    }
   ],
@@ -283,11 +283,11 @@
   "pillar": "mkt",
   "status": "Scripted",
   "order": 9,
-  "length": "~37s",
+  "length": "~62s",
   "banner": "THE BIG SHORT GUY vs AN AI CO.",
   "event": "Series: AI Just Did What?.",
   "hook": "The guy from The Big Short thinks an AI company could go bankrupt.",
-  "script": "The guy from The Big Short thinks an AI company could go bankrupt. Steve Eisman, the investor who called the 2008 crash, said it on his podcast last week. The company is CoreWeave. It rents out AI computing power. His problem is the debt. Reports put it around $47.5 billion, with about $11 billion due next year. And the wild part? The stock jumped 36% the week before. That's the lesson. A company can be in the hottest industry in the world and still have a balance sheet that breaks it. Hype isn't a business model. Before you buy anything in AI, look at what it owes.",
+  "script": "The guy from The Big Short thinks an AI company could go bankrupt. Steve Eisman, the investor who called the 2008 housing crash, said it on his podcast last week. The company is CoreWeave. It rents out the computing power that AI companies need to train and run their models. His problem is the debt. Reports put it at around $47.5 billion, with roughly $11 billion due next year. And the wild part. The stock jumped 36% the week before he said it. I see the same thing with clients and with traders all the time. Everyone wants in on the hot thing. Nobody asks what it owes. A company can be in the hottest industry in the world and still have debt that breaks it. So before you buy anything in AI, or any trend, look at three things. How much it owes. When that money is due. And whether it actually makes more than it spends. Hype isn't a business model. And the guy from The Big Short is betting that some of this AI boom forgot that.",
   "hack": "Check a company's debt and cash flow, not just its industry hype, before investing.",
   "cards": [
    {
@@ -295,19 +295,19 @@
     "text": "THE BIG SHORT GUY vs AN AI CO."
    },
    {
-    "t": "0:07",
+    "t": "0:12",
     "text": "COREWEAVE: ~$47.5B DEBT"
    },
    {
-    "t": "0:14",
+    "t": "0:24",
     "text": "~$11B DUE NEXT YEAR"
    },
    {
-    "t": "0:22",
+    "t": "0:37",
     "text": "STOCK +36% THE WEEK BEFORE"
    },
    {
-    "t": "0:29",
+    "t": "0:49",
     "text": "LOOK AT WHAT IT OWES"
    }
   ],
@@ -337,11 +337,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 10,
-  "length": "~30s",
+  "length": "~66s",
   "banner": "5 ADS IN 1 DAY",
   "event": "Series: New Tool, Real Test.",
   "hook": "AI made 5 ads for my business in one day. Watch this.",
-  "script": "AI made 5 ads for my business in one day. Watch this. Our ads kept dying from ad fatigue. Same script, same face, people stopped caring. So now I make the face with AI. It's a tool called Higgsfield. Then Claude applies the same edits our best ads use. About 30 minutes per ad. Five new ads in a day. And they still bring in quality leads, 'cause the script didn't change. Only the face did. AI didn't replace the strategy. It just made the volume possible.",
+  "script": "AI made 5 ads for my business in one day. Watch this. For a long time, our ads worked great. We had a script that brought in quality leads no matter who said it. Then ad fatigue hit. Same script, same face, and people just stopped paying attention. Hiring a new creator for every version was slow and expensive. Not sustainable. So now I make the face with AI. It's a tool called Higgsfield, and the people look incredibly real. Then Claude applies the exact same edits our best-performing ads use. Same cuts, same captions, same pacing. Each new ad takes about 30 minutes. That's five fresh ads in a single day. And they're still bringing in quality leads. Why? 'Cause the script didn't change. Only the face did. That's the part most people get backwards. They think AI is the strategy. It's not. The strategy is the proven message. AI just gives you the volume to keep it fresh. So find what works first. Then let AI help you make more of it, faster. 'Cause AI made 5 ads for my business in one day, and the script did the selling.",
   "hack": "Keep a proven script and use AI to make fresh creative variations fast.",
   "cards": [
    {
@@ -349,19 +349,19 @@
     "text": "5 ADS IN 1 DAY"
    },
    {
-    "t": "0:06",
+    "t": "0:13",
     "text": "AD FATIGUE KILLED OUR WINNER"
    },
    {
-    "t": "0:12",
+    "t": "0:26",
     "text": "AI FACE · CLAUDE EDITS"
    },
    {
-    "t": "0:18",
+    "t": "0:39",
     "text": "~30 MIN PER AD"
    },
    {
-    "t": "0:24",
+    "t": "0:52",
     "text": "SAME SCRIPT. NEW FACE."
    }
   ],
@@ -379,11 +379,11 @@
   "pillar": "ai",
   "status": "Scripted",
   "order": 11,
-  "length": "~35s",
+  "length": "~64s",
   "banner": "I STOPPED PAYING FOR A CRM",
   "event": "Series: Your Money Result.",
   "hook": "I stopped paying for a CRM. AI built me one for the cost of a subscription.",
-  "script": "I stopped paying for a CRM. AI built me one for the cost of a subscription. Most CRM platforms charge every single month, and you still have to bend your business to fit them. I described exactly how I sell to Claude. My stages, my numbers, my follow-ups. It built it. Leads flow in from my ads, texts and emails go out on their own, and I see every number I care about. Honestly, I don't think my business works without it. If you're paying monthly for software that doesn't fit you, you might be able to build one that does.",
+  "script": "I stopped paying for a CRM. AI built me one for the cost of a subscription. Most CRM platforms charge you every single month. And even then, you end up bending your business to fit their software, not the other way around. So I tried something different. I sat down and described exactly how I sell to Claude. My stages. New lead, follow up, meeting booked, no show, application, settled. The exact numbers I want to see. And it built it. Now leads flow in from my Facebook ads, straight into a sheet, and show up in my CRM instantly. Texts and emails go out on their own. Confirmations, reminders, follow-ups. And I can see every number I care about in one place. Honestly, I don't think my business works without it. Now, I'm not saying every tool should be rebuilt. Payments and security, use the pros. But if you're paying every month for software that doesn't really fit how you work, you might be able to build one that does. 'Cause I stopped paying for a CRM, and my business runs better for it.",
   "hack": "If monthly software doesn't fit your business, describe your process to AI and build your own version.",
   "cards": [
    {
@@ -391,15 +391,15 @@
     "text": "I STOPPED PAYING FOR A CRM"
    },
    {
-    "t": "0:08",
+    "t": "0:16",
     "text": "AI BUILT IT"
    },
    {
-    "t": "0:17",
+    "t": "0:32",
     "text": "MY STAGES · MY NUMBERS"
    },
    {
-    "t": "0:26",
+    "t": "0:48",
     "text": "LEADS → TEXTS → EMAILS, AUTOMATIC"
    }
   ],
@@ -411,44 +411,44 @@
   "id": "aim-crm-cost"
  },
  {
-  "title": "The people who wait on AI are making the same mistake as the man who buried his money.",
+  "title": "Using AI isn't cheating. Refusing to use it is falling behind.",
   "series": "Own It",
-  "pillar": "biz",
+  "pillar": "ai",
   "status": "Scripted",
   "order": 12,
-  "length": "~38s",
-  "banner": "DON'T BURY YOUR TALENT",
   "event": "Series: Own It.",
-  "hook": "The people who wait on AI are making the same mistake as the man who buried his money.",
-  "script": "The people who wait on AI are making the same mistake as the man who buried his money. In Matthew 25, a master gives three servants money before he leaves. Two of them put it to work and doubled it. The third was scared. He said, I was afraid, and went and hid thy talent in the earth. He didn't lose it. He just didn't grow it. And that was the problem. That's what waiting on AI looks like. You're not losing anything today. You're just falling behind the people using what they've been given. So don't bury it. Pick one task this week and put AI to work on it.",
-  "hack": "Don't let fear keep tools unused; put AI to work on one task this week.",
+  "hack": "Treat AI as a tool that removes busywork, and put it to work on one weekly task now.",
+  "notes": [
+   "Series: Own It.",
+   "Your seat: you moved your follow-ups from manual to AI and kept the calls human."
+  ],
+  "sources": [],
   "cards": [
    {
     "t": "0:00",
-    "text": "DON'T BURY YOUR TALENT"
+    "text": "USING AI ISN'T CHEATING"
    },
    {
-    "t": "0:07",
-    "text": "MATTHEW 25"
+    "t": "0:12",
+    "text": "CALCULATORS · INTERNET · AI"
    },
    {
-    "t": "0:15",
-    "text": "2 SERVANTS DOUBLED IT"
+    "t": "0:24",
+    "text": "EARLY ADOPTERS WIN"
    },
    {
-    "t": "0:22",
-    "text": "'I WAS AFRAID, AND HID THY TALENT'"
+    "t": "0:36",
+    "text": "IT REMOVES BUSYWORK"
    },
    {
-    "t": "0:30",
-    "text": "PUT IT TO WORK THIS WEEK"
+    "t": "0:48",
+    "text": "ONE TASK THIS WEEK"
    }
   ],
-  "notes": [
-   "Series: Own It.",
-   "Quote is from the King James Version, Matthew 25:25."
-  ],
-  "sources": [],
-  "id": "aim-buried-talent"
+  "hook": "Using AI isn't cheating. Refusing to use it is falling behind.",
+  "script": "Using AI isn't cheating. Refusing to use it is falling behind. I still hear it all the time. It feels like a shortcut. It's not real work. People will know. But every big tool felt like that at first. Calculators were cheating. Then they were normal. The internet was a fad. Then every business needed a website. And every single time, the people who learned the tool early got the biggest advantage. I used to do all my follow-ups by hand. Every text, every email, every reminder. Now AI handles that, and I spend my time on the part that actually makes money. Talking to people. AI didn't replace my work. It removed the busywork, so I could do more of the real work. The risk isn't that AI makes you lazy. The risk is that your competitor uses it, does twice as much, and you're still doing everything by hand. So pick one task you do every week, and put AI on it this week. 'Cause using AI isn't cheating. Refusing to use it is falling behind.",
+  "length": "~61s",
+  "banner": "USING AI ISN'T CHEATING",
+  "id": "aim-own-it"
  }
 ]
