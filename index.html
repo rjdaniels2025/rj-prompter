@@ -139,6 +139,32 @@ body.taping{overflow:hidden}
 .dtr{display:flex;align-items:center;gap:8px}
 .dfav{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:600;font-size:15px;color:var(--ink);display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 18px}.acts .btn{color:var(--ink);opacity:1;border-color:var(--line)}
+
+.qchip{position:absolute;z-index:8;top:calc(env(safe-area-inset-top) + 12px);left:50%;transform:translateX(-50%);min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.55);color:#f3f1ec;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+#rec.top-on .qchip{top:auto;bottom:calc(var(--rb,120px) + 10px);left:auto;right:12px;transform:none}
+.camd{width:min(620px,calc(100vw - 20px));max-height:calc(100dvh - 24px)}
+.camd form{gap:22px}
+.camd .ch{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0}
+.camd h2{font-size:26px}
+.camd h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 10px}
+.camd section{display:grid;gap:4px}
+.camd .cg{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 18px}
+.qr{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px 18px}
+.qr div{border-bottom:1px solid var(--line);padding-bottom:8px}
+.qr dt{font-size:12px;color:var(--soft)}
+.qr dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.qn p{margin:8px 0 0;font-size:14px;color:var(--soft)}
+.qn p:first-child:not(:last-child){color:var(--ink)}
+.tgs{gap:10px!important}
+dialog label.tg{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--ink);min-height:44px}
+.tg input{width:22px;height:22px;min-height:0;accent-color:var(--ink)}
+.ctl{display:grid;gap:14px}
+dialog label.sl{font-size:15px;color:var(--ink)}
+.sl span{display:flex;align-items:center;gap:12px}
+.sl input{flex:1;min-height:44px;padding:0;border:0;accent-color:var(--ink)}
+.sl output{min-width:58px;text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}
+.cn{margin:0;color:var(--soft);font-size:14px}
+.rbar .btn:disabled{opacity:.45}
 </style>
 </head>
 <body>
@@ -184,6 +210,7 @@ body.taping{overflow:hidden}
   <div class="pr top" id="pr"><div id="txt"><span id="tin"></span></div></div>
   <div class="cnt" id="cnt"></div>
   <div class="timer" id="timer" hidden>0:00</div>
+  <button class="qchip" id="qchip" type="button" hidden aria-label="Recording quality. Open camera settings"></button>
   <div class="msg" id="msg" hidden><div><b id="msgT">Camera blocked</b><span id="msgB"></span><ol id="msgL"></ol><p class="row" style="justify-content:center"><button class="btn pri" id="retry" type="button">Retry</button><button class="btn" id="msgExit" type="button">Back to script</button></p><code id="msgC"></code></div></div>
   <div class="rbar" id="rb">
     <button class="btn" id="fmt" type="button">9:16</button>
@@ -192,7 +219,7 @@ body.taping{overflow:hidden}
     <button class="btn" id="slow" type="button" aria-label="Slower">−</button><small id="wpm">175 wpm</small><button class="btn" id="fast" type="button" aria-label="Faster">+</button>
     <button class="rb" id="go" type="button" aria-label="Record"><i></i></button>
     <button class="btn" id="sm" type="button" aria-label="Smaller text">A−</button><button class="btn" id="lg" type="button" aria-label="Larger text">A+</button>
-    <button class="btn" id="mirV" type="button" aria-pressed="true">Mirror video: on</button>
+    <button class="btn" id="camBtn" type="button" aria-label="Camera settings">⚙ Camera</button>
     <button class="btn" id="mir" type="button" aria-pressed="false">Flip text</button>
     <button class="btn" id="re" type="button">Restart text</button>
   </div>
@@ -208,6 +235,32 @@ body.taping{overflow:hidden}
     <p class="note" id="info"></p>
   </div>
 </section>
+<dialog id="camDlg" class="camd" aria-labelledby="camH">
+  <form method="dialog">
+    <div class="ch"><h2 id="camH">Camera</h2><button class="btn" id="camClose" type="button">Done</button></div>
+    <section>
+      <h3>Recording quality</h3>
+      <dl class="qr" id="qRows"></dl>
+      <div class="qn" id="qNote"></div>
+    </section>
+    <section class="cg">
+      <label>Resolution<select id="cRes"></select></label>
+      <label>Frame rate<select id="cFps"></select></label>
+      <label>Video bitrate<select id="cVbr"></select></label>
+      <label>Audio quality<select id="cAbr"></select></label>
+      <label>Camera<select id="cCam"><option value="user">Front</option><option value="environment">Rear</option></select></label>
+      <label>Mode<select id="cMode"><option value="native">Native (best quality, up to 4K)</option><option value="framed">Framed (crop to 9:16 or 16:9, up to 1080p)</option></select></label>
+    </section>
+    <section class="tgs">
+      <label class="tg"><input type="checkbox" id="cMirP">Mirror preview (front camera)</label>
+      <label class="tg"><input type="checkbox" id="cMirV">Mirror the recording itself (uses Framed mode)</label>
+    </section>
+    <section>
+      <h3>Exposure, focus and white balance</h3>
+      <div id="cCtl" class="ctl"></div>
+    </section>
+  </form>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -297,11 +350,20 @@ $('f').addEventListener('submit',e=>{
 });
 
 /* ---------- teleprompter + recorder ---------- */
-const st={wpm:175,fs:34,pos:'center',fmt:'v',cam:'user',mir:false,mirV:true};
+const RES={'720':[1280,720,'720p HD'],'1080':[1920,1080,'1080p Full HD'],'2160':[3840,2160,'4K Ultra HD']};
+const VBR={8:'Standard · 8 Mbps',16:'High · 16 Mbps',30:'Ultra · 30 Mbps'};
+const ABR={128:'Standard · 128 kbps',192:'High · 192 kbps',256:'Ultra · 256 kbps'};
+const st={wpm:175,fs:34,pos:'center',fmt:'v',cam:'user',mir:false,mirV:false,res:'2160',fps:30,vbr:30,abr:192,mode:'native',mirP:true,vbrCap:0};
 try{Object.assign(st,JSON.parse(localStorage.getItem('rjPrompter')||'{}'))}catch(e){}
 if(!st.v3){st.pos='center';st.v3=1}
+// v4: high-quality defaults. Native recording, mirrored preview only, mirrored recording off.
+if(!st.v4){Object.assign(st,{res:'2160',fps:30,vbr:30,abr:192,mode:'native',mirP:true,mirV:false,vbrCap:0});st.v4=1}
 const keep=()=>{try{localStorage.setItem('rjPrompter',JSON.stringify(st))}catch(e){}};
-let script='',words=0,stream=null,rec=null,chunks=[],blob=null,drawId=0,scrollId=0,y=0,last=0,scrolling=false,recording=false,t0=0,tick=0,lock=null,mime='',cd=0,leaving=false,watch=0,pageY=0;
+keep();
+let script='',words=0,stream=null,rec=null,chunks=[],blob=null,blobUrl='',drawId=0,scrollId=0,y=0,last=0,scrolling=false,recording=false,t0=0,tick=0,lock=null,mime='',cd=0,leaving=false,watch=0,pageY=0;
+let camSet=null,camCaps={},camMax=0,recInfo={},usedVbr=0,orientAtStart='';
+const native=()=>st.mode==='native'&&!st.mirV;   // mirrored recording needs the canvas
+const fmtMb=b=>Math.round(b/1e5)/10;
 
 function ui(){
   $('wpm').textContent=st.wpm+' wpm';
@@ -312,12 +374,15 @@ function ui(){
   $('fmt').textContent=st.fmt==='v'?'9:16':'16:9';
   $('flipCam').textContent=st.cam==='user'?'Rear camera':'Front camera';
   $('mir').setAttribute('aria-pressed',st.mir);
-  $('mirV').setAttribute('aria-pressed',st.mirV);$('mirV').textContent='Mirror video: '+(st.mirV?'on':'off');
-  $('cv').classList.toggle('mir',st.cam==='user'&&!st.mirV);
-  $('vid').classList.toggle('mir',st.cam==='user');
+  const front=st.cam==='user';
+  // preview mirroring is display-only; recorded pixels are only flipped when "Mirror recording" is on
+  $('vid').classList.toggle('mir',front&&st.mirP);
+  $('cv').classList.toggle('mir',front&&st.mirP&&!st.mirV);
+  $('cv').hidden=native();
   $('rec').classList.toggle('top-on',st.pos==='top'||st.pos==='center');
   $('go').classList.toggle('on',recording);
   $('go').setAttribute('aria-label',recording?'Stop':'Record');
+  for(const b of ['fmt','flipCam','camBtn'])$(b).disabled=recording;
 }
 let fitMax=0;
 function fit(){
@@ -346,12 +411,15 @@ function closeTp(){
   stopCam();$('rec').hidden=true;$('done').hidden=true;document.body.classList.remove('taping');scrollTo(0,pageY);
 }
 function showMsg(t,b,steps,code){$('msgT').textContent=t;$('msgB').textContent=b;$('msgL').innerHTML=(steps||[]).map(s=>`<li>${esc(s)}</li>`).join('');$('msgC').textContent=code||'';$('msg').hidden=false}
+
+/* camera: ask for the chosen quality first, then step down. "ideal" never fails on its own,
+   so the ladder only matters when a browser rejects a request outright. */
 async function getCam(){
-  const tries=[
-    {video:{facingMode:st.cam,width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:true,noiseSuppression:true}},
-    {video:{facingMode:st.cam},audio:true},
-    {video:true,audio:true}
-  ];
+  const aud={echoCancellation:true,noiseSuppression:true,sampleRate:{ideal:48000}};
+  const order=['2160','1080','720'];
+  const ladder=order.slice(order.indexOf(st.res));
+  const tries=ladder.map(r=>({video:{facingMode:st.cam,width:{ideal:RES[r][0]},height:{ideal:RES[r][1]},frameRate:{ideal:st.fps}},audio:aud}));
+  tries.push({video:{facingMode:st.cam},audio:true},{video:true,audio:true});
   let err;
   for(const c of tries){try{return await navigator.mediaDevices.getUserMedia(c)}catch(e){err=e;if(e.name==='NotAllowedError'||e.name==='SecurityError')break}}
   throw err;
@@ -371,14 +439,33 @@ async function startCam(){
   const vt=stream.getVideoTracks()[0];
   if(vt){vt.onended=()=>{if(recording){stopRec();toast('The camera was interrupted, so the recording was saved up to that point')}};vt.onunmute=()=>{v.play().catch(()=>{})}}
   v.onpause=()=>{if(stream)v.play().catch(()=>{})};
-  sizeCanvas();draw();
+  v.onresize=()=>{readCam();if(!native())sizeCanvas()};
+  readCam();sizeCanvas();draw();ui();
   clearTimeout(watch);watch=setTimeout(()=>{if(stream&&!v.videoWidth)showMsg('Camera started but no picture','The camera opened but is not sending video.',['Tap Retry.','Close other apps using the camera, then retry.'],'videoWidth 0')},3500);
 }
-function stopCam(){clearTimeout(watch);stopDraw();stream?.getTracks().forEach(t=>t.stop());stream=null;const c=$('cv');c.getContext('2d').clearRect(0,0,c.width,c.height)}
-function sizeCanvas(){const c=$('cv');if(st.fmt==='v'){c.width=1080;c.height=1920}else{c.width=1920;c.height=1080}}
+function readCam(){
+  const vt=stream?.getVideoTracks()[0];if(!vt)return;
+  camSet=vt.getSettings?vt.getSettings():{};
+  const v=$('vid');
+  if(!camSet.width&&v.videoWidth){camSet.width=v.videoWidth;camSet.height=v.videoHeight}
+  // the element's size is what actually arrives; trust it over getSettings when they differ (Safari rotation)
+  if(v.videoWidth&&camSet.width&&Math.max(v.videoWidth,v.videoHeight)!==Math.max(camSet.width,camSet.height)){camSet.width=v.videoWidth;camSet.height=v.videoHeight}
+  camCaps=vt.getCapabilities?(vt.getCapabilities()||{}):{};
+  camMax=Math.max(camCaps.width?.max||0,camCaps.height?.max||0);
+  updQ();
+}
+function stopCam(){clearTimeout(watch);stopDraw();stream?.getTracks().forEach(t=>t.stop());stream=null;camSet=null;const c=$('cv');c.getContext('2d').clearRect(0,0,c.width,c.height)}
+// Framed mode (crop to 9:16 / 16:9 or mirrored recording) goes through a canvas, capped at 1080p for steady frames.
+function sizeCanvas(){
+  const c=$('cv'),long=st.res==='720'?1280:1920,short=long===1280?720:1080;
+  const srcLong=camSet?Math.max(camSet.width||0,camSet.height||0):0;
+  const L=srcLong&&srcLong<long?srcLong:long,S=Math.round(L*short/long/2)*2;
+  if(st.fmt==='v'){c.width=S;c.height=L}else{c.width=L;c.height=S}
+}
 let tinH=0,ctx2d=null,lastDraw=0,lastFrame=0,vfcId=0,backup=0,keepId=0,lastT=-1,stuck=0;
 function getCtx(){const c=$('cv');if(!ctx2d||ctx2d.canvas!==c)ctx2d=c.getContext('2d',{alpha:false,desynchronized:true})||c.getContext('2d');return ctx2d}
 function paint(){
+  if(native()){lastDraw=performance.now();return}   // Native mode records the camera directly: no canvas work at all
   const v=$('vid'),c=$('cv'),x=getCtx();
   if(v.videoWidth&&v.readyState>=2){
     const s=Math.max(c.width/v.videoWidth,c.height/v.videoHeight),w=v.videoWidth*s,h=v.videoHeight*s;
@@ -418,24 +505,42 @@ function scrollStep(t){
 }
 const startScroll=()=>{tinH=$('tin').offsetHeight;scrolling=true;last=0;cancelAnimationFrame(scrollId);scrollId=requestAnimationFrame(scrollStep)};
 const stopScroll=()=>{scrolling=false;cancelAnimationFrame(scrollId)};
+
+/* format: H.264 MP4 first (Apple devices, editors, Instagram), level 5.1 so 4K is allowed, then whatever the browser has */
 function pickMime(){
   if(!window.MediaRecorder)return null;
-  for(const m of['video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'])if(MediaRecorder.isTypeSupported(m))return m;
+  for(const m of['video/mp4;codecs=avc1.640033,mp4a.40.2','video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4;codecs=avc1,mp4a.40.2','video/mp4','video/webm;codecs=h264,opus','video/webm;codecs=vp9,opus','video/webm'])
+    if(MediaRecorder.isTypeSupported(m))return m;
   return '';
 }
+const fmtName=m=>!m?'Browser default':/mp4/.test(m)?(/avc1/.test(m)?'MP4 (H.264)':'MP4'):(/h264/.test(m)?'WebM (H.264)':/vp9/.test(m)?'WebM (VP9)':'WebM');
+// bitrate ladder: the chosen rate, capped by any earlier failure on this device, then lower steps
+function vbrLadder(){const cap=st.vbrCap||30,first=Math.min(st.vbr,cap);return [...new Set([first,16,8,6].filter(b=>b<=first))]}
 function beginRec(){
   mime=pickMime();
   if(mime===null){toast('Recording is not supported in this browser');return}
-  const c=$('cv');let out;
-  if(c.captureStream){out=c.captureStream(30);stream.getAudioTracks().forEach(t=>out.addTrack(t))}else out=stream;
-  chunks=[];
-  try{rec=new MediaRecorder(out,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:6000000,audioBitsPerSecond:128000})}catch(e){rec=new MediaRecorder(out)}
+  let out;
+  if(native())out=stream;   // original camera frames, no canvas, no resizing
+  else{const c=$('cv');if(c.captureStream){out=c.captureStream(Math.min(st.fps,60));stream.getAudioTracks().forEach(t=>out.addTrack(t))}else out=stream}
+  chunks=[];rec=null;usedVbr=0;
+  for(const b of vbrLadder()){
+    try{rec=new MediaRecorder(out,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:b*1e6,audioBitsPerSecond:st.abr*1000});usedVbr=b;break}catch(e){}
+  }
+  if(!rec){try{rec=new MediaRecorder(out)}catch(e){toast('Recording could not start in this browser');return}}
+  recInfo={w:native()?camSet?.width:$('cv').width,h:native()?camSet?.height:$('cv').height,fps:camSet?.frameRate,mode:native()?'Native':'Framed',cam:st.cam};
   rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
   rec.onstop=finish;
-  rec.start(1000);recording=true;t0=Date.now();
+  rec.onerror=()=>{
+    // this device could not keep up: remember a lower ceiling for next time and save what we have
+    const lower=vbrLadder()[1];if(lower){st.vbrCap=lower;keep()}
+    toast('Recording hit a problem. Saved what was captured. Next recording will use a lower bitrate.');
+    if(recording)stopRec();
+  };
+  try{rec.start(1000)}catch(e){toast('Recording could not start: '+(e.name||'error'));rec=null;return}
+  recording=true;t0=Date.now();orientAtStart=screen.orientation?.type||String(innerWidth>innerHeight);
   $('timer').hidden=false;$('timer').textContent='0:00';
   clearInterval(tick);tick=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('timer').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},500);
-  startScroll();ui();
+  startScroll();ui();updQ();
 }
 function toggleRec(){
   if(recording){stopRec();return}
@@ -445,17 +550,123 @@ function toggleRec(){
   y=0;ui();let n=3;$('cnt').textContent=n;
   cd=setInterval(()=>{n--;if(n>0)$('cnt').textContent=n;else{clearInterval(cd);cd=0;$('cnt').textContent='';beginRec()}},900);
 }
-function stopRec(){recording=false;stopScroll();clearInterval(tick);$('timer').hidden=true;try{rec&&rec.state!=='inactive'&&rec.stop()}catch(e){}try{lock?.release()}catch(e){}lock=null;ui()}
+function stopRec(){recording=false;stopScroll();clearInterval(tick);$('timer').hidden=true;recInfo.dur=(Date.now()-t0)/1000;try{rec&&rec.state!=='inactive'&&rec.stop()}catch(e){}try{lock?.release()}catch(e){}lock=null;ui();updQ()}
 function finish(){
-  if(leaving){leaving=false;return}
+  if(leaving){leaving=false;chunks=[];return}
   const type=(rec.mimeType||mime||'video/mp4').split(';')[0];
-  blob=new Blob(chunks,{type});
+  blob=new Blob(chunks,{type});chunks=[];          // one copy of the video in memory, not two
   const ext=type.includes('mp4')?'mp4':'webm';
-  const url=URL.createObjectURL(blob);
-  $('play').src=url;$('dl').href=url;$('dl').setAttribute('download','reel-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.'+ext);
-  $('info').textContent=`${(blob.size/1048576).toFixed(1)} MB · ${ext.toUpperCase()} · ${st.fmt==='v'?'1080×1920 vertical':'1920×1080 landscape'}`;
+  if(blobUrl)URL.revokeObjectURL(blobUrl);
+  blobUrl=URL.createObjectURL(blob);
+  const p=$('play');
+  $('dl').href=blobUrl;$('dl').setAttribute('download','reel-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.'+ext);
+  const kbps=recInfo.dur?blob.size*8/recInfo.dur/1e6:0;
+  const base=`${fmtMb(blob.size)} MB · ${ext.toUpperCase()} · ${recInfo.mode} · ${kbps?kbps.toFixed(1)+' Mbps average':''}`;
+  $('info').textContent=base+' · checking resolution…';
+  // read the resolution from the finished file itself, not from what was requested
+  p.onloadedmetadata=()=>{const w=p.videoWidth,h=p.videoHeight,is4k=Math.max(w,h)>=3840;
+    $('info').textContent=`${w}×${h}${is4k?' (4K)':Math.max(w,h)>=1920?' (1080p)':Math.max(w,h)>=1280?' (720p)':''} · `+base;p.onloadedmetadata=null};
+  p.src=blobUrl;
   stopCam();$('rec').hidden=true;$('done').hidden=false;
 }
+
+/* ---------- quality readout + camera settings ---------- */
+function resLabel(w,h){const L=Math.max(w||0,h||0);return L>=3840?'4K':L>=1920?'1080p':L>=1280?'720p':L?L+'p':'–'}
+function updQ(){
+  const q=$('qchip');if(!q)return;
+  if(!camSet||!camSet.width){q.hidden=true;return}
+  const n=native(),w=n?camSet.width:$('cv').width,h=n?camSet.height:$('cv').height,fps=Math.round(camSet.frameRate||0);
+  q.hidden=false;
+  q.textContent=`${resLabel(w,h)} · ${fps||'–'} fps · ${(recording&&usedVbr)||Math.min(st.vbr,st.vbrCap||30)} Mbps`;
+  if($('camDlg').open)fillReadout();
+}
+function fillReadout(){
+  const n=native(),s=camSet||{};
+  const want=RES[st.res],got=Math.max(s.width||0,s.height||0);
+  const w=n?s.width:$('cv').width,h=n?s.height:$('cv').height;
+  const rows=[
+    ['Resolution',w?`${w} × ${h}`:'Camera off'],
+    ['Frame rate',s.frameRate?Math.round(s.frameRate)+' FPS':'–'],
+    ['Video bitrate',(recording&&usedVbr?usedVbr:Math.min(st.vbr,st.vbrCap||30))+' Mbps'+(st.vbrCap&&st.vbrCap<st.vbr?' (lowered for this device)':'')],
+    ['Audio bitrate',st.abr+' kbps'],
+    ['Format',fmtName(pickMime())],
+    ['Camera',(s.facingMode||st.cam)==='environment'?'Rear':'Front'],
+    ['Mode',n?'Native: camera frames recorded directly':`Framed: cropped to ${st.fmt==='v'?'9:16':'16:9'}${st.mirV?', mirrored':''}`]
+  ];
+  if(!n&&s.width)rows.push(['Camera source',`${s.width} × ${s.height}`]);
+  $('qRows').innerHTML=rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+  const notes=[];
+  if(got&&got<want[0])notes.push(want[0]===3840?'4K recording is unavailable on this device or browser. Recording in the highest supported quality instead.':`${want[2]} is unavailable here. Using ${resLabel(s.width,s.height)} instead.`);
+  if(!n&&st.res==='2160')notes.push('Framed mode records up to 1080p so frames stay smooth. Switch to Native for 4K.');
+  if(n&&s.width&&(st.fmt==='v')!==(s.height>s.width))notes.push(st.fmt==='v'?'The camera frame is landscape. Hold the device upright for a vertical video, or switch to Framed mode to crop to 9:16.':'The camera frame is vertical. Turn the device sideways for a 16:9 video, or switch to Framed mode.');
+  const mbMin=Math.min(st.vbr,st.vbrCap||30)*60/8+st.abr*60/8000;
+  notes.push(`About ${Math.round(mbMin)} MB per minute at this bitrate.`);
+  $('qNote').innerHTML=notes.map(t=>`<p>${esc(t)}</p>`).join('');
+}
+function setOpts(){
+  // grey out resolutions the camera reports it cannot reach
+  $('cRes').innerHTML=Object.entries(RES).map(([k,[w,,l]])=>{const no=camMax&&w>camMax;return `<option value="${k}"${no?' disabled':''}>${l}${no?' (not on this camera)':''}</option>`}).join('');
+  $('cRes').value=st.res;
+  if($('cRes').selectedOptions[0]?.disabled){const ok=[...$('cRes').options].filter(o=>!o.disabled).pop();if(ok)$('cRes').value=ok.value}
+  const fr=camCaps.frameRate?.max||0;
+  const no60=fr&&fr<59;
+  $('cFps').innerHTML=[24,30,60].map(f=>{const off=f===60&&no60;return `<option value="${f}"${off?' disabled':''}>${f} FPS${off?' (not on this camera)':''}</option>`}).join('');$('cFps').value=no60&&st.fps===60?30:st.fps;
+  $('cVbr').innerHTML=Object.entries(VBR).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');$('cVbr').value=st.vbr;
+  $('cAbr').innerHTML=Object.entries(ABR).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');$('cAbr').value=st.abr;
+  $('cMode').value=st.mode;$('cCam').value=st.cam;
+  $('cMirP').checked=st.mirP;$('cMirV').checked=st.mirV;
+  $('cMirP').closest('label').hidden=st.cam!=='user';
+  for(const el of $('camDlg').querySelectorAll('select,input[type=checkbox]'))el.disabled=recording;
+  buildControls();
+}
+/* manual controls: only what this camera says it supports, applied straight to the live track */
+function buildControls(){
+  const box=$('cCtl'),vt=stream?.getVideoTracks()[0],c=camCaps,s=vt?.getSettings?.()||{};
+  const has=(k,v)=>Array.isArray(c[k])&&c[k].includes(v);
+  const lockMode=k=>has(k,'manual')?'manual':has(k,'single-shot')?'single-shot':'';
+  const parts=[];
+  const slider=(id,label,r,val,unit)=>`<label class="sl">${label}<span><input type="range" id="${id}" min="${r.min}" max="${r.max}" step="${r.step||((r.max-r.min)/100)}" value="${val??r.min}"><output id="${id}o">${fmtV(val,unit)}</output></span></label>`;
+  const tog=(id,label,on)=>`<label class="tg"><input type="checkbox" id="${id}"${on?' checked':''}>${label}</label>`;
+  if(c.exposureCompensation)parts.push(slider('xExp','Exposure',c.exposureCompensation,s.exposureCompensation??0,'ev'));
+  if(lockMode('exposureMode')&&has('exposureMode','continuous'))parts.push(tog('xExpL','Exposure lock',s.exposureMode&&s.exposureMode!=='continuous'));
+  if(c.focusDistance&&has('focusMode','manual'))parts.push(slider('xFoc','Focus',c.focusDistance,s.focusDistance,'fd'));
+  if(lockMode('focusMode')&&has('focusMode','continuous'))parts.push(tog('xFocL','Focus lock',s.focusMode&&s.focusMode!=='continuous'));
+  if(c.colorTemperature&&has('whiteBalanceMode','manual'))parts.push(slider('xWb','White balance',c.colorTemperature,s.colorTemperature,'k'));
+  if(lockMode('whiteBalanceMode')&&has('whiteBalanceMode','continuous'))parts.push(tog('xWbL','White balance lock',s.whiteBalanceMode&&s.whiteBalanceMode!=='continuous'));
+  box.innerHTML=parts.length?parts.join(''):`<p class="cn">${stream?'This browser and camera don’t offer manual exposure, focus or white balance, so they’re set automatically.':'Start the camera to see what it supports.'}</p>`;
+  box.dataset.lock=JSON.stringify({e:lockMode('exposureMode'),f:lockMode('focusMode'),w:lockMode('whiteBalanceMode')});
+}
+const fmtV=(v,u)=>v==null?'auto':u==='ev'?(v>0?'+':'')+Number(v).toFixed(1):u==='k'?Math.round(v)+'K':Number(v).toFixed(2);
+async function applyCtl(cons,undo){
+  const vt=stream?.getVideoTracks()[0];if(!vt?.applyConstraints)return false;
+  try{await vt.applyConstraints({advanced:[cons]});return true}catch(e){toast('This camera did not accept that setting');undo?.();return false}
+}
+$('cCtl').addEventListener('input',e=>{const t=e.target;if(t.type!=='range')return;const u={xExp:'ev',xFoc:'fd',xWb:'k'}[t.id];$(t.id+'o').textContent=fmtV(+t.value,u)});
+$('cCtl').addEventListener('change',async e=>{
+  const t=e.target,L=JSON.parse($('cCtl').dataset.lock||'{}'),v=+t.value;
+  if(t.id==='xExp')await applyCtl({exposureCompensation:v});
+  if(t.id==='xFoc')await applyCtl({focusMode:'manual',focusDistance:v});
+  if(t.id==='xWb')await applyCtl({whiteBalanceMode:'manual',colorTemperature:v});
+  if(t.id==='xExpL')await applyCtl({exposureMode:t.checked?L.e:'continuous'},()=>t.checked=!t.checked);
+  if(t.id==='xFocL')await applyCtl({focusMode:t.checked?L.f:'continuous'},()=>t.checked=!t.checked);
+  if(t.id==='xWbL')await applyCtl({whiteBalanceMode:t.checked?L.w:'continuous'},()=>t.checked=!t.checked);
+});
+$('camDlg').addEventListener('change',async e=>{
+  const id=e.target.id;if(!['cRes','cFps','cVbr','cAbr','cMode','cCam','cMirP','cMirV'].includes(id)||recording)return;
+  const old={res:st.res,fps:st.fps,cam:st.cam,mode:st.mode,mirV:st.mirV};
+  st.res=$('cRes').value;st.fps=+$('cFps').value;st.abr=+$('cAbr').value;st.mode=$('cMode').value;st.cam=$('cCam').value;st.mirP=$('cMirP').checked;st.mirV=$('cMirV').checked;
+  if(id==='cVbr'){st.vbr=+$('cVbr').value;st.vbrCap=0}   // choosing a bitrate again clears the auto-lowered ceiling
+  if(id==='cMirV'&&st.mirV&&st.mode==='native')toast('Mirror recording uses Framed mode (up to 1080p)');
+  keep();
+  if(st.res!==old.res||st.fps!==old.fps||st.cam!==old.cam){await startCam();setOpts()}
+  else{if(st.mode!==old.mode||st.mirV!==old.mirV){sizeCanvas();paint()}ui();setOpts()}
+  fillReadout();updQ();
+});
+function openCam(){setOpts();fillReadout();$('camDlg').showModal()}
+$('camBtn').addEventListener('click',openCam);
+$('qchip').addEventListener('click',openCam);
+$('camClose').addEventListener('click',()=>$('camDlg').close());
+
 $('go').addEventListener('click',toggleRec);
 $('txt').addEventListener('click',()=>{if(!recording)return;scrolling?stopScroll():startScroll()});
 $('re').addEventListener('click',()=>{y=0;ui();if(recording)startScroll()});
@@ -465,10 +676,10 @@ $('sm').addEventListener('click',()=>{st.fs=Math.max(20,st.fs-3);keep();fit();ti
 addEventListener('resize',()=>{if(!$('rec').hidden){fit();tinH=0;ui()}});
 $('lg').addEventListener('click',()=>{st.fs=Math.min(80,st.fs+3);keep();fit();tinH=0;ui()});
 $('mir').addEventListener('click',()=>{st.mir=!st.mir;keep();ui()});
-$('mirV').addEventListener('click',()=>{if(recording)return;st.mirV=!st.mirV;keep();ui()});
 $('pos').addEventListener('click',()=>{st.pos={center:'top',top:'left',left:'right',right:'center'}[st.pos]||'center';keep();setText();ui()});
-$('fmt').addEventListener('click',()=>{if(recording)return;st.fmt=st.fmt==='v'?'h':'v';keep();sizeCanvas();ui()});
-$('flipCam').addEventListener('click',()=>{if(recording)return;st.cam=st.cam==='user'?'environment':'user';keep();ui();startCam()});
+$('fmt').addEventListener('click',()=>{if(recording)return;st.fmt=st.fmt==='v'?'h':'v';keep();sizeCanvas();ui();updQ();
+  if(native())toast(st.fmt==='v'?'Native mode follows the camera: hold the device upright for 9:16':'Native mode follows the camera: turn the device sideways for 16:9')});
+$('flipCam').addEventListener('click',()=>{if(recording){toast('Stop recording to switch cameras');return}st.cam=st.cam==='user'?'environment':'user';keep();ui();startCam()});
 $('retry').addEventListener('click',startCam);
 $('exit').addEventListener('click',closeTp);
 $('msgExit').addEventListener('click',closeTp);
@@ -480,8 +691,16 @@ $('save').addEventListener('click',async()=>{
   if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch(e){if(e.name!=='AbortError')toast('Could not open Share. Use Download file.')}}
   else{$('dl').click();toast('Downloading')}
 });
-addEventListener('keydown',e=>{if($('rec').hidden)return;if(e.key==='Escape'){closeTp();return}if(e.key===' '){e.preventDefault();toggleRec()}if(e.key==='ArrowUp')$('fast').click();if(e.key==='ArrowDown')$('slow').click()});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&recording)stopRec()});
+addEventListener('keydown',e=>{if($('rec').hidden||$('camDlg').open)return;if(e.key==='Escape'){closeTp();return}if(e.key===' '){e.preventDefault();toggleRec()}if(e.key==='ArrowUp')$('fast').click();if(e.key==='ArrowDown')$('slow').click()});
+// leaving the app mid-take: finish the file so nothing is lost; restart the camera on return
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){if(recording)stopRec();return}
+  if(!$('rec').hidden&&$('msg').hidden&&(!stream||stream.getVideoTracks()[0]?.readyState==='ended'))startCam();
+});
+addEventListener('pagehide',()=>{if(recording)stopRec()});
+addEventListener('beforeunload',e=>{if(recording||(blob&&!$('done').hidden)){e.preventDefault();e.returnValue=''}});
+const orient=()=>{if(recording&&native()&&(screen.orientation?.type||String(innerWidth>innerHeight))!==orientAtStart)toast('Keep the device in one orientation while recording')};
+screen.orientation?.addEventListener?.('change',orient);addEventListener('orientationchange',orient);
 
 fetch('reels.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{base=d;render()}).catch(()=>{$('list').innerHTML='<p class="empty">Could not load the videos. Check your connection and reload.</p>'});
 chips();stages();
