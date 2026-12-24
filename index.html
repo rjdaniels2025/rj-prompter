@@ -138,6 +138,7 @@ body.taping{overflow:hidden}
 .favb[aria-pressed=true],.st{color:#c9a227}
 .dtr{display:flex;align-items:center;gap:8px}
 .dfav{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:600;font-size:15px;color:var(--ink);display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 18px}.acts .btn{color:var(--ink);opacity:1;border-color:var(--line)}
 </style>
 </head>
 <body>
@@ -242,8 +243,9 @@ function detail(){
     <h2 class="banner">${esc(x.banner||x.title)}</h2>${x.event?`<p class="ev">${esc(x.event)}</p>`:''}
     <div class="stats">${st.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${l}</span></div>`).join('')}</div>
     ${x.script?'<button class="btn pri go-tp" type="button" id="openTp">Open teleprompter and record</button>':''}</div>
+  <div class="acts"><button class="btn" type="button" id="edit2">✎ Edit</button><button class="btn" type="button" id="del2">Delete</button></div>
   <div class="db">
-    <section><div class="sh"><h4>Script</h4><button class="btn" type="button" id="copy">Copy script</button></div>
+    <section><div class="sh"><h4>Script</h4><div class="row"><button class="btn" type="button" id="editS">Edit script</button><button class="btn" type="button" id="copy">Copy script</button></div></div>
       ${x.script?`<p class="script" id="scr">${esc(x.script)}</p>`:'<p class="ph s">No script yet. Add one with Edit.</p>'}</section>
     ${x.hack?`<section><div class="sh"><h4>The takeaway</h4></div><p class="hack">${esc(x.hack)}</p></section>`:''}
     ${x.cards?.length?`<section><div class="sh"><h4>On-screen cards and b-roll</h4></div><ul class="cards">${x.cards.map(c=>`<li><span>${esc(c.t)}</span><span>${esc(c.text)}</span></li>`).join('')}</ul></section>`:''}
@@ -267,7 +269,8 @@ $('list').addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if
 $('detail').addEventListener('click',e=>{
   const x=items.find(i=>i.id===sel);if(!x)return;
   if(e.target.closest('#fav')){toggleFav(x.id);return}
-  const id=e.target.id;
+  let id=e.target.id;if(id==='edit2')id='edit';if(id==='del2')id='del';
+  if(id==='editS'){openForm(x);setTimeout(()=>{const t=$('fS');t.focus();t.scrollIntoView({block:'center'})},60);return}
   if(id==='close'){$('detail').classList.remove('open');document.body.classList.remove('reading');const b=document.querySelector('.item[aria-current=true]');b?b.scrollIntoView({block:'center'}):scrollTo(0,0)}
   if(id==='copy'&&x.script)copy(x.script);
   if(id==='copyCap')copy(x.caption);
