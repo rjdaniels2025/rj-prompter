@@ -1,89 +1,35 @@
 [
  {
-  "title": "222 AI research notes just moved Bitcoin 5% in one day.",
-  "pillar": "btc",
-  "status": "Scripted",
-  "order": 1,
-  "length": "~52s",
-  "banner": "AI RESEARCH → BITCOIN +5%",
-  "event": "News from Dec 22–23, 2026.",
-  "hook": "222 AI research notes just moved Bitcoin 5% in one day.",
-  "script": "222 AI research notes just moved Bitcoin 5% in one day. I trade crypto, and this one was wild to watch. Anthropic, the company behind Claude, released 222 research notes written with its AI, all about protecting Bitcoin and Zcash from quantum computers. Bitcoin ran to around $47,000. Zcash ran even harder. Why would research move price? 'Cause fear of quantum computers cracking crypto has been hanging over the market all month. The worry is simple. A powerful enough quantum computer could, in theory, break the math that protects your coins. So when serious research on defending against that shows up, traders react. The lesson for me isn't about quantum. It's that in crypto, a headline can move price faster than any chart pattern. So I size my trades for the surprise, not just the setup. 'Cause if 222 research notes can move Bitcoin 5% in one day, anything can.",
-  "hack": "Headlines can move crypto faster than chart patterns, so size positions to survive surprises.",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "AI RESEARCH → BITCOIN +5%"
-   },
-   {
-    "t": "0:10",
-    "text": "222 NOTES ON QUANTUM DEFENSE"
-   },
-   {
-    "t": "0:20",
-    "text": "BTC ~$47K · ZCASH HIGHER"
-   },
-   {
-    "t": "0:31",
-    "text": "QUANTUM FEAR ALL MONTH"
-   },
-   {
-    "t": "0:41",
-    "text": "SIZE FOR THE SURPRISE"
-   }
-  ],
-  "notes": [
-   "Your seat: crypto trader who watched it happen.",
-   "Show the chart on screen.",
-   "No price predictions."
-  ],
-  "sources": [
-   {
-    "label": "BitPredict, Dec 23: Anthropic's Claude quantum notes spark Bitcoin, Zcash rally",
-    "url": "https://www.bitpredict.io/crypto-news/2026-12-23"
-   },
-   {
-    "label": "KuCoin, Dec 23: BTC rallies toward $50K before pullback",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
-   }
-  ],
-  "hookScore": "51",
-  "id": "news-ai-moved-btc"
- },
- {
-  "title": "Bitcoin jumped 5% and fear hit 10 out of 100. You're trading the wrong signal.",
+  "title": "Everyone's terrified of Bitcoin right now. I'm watching two things instead.",
   "pillar": "btc",
   "status": "Scripted",
   "order": 2,
-  "length": "~53s",
-  "banner": "BTC +5% · FEAR INDEX: 10",
+  "length": "~31s",
+  "banner": "EVERYONE'S TERRIFIED",
   "event": "News from Dec 22–23, 2026.",
-  "hook": "Bitcoin jumped 5% and fear hit 10 out of 100. You're trading the wrong signal.",
-  "script": "Bitcoin jumped 5% and fear hit 10 out of 100. You're trading the wrong signal. That's extreme fear, on a green day. And Bitcoin funds still saw money flowing out, even into the rally. So what's going on? After a brutal few months, people don't trust green candles anymore. Every bounce feels like a trap. So they sell into it. I trade crypto, and I've learned the fear index is a mood ring, not a signal. It tells you how people feel. It doesn't tell you what price does next. What I actually watch is behaviour. Is the candle closing strong? Is volume backing the move? If those line up, I pay attention. If they don't, I don't care how scared or excited anyone is. So the next time you see extreme fear or extreme greed, don't trade the feeling. 'Cause Bitcoin jumped 5% while fear hit 10, and the crowd was trading the wrong signal.",
+  "hook": "Everyone's terrified of Bitcoin right now. I'm watching two things instead.",
+  "script": "Everyone's terrified of Bitcoin right now. I'm watching two things instead. Bitcoin jumped 5% today, and the fear index sat at 10 out of 100. Extreme fear, on a green day. Funds even sold into the rally. I trade crypto, and I don't trade feelings. Fear tells you how people feel. It doesn't tell you where price goes. So I watch two things. Is the candle closing strong? Is volume backing it? That's it. So when everyone's terrified, stop asking how they feel. Watch what price is actually doing.",
   "hack": "Treat sentiment indexes as context, not signals, and trade on price behaviour like candle strength and volume.",
   "cards": [
    {
     "t": "0:00",
-    "text": "BTC +5% · FEAR INDEX: 10"
+    "text": "EVERYONE'S TERRIFIED"
    },
    {
-    "t": "0:10",
-    "text": "EXTREME FEAR ON A GREEN DAY"
+    "t": "0:07",
+    "text": "BTC +5% · FEAR: 10/100"
    },
    {
-    "t": "0:21",
-    "text": "FUNDS SOLD INTO THE RALLY"
+    "t": "0:15",
+    "text": "I DON'T TRADE FEELINGS"
    },
    {
-    "t": "0:31",
-    "text": "MOOD RING, NOT A SIGNAL"
-   },
-   {
-    "t": "0:42",
-    "text": "WATCH CANDLES + VOLUME"
+    "t": "0:23",
+    "text": "1. STRONG CLOSE · 2. VOLUME"
    }
   ],
   "notes": [
+   "Shape: Contrarian take.",
    "Your seat: what you actually watch as a trader.",
    "Great as a chart breakdown with your Volume Pane on screen.",
    "No predictions."
@@ -98,97 +44,40 @@
     "url": "https://www.bitpredict.io/crypto-news/2026-12-23"
    }
   ],
-  "hookScore": "73",
+  "hookScore": "60",
   "id": "news-fear-10"
  },
  {
-  "title": "AI fixed 21,000 bugs in 11 weeks. It's also stealing passwords.",
-  "pillar": "ai",
-  "status": "Scripted",
-  "order": 3,
-  "length": "~55s",
-  "banner": "AI = HACKER + SECURITY GUARD",
-  "event": "News from Dec 22–23, 2026.",
-  "hook": "AI fixed 21,000 bugs in 11 weeks. It's also stealing passwords.",
-  "script": "AI fixed 21,000 bugs in 11 weeks. It's also stealing passwords. Anthropic says its AI scanner has sent over 85,000 bug reports to open-source projects since October, and developers have patched more than 21,000. Same week, researchers found over 8,000 fake AI add-ons built to steal passwords. And a major software company shut down its cloud service to stop an attack it says used AI. Same technology. Opposite jobs. I've used AI to track down bugs in software I run for clients, so I've seen the good side firsthand. But the bad guys have the same superpower. So for your business, three rules. Only install AI tools and add-ons from sources you trust. Give every tool the least access it needs. And keep a human checking anything that touches money or customer data. 'Cause AI fixed 21,000 bugs in 11 weeks, and it's also stealing passwords. Protect yourself from both sides.",
-  "hack": "Install AI tools only from trusted sources, give each the least access it needs, and keep humans reviewing anything touching money or customer data.",
-  "cards": [
-   {
-    "t": "0:00",
-    "text": "AI = HACKER + SECURITY GUARD"
-   },
-   {
-    "t": "0:11",
-    "text": "85,000+ BUG REPORTS · 21,000+ FIXED"
-   },
-   {
-    "t": "0:22",
-    "text": "8,000+ FAKE AI ADD-ONS"
-   },
-   {
-    "t": "0:33",
-    "text": "CLOUD SERVICE SHUT DOWN"
-   },
-   {
-    "t": "0:44",
-    "text": "TRUSTED TOOLS · LEAST ACCESS · HUMAN CHECK"
-   }
-  ],
-  "notes": [
-   "Your seat: you've used AI to debug client software.",
-   "Combines the AI bug-fixing and AI attack stories."
-  ],
-  "sources": [
-   {
-    "label": "AI Weekly, Dec 23: Claude scanner, 85,077 reports, 21,337 patched",
-    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
-   },
-   {
-    "label": "AI Weekly, Dec 22: JFrog finds 8,000+ malicious agent skills",
-    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
-   },
-   {
-    "label": "Security Boulevard, Dec 22: Ivanti suspends cloud ITSM after AI-assisted attack",
-    "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-22-2026/"
-   }
-  ],
-  "hookScore": "49",
-  "id": "news-ai-hacker-guard"
- },
- {
-  "title": "Stop showing message previews on your lock screen. A lawsuit says Meta's AI read them.",
+  "title": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen.",
   "pillar": "ai",
   "status": "Scripted",
   "order": 4,
-  "length": "~57s",
-  "banner": "META'S AI READ HIS MESSAGES?",
+  "length": "~24s",
+  "banner": "META'S AI READ HIS LOCK SCREEN?",
   "event": "News from Dec 22–23, 2026.",
-  "hook": "Stop showing message previews on your lock screen. A lawsuit says Meta's AI read them.",
-  "script": "Stop showing message previews on your lock screen. A lawsuit says Meta's AI read them. Last week, a California man filed a class action against Meta. He claims its AI assistant, Muse, got into his Signal messages, his health records and his financial accounts without permission. How? The lawsuit says it read the message previews that pop up in his phone's notifications. Signal's encryption wasn't broken. The text was just sitting on the screen. These are allegations. Nothing's been proven in court, and Meta disputes it. But I connect AI to my own email, texts and CRM, so I know how much access these tools ask for. So do this right now. I'll show you on my phone. Go to your notification settings and hide message previews on your lock screen. Then check which apps have notification access. If you don't know why it needs it, turn it off. So stop showing message previews on your lock screen. Your phone shows more than you think.",
+  "hook": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen.",
+  "script": "A lawsuit says Meta's AI read a man's private messages, right off his lock screen. It didn't break any encryption. It just read his notifications. Those little previews. Meta disputes it, and nothing's proven yet. But I'm turning this off right now. Watch. Settings. Notifications. Show previews. Never. Then check which apps can read your notifications. Don't know why one needs it? Off. Encryption protects your messages. Your lock screen doesn't.",
   "hack": "Hide message previews on the lock screen and remove notification access from apps that don't need it.",
   "cards": [
    {
     "t": "0:00",
-    "text": "META'S AI READ HIS MESSAGES?"
+    "text": "META'S AI READ HIS LOCK SCREEN?"
    },
    {
-    "t": "0:11",
-    "text": "VIA NOTIFICATION PREVIEWS"
+    "t": "0:06",
+    "text": "NOT HACKED. JUST PREVIEWS."
    },
    {
-    "t": "0:22",
-    "text": "ALLEGATIONS · META DISPUTES"
+    "t": "0:12",
+    "text": "ALLEGED · META DISPUTES"
    },
    {
-    "t": "0:34",
-    "text": "HIDE PREVIEWS"
-   },
-   {
-    "t": "0:45",
-    "text": "CHECK NOTIFICATION ACCESS"
+    "t": "0:18",
+    "text": "SHOW PREVIEWS → NEVER"
    }
   ],
   "notes": [
+   "Shape: Reveal plus a live demo.",
    "Your seat: you connect AI to your own business tools.",
    "Film the settings change as a phone screen recording."
   ],
@@ -202,43 +91,44 @@
     "url": "https://www.aichatdaily.com/ai-security/meta-sued-over-claims-muse-ai-agent-read"
    }
   ],
-  "hookScore": "70",
+  "hookScore": "34",
   "id": "news-ai-reads-notifications"
  },
  {
-  "title": "AI can't fix your pipes. That's why 1.7 million trade jobs open every year.",
+  "title": "Electricians are making over $200,000 off the AI boom, and AI can't replace them.",
   "pillar": "biz",
   "status": "Scripted",
   "order": 5,
-  "length": "~55s",
-  "banner": "AI CAN'T FIX YOUR PIPES",
+  "length": "~33s",
+  "banner": "$200K+ ELECTRICIANS",
   "event": "News from Dec 22–23, 2026.",
-  "hook": "AI can't fix your pipes. That's why 1.7 million trade jobs open every year.",
-  "script": "AI can't fix your pipes. That's why 1.7 million trade jobs open every year. That's the U.S. projection through 2035, partly from all the data centers being built for AI. Some electricians on those data center sites are making over $200,000 a year. But the real money isn't just in the job. It's in owning the business. A great plumber with no marketing stays busy. A great plumber with a lead system grows a company. I run Facebook ads that bring in leads for about $6 each in my own business. That same playbook works for an electrician, a roofer, or an HVAC company. A proven script. A simple ad. And calling every lead back fast. If you're in the trades, you have one of the most AI-proof skills there is. Add marketing, and you have a business. 'Cause AI can't fix your pipes, and the people who can are about to get very busy.",
+  "hook": "Electricians are making over $200,000 off the AI boom, and AI can't replace them.",
+  "script": "Electricians are making over $200,000 off the AI boom, and AI can't replace them. Every AI company needs data centers. Every data center needs electricians. About 1.7 million trade jobs open up every year in the U.S. But the people who'll really win won't just do the work. They'll own the business. I get leads for my business for about $6 each. That same playbook works for a plumber or an electrician. AI can write code. It can't wire a building. And the people who can are about to get very busy.",
   "hack": "Tradespeople can turn an AI-proof skill into a growing business by adding a simple lead system: proven script, simple ads, fast callbacks.",
   "cards": [
    {
     "t": "0:00",
-    "text": "AI CAN'T FIX YOUR PIPES"
+    "text": "$200K+ ELECTRICIANS"
    },
    {
-    "t": "0:11",
-    "text": "1.7M TRADE OPENINGS A YEAR (US)"
+    "t": "0:06",
+    "text": "AI NEEDS DATA CENTERS"
    },
    {
-    "t": "0:22",
-    "text": "DATA CENTER ELECTRICIANS: $200K+"
+    "t": "0:13",
+    "text": "1.7M TRADE JOBS A YEAR (US)"
    },
    {
-    "t": "0:33",
-    "text": "SKILL + MARKETING = BUSINESS"
+    "t": "0:19",
+    "text": "OWN THE BUSINESS"
    },
    {
-    "t": "0:44",
-    "text": "SCRIPT · AD · FAST CALLBACK"
+    "t": "0:26",
+    "text": "$6 LEADS WORK HERE TOO"
    }
   ],
   "notes": [
+   "Shape: Trend money story.",
    "Your seat: you run a lead-gen business and know the playbook.",
    "US figures; say so on camera if asked."
   ],
@@ -248,19 +138,19 @@
     "url": "https://fortune.com/2026/09/30/carhartt-ceo-linda-hubbard-skilled-trades-shortage-six-figure-career-opportunities-for-gen-z-plumbers-electricans-technicans/"
    }
   ],
-  "hookScore": "73",
+  "hookScore": "56",
   "id": "news-trades-boom"
  },
  {
-  "title": "OpenAI is coming to Toronto with jobs paying up to $330K. Your business can't ignore this.",
+  "title": "OpenAI just moved into my city, with jobs paying up to $330,000.",
   "pillar": "ai",
   "status": "Scripted",
   "order": 6,
-  "length": "~49s",
+  "length": "~26s",
   "banner": "OPENAI → TORONTO",
   "event": "News from Dec 22–23, 2026.",
-  "hook": "OpenAI is coming to Toronto with jobs paying up to $330K. Your business can't ignore this.",
-  "script": "OpenAI is coming to Toronto with jobs paying up to $330K. Your business can't ignore this. The company behind ChatGPT is opening an office here, in my city, and some roles pay two to three hundred thousand a year. That's huge for Canadian tech talent that usually has to move to the U.S. to get paid like that. But experts are divided. The big question is digital sovereignty. Who controls the AI, and the data, that Canadians and Canadian businesses rely on? For business owners here, this is a signal. AI isn't some Silicon Valley thing anymore. It's setting up shop down the street. Learn to use it now, or end up competing against it. So whatever you think about OpenAI, start using AI in your business this month. 'Cause OpenAI is coming to Toronto, and your business can't ignore it.",
+  "hook": "OpenAI just moved into my city, with jobs paying up to $330,000.",
+  "script": "OpenAI just moved into my city, with jobs paying up to $330,000. For Canadian tech talent, that's huge. You don't have to move to San Francisco anymore. But there's a catch people are fighting about. Who controls the AI that Canadian businesses run on? My take? Whoever controls it, the businesses that learn it first win. AI isn't coming. It just moved in down the street. So start using it this month, before your competitor does.",
   "hack": "AI is arriving locally; Canadian business owners should start using AI in their operations now.",
   "cards": [
    {
@@ -268,23 +158,20 @@
     "text": "OPENAI → TORONTO"
    },
    {
-    "t": "0:09",
-    "text": "TORONTO ROLES: $200K–$330K CAD"
+    "t": "0:06",
+    "text": "JOBS UP TO $330K"
+   },
+   {
+    "t": "0:13",
+    "text": "WHO CONTROLS IT?"
    },
    {
     "t": "0:19",
-    "text": "WHO CONTROLS CANADA'S AI?"
-   },
-   {
-    "t": "0:29",
-    "text": "AI IS DOWN THE STREET"
-   },
-   {
-    "t": "0:39",
-    "text": "START USING IT THIS MONTH"
+    "text": "LEARN IT FIRST, WIN"
    }
   ],
   "notes": [
+   "Shape: Hot take, local.",
    "Your seat: Toronto business owner.",
    "Film it on location downtown if you can."
   ],
@@ -298,7 +185,7 @@
     "url": "https://ca.indeed.com/q-openai-jobs.html"
    }
   ],
-  "hookScore": "62",
+  "hookScore": "57",
   "id": "news-openai-toronto"
  }
 ]
