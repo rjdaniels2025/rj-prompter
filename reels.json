@@ -1067,5 +1067,168 @@
    }
   ],
   "id": "tool-shopify-shell"
+ },
+ {
+  "title": "You can now show ChatGPT your screen, and it'll talk you through anything, out loud.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 24,
+  "length": "~61s",
+  "banner": "CHATGPT CAN SEE YOUR SCREEN NOW",
+  "subline": "(and talks you through it)",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "You can now show ChatGPT your screen, and it'll talk you through anything, out loud.",
+  "script": "You can now show ChatGPT your screen, and it'll talk you through anything, out loud. OpenAI just released a new voice model that can watch your camera or your phone screen while it talks to you. Not after. While. So instead of typing out a problem, you just show it. For a business owner, that's huge. Three ways to use it this week. One. Open your ads manager, share your screen, and ask it to explain every setting before you spend a dollar. Two. Point your camera at a supplier invoice in another language, and have it translate it on the spot. Three. Stuck setting up an app? Share your screen and let it walk you through, step by step. It's on paid plans, in the ChatGPT app on iPhone and Android, and it's rolling out gradually. The camera only turns on when you turn it on. One rule. Never share a screen with passwords or bank details showing. What would you show it first? Tell me in the comments. 'Cause ChatGPT can see your screen now. Use it.",
+  "hack": "Use live screen sharing to get walked through ad settings, app setup and foreign-language documents, and never share screens showing passwords or bank details.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "CHATGPT CAN SEE YOUR SCREEN NOW"
+   },
+   {
+    "t": "0:10",
+    "text": "LISTENS + WATCHES + TALKS"
+   },
+   {
+    "t": "0:20",
+    "text": "ADS MANAGER WALKTHROUGH"
+   },
+   {
+    "t": "0:30",
+    "text": "TRANSLATE AN INVOICE"
+   },
+   {
+    "t": "0:40",
+    "text": "NO PASSWORDS ON SCREEN"
+   },
+   {
+    "t": "0:50",
+    "text": "WHAT WOULD YOU SHOW IT? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: CHATGPT CAN SEE YOUR SCREEN NOW · small line under it: (and talks you through it). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: SHOW CHATGPT ANY PROBLEM. IT TALKS BACK.",
+   "Series: New Tool, Real Test. Launched Dec 18 (GPT-Live-1.2).",
+   "Film it live: share your Ads Manager screen and let it explain one setting."
+  ],
+  "sources": [
+   {
+    "label": "MacRumors, Dec 18: ChatGPT Voice live video and screen sharing; useful for step-by-step guidance and translating text",
+    "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+   },
+   {
+    "label": "Switching to Mac: available to Plus, Pro, Business and Enterprise on iOS/Android, gradual rollout; camera only on when you turn it on",
+    "url": "https://www.switchingtomac.com/chatgpt-voice-gpt-live-video-screen-sharing-iphone/"
+   }
+  ],
+  "id": "tool-chatgpt-sees-screen"
+ },
+ {
+  "title": "AI can now interview 100 of your customers this week, without you booking a single call.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 25,
+  "length": "~60s",
+  "banner": "AI INTERVIEWS 100 CUSTOMERS FOR YOU",
+  "subline": "(without one booked call)",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "AI can now interview 100 of your customers this week, without you booking a single call.",
+  "script": "AI can now interview 100 of your customers this week, without you booking a single call. A tool called Koji just launched with that exact promise. You tell it what you want to learn. It writes the questions, finds people to talk to, and interviews them by voice, chat or phone. Then it hands you the patterns. Why does that matter? 'Cause most business owners guess. They guess the price. They guess the offer. They build first, and ask later. So before you spend money on your next idea, ask three questions. One. What would you pay for this? Two. What would stop you from buying? Three. What are you using right now instead? Not ready for a new tool? Do it the free way. Text ten past customers those same three questions. Their answers will tell you more than any guess. Build what they ask for. Not what you assume. Would you let AI interview your customers? Tell me in the comments. 'Cause AI can interview 100 customers for you now. Stop guessing.",
+  "hack": "Before spending on a new idea, ask customers what they'd pay, what would stop them buying, and what they use now; AI tools can run those interviews at scale, or text ten past customers for free.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI INTERVIEWS 100 CUSTOMERS FOR YOU"
+   },
+   {
+    "t": "0:10",
+    "text": "IT WRITES · RECRUITS · INTERVIEWS"
+   },
+   {
+    "t": "0:20",
+    "text": "WHAT WOULD YOU PAY?"
+   },
+   {
+    "t": "0:30",
+    "text": "WHAT WOULD STOP YOU?"
+   },
+   {
+    "t": "0:40",
+    "text": "WHAT DO YOU USE NOW?"
+   },
+   {
+    "t": "0:50",
+    "text": "WOULD YOU LET AI ASK? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AI INTERVIEWS 100 CUSTOMERS FOR YOU · small line under it: (without one booked call). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: STOP GUESSING WHAT CUSTOMERS WANT",
+   "Series: New Tool, Real Test. Koji's Product Hunt launch around Dec 21.",
+   "Don't quote Koji's prices on camera; the sources disagree."
+  ],
+  "sources": [
+   {
+    "label": "ChatGate: Koji's launch promised 'Talk to 100 customers this week without booking one call'",
+    "url": "https://chatgate.ai/post/koji"
+   },
+   {
+    "label": "Complete AI Training: Koji writes the study, recruits participants, interviews by voice, chat or phone",
+    "url": "https://completeaitraining.com/ai-tools/koji/"
+   }
+  ],
+  "id": "tool-ai-100-interviews"
+ },
+ {
+  "title": "Chipotle just let AI decide how much food 4,200 restaurants make.",
+  "series": "Who's Getting Rich Off AI",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 26,
+  "length": "~62s",
+  "banner": "AI DECIDES CHIPOTLE'S FOOD NOW",
+  "subline": "(across 4,200 kitchens)",
+  "event": "Series: Who's Getting Rich Off AI.",
+  "hook": "Chipotle just let AI decide how much food 4,200 restaurants make.",
+  "script": "Chipotle just let AI decide how much food 4,200 restaurants make. The company rolled out an AI tool across its kitchens that calculates how much food each location should prepare. Think about why. Make too much, and you throw money in the trash. Make too little, and customers walk out. Now, you don't need Chipotle's budget to do a small version of this. Step one. Export a year of sales from your point-of-sale system or your online store. Step two. Give it to AI, and ask it to forecast next month, week by week. Step three. Ask it to flag your slowest and busiest days, and look for patterns like holidays or promos. Then use it. Order less before slow weeks. Staff up before busy ones. Run a promo on your slowest day. Restaurant, retail, salon, it works the same. Your sales history already knows what's coming. You just have to ask it. What would you forecast first? Tell me in the comments. 'Cause AI decides how much food Chipotle makes now. Let it help you too.",
+  "hack": "Export a year of sales, have AI forecast next month week by week and flag slow and busy days, then order, staff and promote around it.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI DECIDES CHIPOTLE'S FOOD NOW"
+   },
+   {
+    "t": "0:12",
+    "text": "4,200 KITCHENS"
+   },
+   {
+    "t": "0:24",
+    "text": "TOO MUCH = WASTE · TOO LITTLE = LOST SALES"
+   },
+   {
+    "t": "0:37",
+    "text": "1 YEAR OF SALES → FORECAST"
+   },
+   {
+    "t": "0:49",
+    "text": "WHAT WOULD YOU FORECAST? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AI DECIDES CHIPOTLE'S FOOD NOW · small line under it: (across 4,200 kitchens). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: CHIPOTLE'S KITCHENS RUN ON AI NOW",
+   "Series: big brand → small business. Reported Dec 27.",
+   "Screen-record step two with a sample sales export (no real customer data)."
+  ],
+  "sources": [
+   {
+    "label": "Rio Rundown, Dec 27: Chipotle deployed an AI tool across 4,200 kitchens to calculate how much food each location should prepare",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-27-2026-ai-safety-and"
+   }
+  ],
+  "id": "news-chipotle-ai-forecast"
  }
 ]
