@@ -1230,5 +1230,124 @@
    }
   ],
   "id": "news-chipotle-ai-forecast"
+ },
+ {
+  "title": "AI shoppers doubled in just three weeks.",
+  "series": "Who's Getting Rich Off AI",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 27,
+  "length": "~63s",
+  "banner": "AI SHOPPERS DOUBLED IN 3 WEEKS",
+  "subline": "(is your store ready?)",
+  "event": "Series: Who's Getting Rich Off AI.",
+  "hook": "AI shoppers doubled in just three weeks.",
+  "script": "AI shoppers doubled in just three weeks. And most online stores aren't ready for them. Microsoft looked at website traffic and found weekly visits from AI agents nearly doubled in three weeks, to almost 2 million. Not people. Assistants, shopping for people. And AI doesn't care about your pretty photos. It reads. So if your product page is vague, it moves on to a store that isn't. Three fixes. One. Product titles that say exactly what it is. Size, material, who it's for. Two. Put the full details in text. Specs, dimensions, what's included. Three. Spell out shipping and returns in plain words, right on the page. And if you're on Shopify or WooCommerce, Microsoft has a free AI shopping assistant in beta, called Brand Agents. It answers shoppers using your real catalog, and eligible stores can show up when people ask Copilot and Bing for recommendations. It's in beta, so you may have to join a waitlist. Is your store ready for AI shoppers? Tell me in the comments. 'Cause AI shoppers doubled in three weeks. Make sure they can read you.",
+  "hack": "Make product pages readable for AI: exact titles, full specs in text, plain shipping and return policies; consider a free AI shopping assistant if you're on Shopify or WooCommerce.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI SHOPPERS DOUBLED IN 3 WEEKS"
+   },
+   {
+    "t": "0:10",
+    "text": "~2 MILLION AI VISITS A WEEK"
+   },
+   {
+    "t": "0:21",
+    "text": "AI READS. IT DOESN'T LOOK."
+   },
+   {
+    "t": "0:31",
+    "text": "TITLES · SPECS · POLICIES"
+   },
+   {
+    "t": "0:42",
+    "text": "FREE IN BETA: BRAND AGENTS"
+   },
+   {
+    "t": "0:52",
+    "text": "IS YOUR STORE READY? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AI SHOPPERS DOUBLED IN 3 WEEKS · small line under it: (is your store ready?). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: AI IS SHOPPING YOUR STORE RIGHT NOW",
+   "Series: e-commerce + AI. Microsoft Clarity analysis, reported around Dec 21.",
+   "Screen-record a vague product title vs. a clear one."
+  ],
+  "sources": [
+   {
+    "label": "Microsoft Clarity blog: AI agent sessions nearly doubled in three weeks to almost 2 million; Brand Agents grounded in your catalog and policies; eligible Shopify/WooCommerce products can appear in Copilot, Bing, MSN",
+    "url": "https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/"
+   },
+   {
+    "label": "Microsoft Clarity: Brand Agent is currently free during beta",
+    "url": "https://clarity.microsoft.com/blog/why-ecommerce-stores-need-brand-agents/"
+   },
+   {
+    "label": "Microsoft Learn: Brand agents in beta, waitlist",
+    "url": "https://learn.microsoft.com/en-us/clarity/brand-agents/installation/shopify-install-guide"
+   }
+  ],
+  "id": "ecom-ai-shoppers"
+ },
+ {
+  "title": "Google's AI will now compare your competitors' prices and reviews for you.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 28,
+  "length": "~59s",
+  "banner": "GOOGLE'S AI CHECKS YOUR COMPETITORS NOW",
+  "subline": "(prices + reviews)",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "Google's AI will now compare your competitors' prices and reviews for you.",
+  "script": "Google's AI will now compare your competitors' prices and reviews for you. Google just added plugins to the Gemini app, and one of them is called Business. It can compare prices and reviews, help you prep for meetings, and analyze your business results. So let's use it for a ten-minute competitor check. Step one. Pick your three closest competitors. Not the giants. The ones your customers actually compare you to. Step two. Have it compare their prices and reviews, side by side with yours. Step three. Ask the most important question. What do their customers complain about the most? Slow replies. Hidden fees. Bad follow-up. Whatever it is, that's your next ad. They're slow? You're fast. They hide fees? You show yours up front. One rule. Check what it finds before you post anything. Never make a claim about a competitor you can't back up. What would you want to know about your competitors? Tell me in the comments. 'Cause Google's AI checks your competitors now. Use what it finds.",
+  "hack": "Compare your three closest competitors' prices and reviews, find their most common complaint, and turn your strength there into your next ad, verifying every claim first.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "GOOGLE'S AI CHECKS YOUR COMPETITORS NOW"
+   },
+   {
+    "t": "0:09",
+    "text": "GEMINI'S NEW BUSINESS PLUGIN"
+   },
+   {
+    "t": "0:19",
+    "text": "3 CLOSEST COMPETITORS"
+   },
+   {
+    "t": "0:29",
+    "text": "WHAT DO THEIR CUSTOMERS HATE?"
+   },
+   {
+    "t": "0:39",
+    "text": "THAT'S YOUR NEXT AD"
+   },
+   {
+    "t": "0:49",
+    "text": "WHAT WOULD YOU CHECK? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: GOOGLE'S AI CHECKS YOUR COMPETITORS NOW · small line under it: (prices + reviews). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: FIND YOUR COMPETITOR'S WEAKNESS IN 10 MINUTES",
+   "Series: New Tool, Real Test. Released Dec 10.",
+   "Check you have the Business plugin in your Gemini app before filming; access may depend on your account.",
+   "Blur competitor names on screen if you film with real ones."
+  ],
+  "sources": [
+   {
+    "label": "Lilach Bullock, AI News This Week for Small Business (Dec 13): Gemini Business plugin compares prices and reviews, preps meetings, analyses business results",
+    "url": "https://www.lilachbullock.com/ai-news-this-week-for-small-business-13-december-2026/"
+   },
+   {
+    "label": "Escola Algoritmo X, Dec 11: Google released Gemini app plugins on Dec 10; Business plugin compares competitor prices",
+    "url": "https://bigdatauniversity.com.br/plugins-do-gemini-business-compara-concorrentes/"
+   }
+  ],
+  "id": "tool-gemini-competitors"
  }
 ]
