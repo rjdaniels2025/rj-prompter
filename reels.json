@@ -959,5 +959,113 @@
   ],
   "subline": "(yes, the wedding AI 💍)",
   "id": "ent-agents-internet"
+ },
+ {
+  "title": "ChatGPT can now email your suppliers, collect their quotes, and line them up side by side.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 22,
+  "length": "~58s",
+  "banner": "AI CHASES YOUR SUPPLIERS NOW",
+  "subline": "(and lines up the quotes)",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "ChatGPT can now email your suppliers, collect their quotes, and line them up side by side.",
+  "script": "ChatGPT can now email your suppliers, collect their quotes, and line them up side by side. It's a new feature in ChatGPT's personal assistant on paid plans. And if you buy anything for your business, it saves hours. You know how quotes usually go. One supplier answers tomorrow. One buries the price on page four. One never answers. Now you can hand that to AI. Just do it right. Step one. Write a short brief. What you need, how many, when you need it, and your budget. Step two. Send that exact same brief to at least three suppliers. Same brief means a fair comparison. Step three. Ask for a table. Price, delivery time, payment terms, and anything hidden, like shipping or setup fees. And one rule. Read every email before it goes out under your name. You're still the one making the deal. What would you have AI get quotes on first? Tell me in the comments. 'Cause AI chases your suppliers now. You just pick the winner.",
+  "hack": "Write one brief, send it to at least three suppliers, have AI compare price, delivery, terms and hidden fees in a table, and review every email before it goes out.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI CHASES YOUR SUPPLIERS NOW"
+   },
+   {
+    "t": "0:11",
+    "text": "1 BRIEF → 3 SUPPLIERS"
+   },
+   {
+    "t": "0:23",
+    "text": "PRICE · DELIVERY · TERMS · FEES"
+   },
+   {
+    "t": "0:34",
+    "text": "READ BEFORE IT SENDS"
+   },
+   {
+    "t": "0:46",
+    "text": "WHAT WOULD YOU QUOTE? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AI CHASES YOUR SUPPLIERS NOW · small line under it: (and lines up the quotes). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: STOP CHASING QUOTES. AI DOES IT.",
+   "Series: New Tool, Real Test.",
+   "Best as a screen recording: the brief, then the comparison table.",
+   "Feature lives in ChatGPT's personal assistant (\"dots\"); check your plan shows it before filming."
+  ],
+  "sources": [
+   {
+    "label": "Lilach Bullock, AI News This Week for Small Business (Dec 20): ChatGPT's personal assistant can email suppliers and compare their quotes",
+    "url": "https://www.lilachbullock.com/ai-news-this-week-for-small-business-20-december-2026/"
+   },
+   {
+    "label": "Elite Growth Marketing (early Dec): ChatGPT's assistant opened to Plus, Pro, Business and Enterprise users",
+    "url": "https://www.elitegrowthmarketing.com/blog/new-ai-tools-december-2026"
+   }
+  ],
+  "id": "tool-ai-supplier-quotes"
+ },
+ {
+  "title": "Shopify just launched AI that builds custom software for your store, without hiring a developer.",
+  "series": "New Tool, Real Test",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 23,
+  "length": "~66s",
+  "banner": "SHOPIFY'S AI BUILDS YOUR APPS NOW",
+  "subline": "(no developer)",
+  "event": "Series: New Tool, Real Test.",
+  "hook": "Shopify just launched AI that builds custom software for your store, without hiring a developer.",
+  "script": "Shopify just launched AI that builds custom software for your store, without hiring a developer. It's called Shell. It's an experimental app where AI agents build custom tools for merchants. And that's a bigger deal than it sounds. Most store owners pay every month for a stack of apps that each do one small thing. Or they pay a developer thousands for something custom. Now you can describe what you want, and let AI build it. So what should you ask for first? The boring stuff that costs you money. One. A low-stock alert, so your best sellers never sell out. Two. A reward that kicks in automatically for repeat buyers. Three. A simple dashboard of your top customers, so you know exactly who to take care of. Keep it small. One tool at a time. And test it before a single customer sees it. It's still experimental, and availability depends on your plan and region. So check if you have it, and start with something that can't break your checkout. What would you build for your store? Tell me in the comments. 'Cause Shopify's AI builds your apps now. No developer.",
+  "hack": "Use AI app builders for small, low-risk tools first (stock alerts, repeat-buyer rewards, a top-customer dashboard), one at a time, tested before customers see them.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "SHOPIFY'S AI BUILDS YOUR APPS NOW"
+   },
+   {
+    "t": "0:11",
+    "text": "IT'S CALLED SHELL"
+   },
+   {
+    "t": "0:22",
+    "text": "LOW-STOCK ALERT"
+   },
+   {
+    "t": "0:33",
+    "text": "REPEAT-BUYER REWARD"
+   },
+   {
+    "t": "0:44",
+    "text": "TOP-CUSTOMER DASHBOARD"
+   },
+   {
+    "t": "0:55",
+    "text": "WHAT WOULD YOU BUILD? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: SHOPIFY'S AI BUILDS YOUR APPS NOW · small line under it: (no developer). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: FIRE HALF YOUR SHOPIFY APPS?",
+   "Series: New Tool, Real Test. Launched around Dec 22.",
+   "Audience: e-commerce owners. Experimental; plan and region dependent, so the script says so.",
+   "The three builds are suggestions, not things Shopify has confirmed Shell does. Test one before filming if you can."
+  ],
+  "sources": [
+   {
+    "label": "Practical Ecommerce, New Ecommerce Tools (Dec 22): Shopify launches Shell, an experimental app using AI agents to build custom software for merchants; availability varies by plan and region",
+    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-22-2026"
+   }
+  ],
+  "id": "tool-shopify-shell"
  }
 ]
