@@ -1521,5 +1521,132 @@
    }
   ],
   "id": "ecom-amazon-gets-paid"
+ },
+ {
+  "title": "One of the biggest AI apps quietly checked over 130 details about users' computers.",
+  "series": "AI Just Did What?",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 32,
+  "length": "~65s",
+  "banner": "AN AI APP QUIETLY SCANNED USERS' COMPUTERS",
+  "subline": "(then apologized)",
+  "event": "Series: AI Just Did What?.",
+  "hook": "One of the biggest AI apps quietly checked over 130 details about users' computers.",
+  "script": "One of the biggest AI apps quietly checked over 130 details about users' computers. Then it got caught. It was Claude, made by Anthropic. Users found a hidden, encrypted check inside the desktop app. It collected things like hardware identifiers, and whether you were using a VPN. Anthropic says it was an anti-fraud test, to catch people reselling accounts, and that it never read anyone's chats. It ran for about two weeks, on fewer than 10% of desktop accounts. Anthropic apologized, turned it off, and says it's deleting the data. But the lesson isn't about one company. It's about every app you trust with your business. So take sixty seconds and do this. One. Check what your AI apps can access. Camera, files, contacts. Turn off what they don't need. Two. Find the setting about using your chats to improve their models, and decide if you're okay with it. Three. Never paste in client details, passwords or account numbers. Assume anything you type could be seen. When did you last check your app permissions? Tell me in the comments. 'Cause an AI app quietly scanned users' computers. Check yours.",
+  "hack": "Check what AI apps can access, review whether your chats train their models, and never paste client data, passwords or account numbers.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AN AI APP QUIETLY SCANNED USERS' COMPUTERS"
+   },
+   {
+    "t": "0:10",
+    "text": "130+ DEVICE DETAILS"
+   },
+   {
+    "t": "0:21",
+    "text": "\"ANTI-FRAUD TEST\" · CHATS NOT READ"
+   },
+   {
+    "t": "0:32",
+    "text": "APOLOGIZED · TURNED OFF · DELETING"
+   },
+   {
+    "t": "0:43",
+    "text": "CHECK PERMISSIONS · TRAINING · WHAT YOU PASTE"
+   },
+   {
+    "t": "0:54",
+    "text": "WHEN DID YOU LAST CHECK? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AN AI APP QUIETLY SCANNED USERS' COMPUTERS · small line under it: (then apologized). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: YOUR AI APP MIGHT KNOW YOUR COMPUTER",
+   "Reported Dec 29. Keep it fair: Anthropic says chats weren't read, under 10% of desktop accounts, Dec 15–27, data being deleted. The script includes all of that.",
+   "Screen-record your own phone's app permission screen for the steps.",
+   "Disclosure for you: Claude is made by Anthropic, the company behind the assistant that wrote this script."
+  ],
+  "sources": [
+   {
+    "label": "CyberScoop: Anthropic removed an encrypted 'system fingerprinting' module and apologized; collected over 130 device data points without upfront disclosure",
+    "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+   },
+   {
+    "label": "Daily Pioneer: test ran Dec 15–27 on fewer than 10% of Free, Pro, Max and Ultra desktop accounts; did not read chats; data being deleted",
+    "url": "https://dailypioneer.com/amp/story/technology/anthropic-removes-hidden-device-check-from-claude-desktop-apologises"
+   },
+   {
+    "label": "TMCnet: hardware identifiers, antivirus settings, VPN connection; Anthropic apologized",
+    "url": "https://insight.tmcnet.com/insight/hidden-claude-device-check-prompts-anthropic-apology-50a877"
+   }
+  ],
+  "id": "privacy-ai-app-scan"
+ },
+ {
+  "title": "Someone anonymously posted 18 million lines of code that may solve a huge piece of math's grand unified theory.",
+  "series": "AI Just Did What?",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 33,
+  "length": "~57s",
+  "banner": "AI CRACKED MATH'S 'THEORY OF EVERYTHING'?",
+  "subline": "(18 million lines. anonymous.)",
+  "event": "Series: AI Just Did What?.",
+  "hook": "Someone anonymously posted 18 million lines of code that may solve a huge piece of math's grand unified theory.",
+  "script": "Someone anonymously posted 18 million lines of code that may solve a huge piece of math's grand unified theory. Using AI. No name. Just the word anonymous, and two dates. Christmas 1966, to Christmas 2026. It's a claimed proof of part of the Langlands program, ideas from the 1960s that mathematicians call math's grand unified theory. It's written in a language a computer can check step by step. And an MIT mathematician checking it has found nothing wrong so far. Now, it's not confirmed. Experts still have to decide if it really proves what it claims. But think about what that means for you. If AI can help crack problems that stumped the smartest people alive for 60 years, the problems in your business aren't too hard for it. Your pricing. Your follow-ups. The question is whether you've actually asked it. What problem would you hand AI first? Tell me in the comments. 'Cause AI may have cracked math's theory of everything. Your problems are next.",
+  "hack": "If AI can help with problems that stumped experts for decades, start handing it the real problems in your business, like pricing, follow-ups and scheduling.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "AI CRACKED MATH'S 'THEORY OF EVERYTHING'?"
+   },
+   {
+    "t": "0:09",
+    "text": "18 MILLION LINES · ANONYMOUS"
+   },
+   {
+    "t": "0:19",
+    "text": "1966 → 2026"
+   },
+   {
+    "t": "0:28",
+    "text": "NO ERRORS FOUND (SO FAR)"
+   },
+   {
+    "t": "0:38",
+    "text": "NOT CONFIRMED YET"
+   },
+   {
+    "t": "0:47",
+    "text": "WHAT WOULD YOU HAND AI? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: AI CRACKED MATH'S 'THEORY OF EVERYTHING'? · small line under it: (18 million lines. anonymous.). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: 18 MILLION LINES. NO NAME. MATH SOLVED?",
+   "Posted Dec 29. Always say 'may' and 'claimed': it's still being checked.",
+   "Don't name a suspected author on camera; it's only social-media speculation."
+  ],
+  "sources": [
+   {
+    "label": "Scientific American: anonymous GitHub user who used AI posted a claimed proof of a swath of the Langlands program; results 'dropping almost weekly'",
+    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+   },
+   {
+    "label": "The Decoder, Dec 29: 18 million lines of code, nearly 100 GB; Langlands dates to the 1960s",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+   },
+   {
+    "label": "Coruzant: posted Dec 29; README signed 'anonymous' with dates 12/25/66 to 12/25/26",
+    "url": "https://coruzant.com/news/langlands-program-anonymous-ai-assisted-proof/"
+   },
+   {
+    "label": "Arageek: MIT's Andrew Sutherland checking it, no errors found so far",
+    "url": "https://www.arageek.com/en/anonymous-ai-assisted-proof-claims-a-major-step-in-maths-langlands-program"
+   }
+  ],
+  "id": "ent-ai-math-langlands"
  }
 ]
