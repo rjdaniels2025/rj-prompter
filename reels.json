@@ -1349,5 +1349,177 @@
    }
   ],
   "id": "tool-gemini-competitors"
+ },
+ {
+  "title": "On January 1st, some of Google's AI doubles in price overnight.",
+  "series": "AI Just Did What?",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 29,
+  "length": "~57s",
+  "banner": "GOOGLE'S AI PRICE DOUBLES JAN 1",
+  "subline": "(same AI. double the bill.)",
+  "event": "Series: AI Just Did What?.",
+  "hook": "On January 1st, some of Google's AI doubles in price overnight.",
+  "script": "On January 1st, some of Google's AI doubles in price overnight. Some of Google's Gemini Flash models, the ones businesses build into their apps and tools, are ending their introductory prices. Same models. Same quality. Double the price. One estimate puts it plainly. A $150 bill in December becomes $300 in January, without a single extra request. You might've heard AI keeps getting cheaper. This is the catch. The intro price was never the real price. This one hits businesses building on Google's AI, not people using the regular Gemini app. But the lesson is for anyone paying for AI. One. Know what your tools run on. Ask your software provider if their prices are about to change. Two. Check if your price is locked, and for how long. Three. Never sign a long contract based on a promo rate. Did your AI bill go up this year? Tell me in the comments. 'Cause Google's AI price doubles on January 1st. Don't let it surprise you.",
+  "hack": "Intro prices end: know what your AI tools run on, check whether your price is locked, and never sign long contracts at promo rates.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "GOOGLE'S AI PRICE DOUBLES JAN 1"
+   },
+   {
+    "t": "0:09",
+    "text": "$0.75 → $1.50 · $3.75 → $7.50"
+   },
+   {
+    "t": "0:19",
+    "text": "$150 BILL → $300"
+   },
+   {
+    "t": "0:28",
+    "text": "THE INTRO PRICE WASN'T REAL"
+   },
+   {
+    "t": "0:38",
+    "text": "IS YOUR PRICE LOCKED?"
+   },
+   {
+    "t": "0:47",
+    "text": "DID YOUR AI BILL GO UP? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: GOOGLE'S AI PRICE DOUBLES JAN 1 · small line under it: (same AI. double the bill.). Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: THE AI PROMO PRICE ENDS JAN 1",
+   "Deadline: post by Dec 31.",
+   "Affects businesses using Google's Gemini API (3.8 and 3.6 Flash), not regular Gemini app users. The script says so.",
+   "Prices are per million tokens; keep the on-screen numbers small or skip them."
+  ],
+  "sources": [
+   {
+    "label": "eesel AI: Gemini 3.8 Flash $0.75/$3.75 through Dec 31, 2026; both double to $1.50/$7.50 on Jan 1, 2027",
+    "url": "https://eesel.ai/blog/gemini-3-8-flash-pricing"
+   },
+   {
+    "label": "Kingy AI: a $150 December bill could become $300 in January without a single extra request",
+    "url": "https://kingy.ai/blog/gemini-3-8-flash-pricing-january-2027/"
+   },
+   {
+    "label": "LeanOps: Gemini 3.8 Flash and 3.6 Flash scheduled to cost twice as much from Jan 1, 2027",
+    "url": "https://leanopstech.com/blog/gemini-flash-price-increase-2027/"
+   }
+  ],
+  "id": "news-gemini-price-doubles"
+ },
+ {
+  "title": "Nvidia sells the chips behind almost every big AI company.",
+  "series": "Who's Getting Rich Off AI",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 30,
+  "length": "~60s",
+  "banner": "NVIDIA IS NOW COMPETING WITH ITS BIGGEST CUSTOMERS",
+  "event": "Series: Who's Getting Rich Off AI.",
+  "hook": "Nvidia sells the chips behind almost every big AI company.",
+  "script": "Nvidia sells the chips behind almost every big AI company. Now it's building its own AI, to compete with some of them. Nvidia's CEO said it on a podcast last week. Quote. Nvidia's gonna be a frontier AI model company. He even said that outside of language, they're already at the frontier. Robots. Self-driving. Biology. Think about how wild that is. Imagine the company that makes your cash registers deciding to open a store right next to yours. That's what happens when a supplier gets big enough. It starts competing with its own customers. And it's not just a tech story. It's a lesson for any business. If one supplier controls something you can't run without, you're exposed. They can raise prices. They can change the rules. Or they can become your competition. So ask yourself. Who's the one supplier your business can't live without? And what's your backup? Who's the supplier you couldn't live without? Tell me in the comments. 'Cause Nvidia is now competing with its biggest customers. Don't let that be you.",
+  "hack": "Don't depend on one supplier you can't run without; know your backup before they raise prices, change the rules or compete with you.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "NVIDIA IS NOW COMPETING WITH ITS BIGGEST CUSTOMERS"
+   },
+   {
+    "t": "0:12",
+    "text": "\"A FRONTIER AI MODEL COMPANY\""
+   },
+   {
+    "t": "0:24",
+    "text": "ROBOTS · SELF-DRIVING · BIOLOGY"
+   },
+   {
+    "t": "0:36",
+    "text": "YOUR SUPPLIER = YOUR COMPETITOR?"
+   },
+   {
+    "t": "0:48",
+    "text": "WHAT'S YOUR BACKUP? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: NVIDIA IS NOW COMPETING WITH ITS BIGGEST CUSTOMERS. Big, bold, frame 1.",
+   "Hook A/B option: THE SHOVEL SELLER WANTS THE GOLD",
+   "Series: Who's Getting Rich Off AI. Podcast episode published Dec 22.",
+   "Keep it to 'some of them': reports describe partial competition, and Huang said the big labs should stay ahead in general-purpose AI.",
+   "No stock talk."
+  ],
+  "sources": [
+   {
+    "label": "TechSpot: Huang on No Priors: 'Nvidia's gonna be a frontier AI model company'; 'With the exception of language, we are the frontier'; partial competition with its biggest customers",
+    "url": "https://techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html"
+   },
+   {
+    "label": "GadgetReview: frontier ambitions across language, physical AI, robotics, biology and transportation",
+    "url": "https://www.gadgetreview.com/nvidia-wants-to-build-ai-models-not-just-the-chips-that-run-them"
+   },
+   {
+    "label": "TechnoSports: episode published December 22",
+    "url": "https://technosports.co.in/nvidia-nemotron-coalition-frontier-language-models-huang/"
+   }
+  ],
+  "id": "news-nvidia-competes"
+ },
+ {
+  "title": "AI is sending shoppers to your product.",
+  "series": "Who's Getting Rich Off AI",
+  "pillar": "ai",
+  "status": "Scripted",
+  "order": 31,
+  "length": "~57s",
+  "banner": "YOU DID THE MARKETING. AMAZON GOT PAID.",
+  "subline": null,
+  "event": "Series: Who's Getting Rich Off AI.",
+  "hook": "AI is sending shoppers to your product.",
+  "script": "AI is sending shoppers to your product. And then they're buying it on Amazon. A survey of over 2,000 American shoppers found 23% now start their online shopping with AI. That's about 61 million people. But when it's time to pay, 60% of those AI-assisted purchases happened on Amazon. Big box stores got 20%. Brand websites? Just 6%. So AI is changing where people discover products. It's not changing where they feel safe paying. If you sell online, that's the problem to fix. Three ways. One. Put your reviews where people can see them, right next to the buy button. Two. Offer the checkout people already trust. One tap, no new account. Three. Sell on Amazon too, so you win the sale either way. AI can find your product. Your job is making it easy to buy it from you. Where do you usually buy after AI finds something? Tell me in the comments. 'Cause you did the marketing. Don't let Amazon get paid.",
+  "hack": "AI changes discovery, not where people trust paying: show reviews by the buy button, offer one-tap trusted checkout, and consider selling on Amazon too.",
+  "cards": [
+   {
+    "t": "0:00",
+    "text": "YOU DID THE MARKETING. AMAZON GOT PAID."
+   },
+   {
+    "t": "0:11",
+    "text": "61 MILLION START WITH AI"
+   },
+   {
+    "t": "0:22",
+    "text": "AMAZON 60% · BIG BOX 20% · BRAND SITES 6%"
+   },
+   {
+    "t": "0:34",
+    "text": "REVIEWS · 1-TAP CHECKOUT · AMAZON"
+   },
+   {
+    "t": "0:45",
+    "text": "WHERE DO YOU BUY? 👇"
+   }
+  ],
+  "notes": [
+   "On-screen hook: YOU DID THE MARKETING. AMAZON GOT PAID. · small line under it: None. Big, bold, frame 1, max 6 words.",
+   "Hook A/B option: ONLY 6% OF AI SHOPPERS BUY FROM YOUR SITE",
+   "Series: e-commerce + AI. PYMNTS survey of US shoppers (August 2026), widely cited this month.",
+   "Show the 60 / 20 / 6 split as a simple bar chart."
+  ],
+  "sources": [
+   {
+    "label": "PYMNTS Intelligence: ~61M US consumers (23%) start retail research with AI; Amazon 60% of most recent AI-assisted purchases; survey of 2,191 consumers",
+    "url": "https://www.pymnts.com/study_posts/from-prompt-to-purchase-who-wins-the-ai-shopper/"
+   },
+   {
+    "label": "Forkast: big box and department stores 20%, brand sites 6%",
+    "url": "https://forkast.news/61-million-consumers-ask-ai-what-to-buy-then-they-buy-it-on-amazon/"
+   }
+  ],
+  "id": "ecom-amazon-gets-paid"
  }
 ]
